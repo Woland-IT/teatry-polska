@@ -1,0 +1,587 @@
+{
+ "12|Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie, Wydział Teatru Tańca w Bytomiu": {
+  "city": "Bytom",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/magiczna-rana-s31758"
+ },
+ "12|Bytomski Teatr Tańca i Ruchu Rozbark": {
+  "city": "Bytom",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/the-roof-s30219"
+ },
+ "12|Opera Śląska": {
+  "city": "Bytom",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/salon-poezji-i-muzyki-anny-dymnej-s11690"
+ },
+ "12|Teatr Dzieci Zagłębia im. Jana Dormana": {
+  "city": "Będzin",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/zorro-s20428"
+ },
+ "12|Teatr Korez": {
+  "city": "Katowice",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/pojedynek-s11705"
+ },
+ "12|Teatr Lalek Banialuka im. Jerzego Zitzmana w Bielsku-Białej": {
+  "city": "Bielsko-Biała",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/amelka-bobr-i-krol-na-dachu-s25374"
+ },
+ "12|Teatr Nowy w Zabrzu": {
+  "city": "Zabrze",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/scrooge-opowiesc-wigilijna-s17295"
+ },
+ "12|Teatr Polski": {
+  "city": "Bielsko-Biała",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/tina-s30637"
+ },
+ "12|Teatr Rozrywki": {
+  "city": "Chorzów",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/czarno-na-bialym-s18536"
+ },
+ "12|Teatr Zagłębia": {
+  "city": "Sosnowiec",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/brzydkie-kaczatko-s30390"
+ },
+ "12|Teatr im. Adama Mickiewicza": {
+  "city": "Częstochowa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/czerwony-kapturek-s27539"
+ },
+ "12|Teatr im. Tadeusza Różewicza": {
+  "city": "Gliwice",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/opowiesc-wigilijna-s27478"
+ },
+ "12|Teatr Śląski im. Stanisława Wyspiańskiego": {
+  "city": "Katowice",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/udreka-zycia-s31172"
+ },
+ "12|Śląski Teatr Lalki i Aktora Ateneum": {
+  "city": "Katowice",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/opowiesc-zlotej-rybki-s31026"
+ },
+ "13|Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/poganie-s31470"
+ },
+ "13|Krakowski Teatr Scena STU": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/hamlet-s12345"
+ },
+ "13|Krakowski Teatr Tańca": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/szach-mat-s31169"
+ },
+ "13|Krakowski Teatr Variete": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/adonis-ma-goscia-s30881"
+ },
+ "13|Narodowy Stary Teatr im. Heleny Modrzejewskiej": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/bankructwo-malego-dzeka-s30237"
+ },
+ "13|Opera Krakowska w Krakowie": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dziadek-do-orzechow-s10959"
+ },
+ "13|Teatr Bagatela im. Tadeusza Boya-Żeleńskiego": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kochajmy-skowronki-talent-show-s30756"
+ },
+ "13|Teatr Barakah": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/american-beauty-sprostowanie-s31167"
+ },
+ "13|Teatr Groteska": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dzika-banda-s31449"
+ },
+ "13|Teatr KTO": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/mikolaj-w-wiosce-elfow-s29671"
+ },
+ "13|Teatr Lalek Rabcio": {
+  "city": "Rabka-Zdrój",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/bedzie-snieg-s30579"
+ },
+ "13|Teatr Loch Camelot": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/w-poszukiwaniu-utraconego-rozumu-czyli-opowiesci-camelotowe-s31782"
+ },
+ "13|Teatr Ludowy": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/krolowa-Sniegu-s4533"
+ },
+ "13|Teatr Nowy Proxima": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/nasza-mama-sinead-s31114"
+ },
+ "13|Teatr im. Juliusza Słowackiego w Krakowie": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/chory-z-urojenia-s6465"
+ },
+ "13|Teatr im. Ludwika Solskiego w Tarnowie": {
+  "city": "Tarnów",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kopciuszek-s31140"
+ },
+ "13|Teatr im. Stanisława Ignacego Witkiewicza": {
+  "city": "Zakopane",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/panopticum-s4464"
+ },
+ "13|Teatr Łaźnia Nowa": {
+  "city": "Kraków",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/boska-komedia-2026-s31702"
+ },
+ "15|Teatr Lalek Arlekin im. Henryka Ryla": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/opowiesc-wigilijna-s29422"
+ },
+ "15|Teatr Muzyczny": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/szafa-pana-perraulta-s30014"
+ },
+ "15|Teatr Nowy im. Kazimierza Dejmka": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/beze-mnie-jestes-nikim-s27881"
+ },
+ "15|Teatr Pinokio w Łodzi": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/domofonia-czyli-przygody-brzdaca-brzdeka-s26982"
+ },
+ "15|Teatr Powszechny w Łodzi": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906"
+ },
+ "15|Teatr Wielki": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/otello-s31641"
+ },
+ "15|Teatr im. Stefana Jaracza": {
+  "city": "Łódź",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/teraz-zaraz-naraz-s31509"
+ },
+ "3|Gdański Teatr Szekspirowski": {
+  "city": "Gdańsk",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/1989-s27436"
+ },
+ "3|Nowy Teatr im. Witkacego": {
+  "city": "Słupsk",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/opowiesc-wigilijna-s26412"
+ },
+ "3|Opera Bałtycka w Gdańsku": {
+  "city": "Gdańsk",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/straszny-dwor-s17312"
+ },
+ "3|Teatr Lalki Tęcza": {
+  "city": "Słupsk",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/co-sie-dzieje-z-mikolajem-s31723"
+ },
+ "3|Teatr Miejski im. Witolda Gombrowicza": {
+  "city": "Gdynia",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/krolowa-Sniegu-s13461"
+ },
+ "3|Teatr Miniatura": {
+  "city": "Gdańsk",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/tonja-z-glimmerdalen-s26727"
+ },
+ "3|Teatr Muzyczny im. Danuty Baduszkowej": {
+  "city": "Gdynia",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/szalone-nozyczki-s1326"
+ },
+ "3|Teatr Wybrzeże": {
+  "city": "Gdańsk",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza-s31482"
+ },
+ "4|Bałtycki Teatr Dramatyczny im. J. Słowackiego": {
+  "city": "Koszalin",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kraina-spiochow-s22186"
+ },
+ "4|Opera na Zamku w Szczecinie": {
+  "city": "Szczecin",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kopciuszek-s30190"
+ },
+ "4|Teatr Lalek Pleciuga": {
+  "city": "Szczecin",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/choinka-z-bajkami-s26445"
+ },
+ "4|Teatr Polski": {
+  "city": "Szczecin",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kolacja-dla-glupca-s5345"
+ },
+ "4|Teatr Współczesny": {
+  "city": "Szczecin",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/1984-s31742"
+ },
+ "5|Agencja Produkcyjna Palma": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/widelec-w-glowie-s29923"
+ },
+ "5|B'cause Dance Company": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/artifica-s31369"
+ },
+ "5|Broadway w Polsce": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/co-sie-wydarzylo-w-madison-county-s31433"
+ },
+ "5|Fundacja Teatr Klasyki Polskiej": {
+  "city": "Konstancin-Jeziorna",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/stara-nowa-pastoralka-s30679"
+ },
+ "5|Komuna//Warszawa": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/widze-tutaj-cos-innego-s31666"
+ },
+ "5|Międzynarodowe Centrum Kultury Nowy Teatr": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/7-miedzynarodowy-festiwal-nowa-europa-s31613"
+ },
+ "5|Och-Teatr": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/mayday-s12450"
+ },
+ "5|Polska Opera Królewska": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/the-fairy-queen-s31079"
+ },
+ "5|STUDIO teatrgaleria": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/requiem-dla-snu-s30834"
+ },
+ "5|Scena Spektaklove": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/wstyd-s28144"
+ },
+ "5|TR Warszawa": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/fantazja-s19300"
+ },
+ "5|Teatr Ateneum im. Stefana Jaracza": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/mary-jane-s31630"
+ },
+ "5|Teatr Baj": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/alicja-w-krainie-cyberczarow-s30636"
+ },
+ "5|Teatr Capitol": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/piotrus-pan-s12668"
+ },
+ "5|Teatr Collegium Nobilium": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/bil-sobie-andrzej-s31466"
+ },
+ "5|Teatr Dramatyczny im. Gustawa Holoubka": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kruk-z-tower-s25464"
+ },
+ "5|Teatr Dramatyczny im. Jerzego Szaniawskiego": {
+  "city": "Płock",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/opowiesc-wigilijna-s6780"
+ },
+ "5|Teatr Druga Strefa": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/plywajacy-melonik-s31760"
+ },
+ "5|Teatr Improwizowany Klancyk!": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/klancyk-noir-s20960"
+ },
+ "5|Teatr Kamienica": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kreska-i-kropka-na-tropie-swietego-mikolaja-s28517"
+ },
+ "5|Teatr Klasyki Polskiej": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/krol-i-caryca-s28742"
+ },
+ "5|Teatr Komedia": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/jak-zawsze-s30615"
+ },
+ "5|Teatr Kwadrat": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/umrzec-ze-smiechu-s25661"
+ },
+ "5|Teatr Lalek Guliwer": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza-s30714"
+ },
+ "5|Teatr Lalka": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/zupelnie-inne-Swieta-s29581"
+ },
+ "5|Teatr Małego Widza": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/Laka-s29413"
+ },
+ "5|Teatr Muzyczny Roma": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/ania-z-zielonego-wzgorza-s31161"
+ },
+ "5|Teatr Narodowy": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/tchnienie-s21468"
+ },
+ "5|Teatr Ochoty im. Haliny i Jana Machulskich": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/crip-to-heaven-s31706"
+ },
+ "5|Teatr Polonia": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/zapetlona-s31163"
+ },
+ "5|Teatr Polski im. Arnolda Szyfmana w Warszawie": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kochany-najukochanszy-s29147"
+ },
+ "5|Teatr Powszechny im. Jana Kochanowskiego": {
+  "city": "Radom",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dzieci-z-bullerbyn-s31019"
+ },
+ "5|Teatr Powszechny im. Zygmunta Hübnera": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/capri-wyspa-uciekinierow-s23276"
+ },
+ "5|Teatr Rampa": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/pippi-s30808"
+ },
+ "5|Teatr Syrena": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dzieci-z-bullerbyn-s14491"
+ },
+ "5|Teatr WARSawy": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/tasma-s3757"
+ },
+ "5|Teatr Wielki - Opera Narodowa": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/chodzenie-s31762"
+ },
+ "5|Teatr Współczesny": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dwunastu-gniewnych-ludzi-s31425"
+ },
+ "5|Teatr Żydowski im. Estery Racheli i Idy Kamińskich": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/skora-po-dziadku-s31705"
+ },
+ "5|Tito Productions": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/rodzinne-rewolucje-s29176"
+ },
+ "5|Warszawska Opera Kameralna": {
+  "city": "Warszawa",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/la-serenata-de-delitti-s31765"
+ },
+ "7|Polski Teatr Tańca": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/mala-zegarmistrz-s31771"
+ },
+ "7|Teatr Animacji": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/przypadek-mikolaja-S-s28512"
+ },
+ "7|Teatr Muzyczny": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/rewolta-s30972"
+ },
+ "7|Teatr Nowy im. Izabelli Cywińskiej": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/rejs-historia-s30304"
+ },
+ "7|Teatr Polski w Poznaniu": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kolumbowie-s31669"
+ },
+ "7|Teatr Wielki im. Stanisława Moniuszki": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dziadek-do-orzechow-s31793"
+ },
+ "7|Teatr im. Aleksandra Fredry": {
+  "city": "Gniezno",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/tramwaj-zwany-pozadaniem-s31654"
+ },
+ "7|Teatr im. Wojciecha Bogusławskiego w Kaliszu": {
+  "city": "Kalisz",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/dzikie-labedzie-s29541"
+ },
+ "7|Teatr Ósmego Dnia": {
+  "city": "Poznań",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/kafka-tekst-urywa-sie-s27579"
+ },
+ "9|Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/czarownice-z-salem-s31756"
+ },
+ "9|Instytut im. Jerzego Grotowskiego": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/czarna-skrzynka-s31306"
+ },
+ "9|Opera Wrocławska": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/rigoletto-s436"
+ },
+ "9|Teatr Avatar": {
+  "city": "Legnica",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/opowiesc-wigilijna-s31721"
+ },
+ "9|Teatr Dramatyczny im. Jerzego Szaniawskiego": {
+  "city": "Wałbrzych",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/klatwa-s29759"
+ },
+ "9|Teatr Lalki i Aktora w Wałbrzychu": {
+  "city": "Wałbrzych",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/akademia-pana-kleksa-s24770"
+ },
+ "9|Teatr Muzyczny Capitol": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/czarnoksieznik-z-krainy-oz-s10509"
+ },
+ "9|Teatr Polski": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/gospodarstwo-zwierzat-opowiesc-s31281"
+ },
+ "9|Teatr Polski w Podziemiu": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/wycinka-holzfaellen-s31617"
+ },
+ "9|Teatr im. Cypriana Kamila Norwida": {
+  "city": "Jelenia Góra",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/przyjazne-dusze-s28398"
+ },
+ "9|Teatr im. Heleny Modrzejewskiej": {
+  "city": "Legnica",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/przegryw-s31755"
+ },
+ "9|Wrocławski Teatr Lalek": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/slon-mi-na-ucho-nadepnal-s31759"
+ },
+ "9|Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/krolowa-basn-podworkowa-s25465"
+ },
+ "9|Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich": {
+  "city": "Wrocław",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/syn-maluje-nasze-zycie-s31718"
+ },
+ "9|Zdrojowy Teatr Animacji": {
+  "city": "Jelenia Góra",
+  "checked": "2026-12-01",
+  "sample": "https://e-teatr.pl/betlejem-s31774"
+ }
+}
