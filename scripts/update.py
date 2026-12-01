@@ -431,7 +431,7 @@ def main():
             json.dump(out, f, ensure_ascii=False, indent=1)
             f.write("\n")
         with open(CSV_PATH, "w", encoding="utf-8", newline="") as f:
-            w = csv.writer(f)
+            w = csv.writer(f, lineterminator="\n")
             w.writerow(["date", "time", "city_id", "city", "title", "venue", "type", "url", "source"])
             for e in events:
                 w.writerow([e["date"], e["time"], e["city_id"], e["city"], e["title"], e["venue"],
