@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teatr, opera i balet w Polsce</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 1.25rem 1rem 3rem; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 1rem; line-height: 1.45; color: #111; background: #fff; }
+    main { max-width: 52rem; margin: 0 auto; }
+    h1 { margin: 0 0 0.35rem; font-size: 1.6rem; font-weight: 600; }
+    .meta { margin: 0 0 1.1rem; color: #444; }
+    .tablist { display: flex; flex-wrap: wrap; gap: 0.15rem 0; border-bottom: 1px solid #ddd; margin: 0 0 0.75rem; }
+    .tablist button { cursor: pointer; padding: 0.45rem 0.7rem 0.5rem; color: #444; background: transparent; border: 0; border-bottom: 2px solid transparent; margin-bottom: -1px; font: inherit; }
+    .tablist button[aria-selected="true"] { color: #111; border-bottom-color: #111; font-weight: 600; }
+    .n { color: #666; font-weight: 400; }
+    .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
+    .filters button { cursor: pointer; font: inherit; font-size: 0.92rem; padding: 0.25rem 0.65rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; color: #333; }
+    .filters button[aria-pressed="true"] { background: #111; border-color: #111; color: #fff; }
+    .filters button[aria-pressed="true"] .n { color: #ddd; }
+    .filters button:disabled { opacity: 0.45; cursor: default; }
+    h2 { margin: 1.75rem 0 0.6rem; font-size: 1.15rem; font-weight: 600; }
+    .note, .city-meta { margin: 0 0 0.75rem; color: #444; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; vertical-align: top; padding: 0.55rem 0.6rem 0.55rem 0; border-bottom: 1px solid #ddd; }
+    th { font-weight: 600; border-bottom: 1px solid #111; }
+    td.date { white-space: nowrap; }
+    .type { display: inline-block; margin-left: 0.35rem; font-size: 0.78rem; color: #555; border: 1px solid #ccc; border-radius: 4px; padding: 0 0.3rem; vertical-align: 1px; }
+    a { color: #0645ad; }
+    a:visited { color: #5a2d7a; }
+    footer { margin-top: 2.5rem; color: #444; font-size: 0.9rem; }
+    footer p { margin: 0.4rem 0 0; }
+    @media (max-width: 640px) {
+      thead { display: none; }
+      table, tbody, tr, td { display: block; width: 100%; }
+      tr { padding: 0.85rem 0; border-bottom: 1px solid #ddd; }
+      td { padding: 0.1rem 0; border: 0; }
+      td.title { font-weight: 600; margin-top: 0.15rem; }
+      td.date { white-space: normal; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Teatr, opera i balet w Polsce</h1>
+    <p class="meta" id="meta">Wczytuję repertuar…</p>
+    <div id="app"></div>
+    <footer>
+      <p>Dane z publicznych repertuarów: <a href="https://e-teatr.pl/">e-teatr.pl</a> (Instytut Teatralny) oraz stron oper: Teatru Wielkiego – Opery Narodowej, Opery Wrocławskiej, Teatru Wielkiego w Poznaniu i Opery Śląskiej. Lista odświeża się automatycznie co 3 dni.</p>
+      <p>Większość teatrów publikuje repertuar tylko na bieżący miesiąc, dlatego dalsze terminy to głównie opery. „Katowice i okolice” obejmują miasta GZM (np. Chorzów, Bytom, Gliwice, Sosnowiec, Zabrze). Godziny i obsady mogą się zmienić — sprawdź stronę wydarzenia przed wyjściem.</p>
+    </footer>
+  </main>
+  <script>
+    const MONTH_PL = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+    const MONTH_NOM = ["Styczeń","Luty","Marzec","Kwiecień","Maj","Czerwiec","Lipiec","Sierpień","Wrzesień","Październik","Listopad","Grudzień"];
+    const DAY_PL = ["nd","pn","wt","śr","czw","pt","sb"];
+    const TYPE_SHORT = { teatr: "teatr", opera: "opera", balet: "balet", musical: "musical" };
+    let DATA = null;
+    const state = { city: null, type: "all" };
+
+    function esc(v) {
+      return String(v ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    }
+    function plural(n) {
+      if (n === 1) return "1 wydarzenie";
+      const m10 = n % 10, m100 = n % 100;
+      return n + (m10 >= 2 && m10 <= 4 && !(m100 >= 12 && m100 <= 14) ? " wydarzenia" : " wydarzeń");
+    }
+    function fmtDate(iso, time, withDay) {
+      const [y, m, d] = iso.split("-").map(Number);
+      let t = d + " " + MONTH_PL[m - 1];
+      if (withDay) t = DAY_PL[new Date(y, m - 1, d).getDay()] + ", " + t;
+      else t += " " + y;
+      if (time) t += ", " + time;
+      return t;
+    }
+    function linkLabel(url) {
+      try { return new URL(url).hostname.replace(/^www\./, ""); } catch (e) { return "link"; }
+    }
+    function venueText(e, cityName) {
+      let v = e.venue || "";
+      if (e.city && cityName.indexOf(e.city) === -1 && v.toLowerCase().indexOf(e.city.toLowerCase()) === -1) v += ", " + e.city;
+      return v;
+    }
+
+    function renderPanel() {
+      const city = DATA.cities.find((c) => c.id === state.city);
+      const all = DATA.events.filter((e) => e.city_id === city.id);
+      const events = state.type === "all" ? all : all.filter((e) => e.type === state.type);
+
+      let html = "<div class=\"filters\" role=\"group\" aria-label=\"Rodzaj\">";
+      const opts = [{ id: "all", name: "Wszystkie" }].concat(DATA.types);
+      for (const t of opts) {
+        const n = t.id === "all" ? all.length : all.filter((e) => e.type === t.id).length;
+        html += "<button type=\"button\" data-type=\"" + t.id + "\" aria-pressed=\"" + (state.type === t.id) + "\"" + (n ? "" : " disabled") + ">" +
+          esc(t.name) + " <span class=\"n\">" + n + "</span></button>";
+      }
+      html += "</div>";
+      if (city.stale) {
+        html += "<p class=\"note\">Część danych pochodzi z poprzedniej aktualizacji — tym razem nie udało się pobrać wszystkich źródeł.</p>";
+      }
+      if (!events.length) {
+        html += "<p>Brak wydarzeń w wybranym okresie.</p>";
+      } else {
+        let key = null, rows = [];
+        const flush = () => {
+          if (!rows.length) return;
+          const [y, m] = key.split("-").map(Number);
+          html += "<h2>" + MONTH_NOM[m - 1] + " " + y + "</h2><table><thead><tr><th>Data i godzina</th><th>Tytuł</th><th>Teatr / scena</th><th>Link</th></tr></thead><tbody>" + rows.join("") + "</tbody></table>";
+          rows = [];
+        };
+        for (const e of events) {
+          const k = e.date.slice(0, 7);
+          if (k !== key) { flush(); key = k; }
+          rows.push("<tr><td class=\"date\">" + esc(fmtDate(e.date, e.time, true)) + "</td>" +
+            "<td class=\"title\">" + esc(e.title) + (state.type === "all" ? "<span class=\"type\">" + esc(TYPE_SHORT[e.type] || e.type) + "</span>" : "") + "</td>" +
+            "<td>" + esc(venueText(e, city.name)) + "</td>" +
+            "<td>" + (e.url ? "<a href=\"" + esc(e.url) + "\" target=\"_blank\" rel=\"noopener\">" + esc(linkLabel(e.url)) + "</a>" : "") + "</td></tr>");
+        }
+        flush();
+      }
+      const panel = document.getElementById("panel");
+      panel.innerHTML = html;
+      panel.querySelectorAll(".filters button").forEach((b) => b.addEventListener("click", () => { state.type = b.dataset.type; renderPanel(); }));
+    }
+
+    function activate(cityId) {
+      state.city = cityId;
+      const city = DATA.cities.find((c) => c.id === cityId);
+      const n = DATA.events.filter((e) => e.city_id === cityId && (state.type === "all" || e.type === state.type)).length;
+      if (!n) state.type = "all";
+      document.querySelectorAll(".tablist button").forEach((b) => b.setAttribute("aria-selected", b.dataset.city === cityId ? "true" : "false"));
+      if (history.replaceState) history.replaceState(null, "", "#" + cityId);
+      renderPanel();
+    }
+
+    function render(data) {
+      DATA = data;
+      const upd = (data.updated_at || "").slice(0, 10);
+      document.getElementById("meta").textContent =
+        "Ostatnia aktualizacja: " + (upd ? fmtDate(upd) : "nieznana") + " · " + plural(data.events.length) +
+        " w " + data.cities.length + " miastach · " + fmtDate(data.date_from) + " – " + fmtDate(data.date_to);
+      let tabs = "<div class=\"tablist\" role=\"tablist\">";
+      for (const c of data.cities) {
+        const n = data.events.filter((e) => e.city_id === c.id).length;
+        tabs += "<button type=\"button\" role=\"tab\" data-city=\"" + c.id + "\">" + esc(c.name) + " <span class=\"n\">" + n + "</span></button>";
+      }
+      tabs += "</div><section id=\"panel\" role=\"tabpanel\"></section>";
+      const app = document.getElementById("app");
+      app.innerHTML = tabs;
+      app.querySelectorAll(".tablist button").forEach((b) => b.addEventListener("click", () => activate(b.dataset.city)));
+      const want = (location.hash || "").slice(1);
+      activate(data.cities.some((c) => c.id === want) ? want : data.cities[0].id);
+    }
+
+    fetch("data/shows.json", { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+      .then(render)
+      .catch((err) => {
+        document.getElementById("meta").textContent = "Nie udało się wczytać repertuaru.";
+        document.getElementById("app").innerHTML = "<p>Spróbuj odświeżyć stronę. (" + esc(err.message) + ")</p>";
+      });
+  </script>
+</body>
+</html>
