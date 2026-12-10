@@ -74,6 +74,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/poganie-s31470"
  },
+ "13|Krakowska Opera Kameralna": {
+  "city": "Kraków",
+  "checked": "2026-12-10",
+  "sample": "https://e-teatr.pl/pimpinone-s21459"
+ },
  "13|Krakowski Teatr Scena STU": {
   "city": "Kraków",
   "checked": "2026-12-01",
@@ -158,6 +163,11 @@
   "city": "Kraków",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/boska-komedia-2026-s31702"
+ },
+ "15|Fundacja Kamila Maćkowiaka": {
+  "city": "Łódź",
+  "checked": "2026-12-10",
+  "sample": "https://e-teatr.pl/50-slow-s21501"
  },
  "15|Teatr Lalek Arlekin im. Henryka Ryla": {
   "city": "Łódź",
@@ -324,6 +334,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/alicja-w-krainie-cyberczarow-s30636"
  },
+ "5|Teatr Bajka": {
+  "city": "Warszawa",
+  "checked": "2026-12-10",
+  "sample": "https://e-teatr.pl/zielony-wedrowiec-s31691"
+ },
  "5|Teatr Capitol": {
   "city": "Warszawa",
   "checked": "2026-12-01",
@@ -438,6 +453,11 @@
   "city": "Warszawa",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/dzieci-z-bullerbyn-s14491"
+ },
+ "5|Teatr Telewizji": {
+  "city": "Warszawa",
+  "checked": "2026-12-10",
+  "sample": "https://e-teatr.pl/britney-s31799"
  },
  "5|Teatr WARSawy": {
   "city": "Warszawa",
