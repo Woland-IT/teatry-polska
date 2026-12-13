@@ -169,6 +169,11 @@
   "checked": "2026-12-10",
   "sample": "https://e-teatr.pl/50-slow-s21501"
  },
+ "15|Państwowa Wyższa Szkoła Filmowa Telewizyjna i Teatralna im. Leona Schillera/Szkoła Filmowa w Łodzi": {
+  "city": "Łódź",
+  "checked": "2026-12-13",
+  "sample": "https://e-teatr.pl/ludzie-sie-zmieniaja-s31606"
+ },
  "15|Teatr Lalek Arlekin im. Henryka Ryla": {
   "city": "Łódź",
   "checked": "2026-12-01",
@@ -193,6 +198,11 @@
   "city": "Łódź",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906"
+ },
+ "15|Teatr Studyjny": {
+  "city": "Łódź",
+  "checked": "2026-12-13",
+  "sample": "https://e-teatr.pl/medea-s31831"
  },
  "15|Teatr Wielki": {
   "city": "Łódź",
@@ -283,6 +293,11 @@
   "city": "Warszawa",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/co-sie-wydarzylo-w-madison-county-s31433"
+ },
+ "5|Dom Spotkań z Historią": {
+  "city": "Warszawa",
+  "checked": "2026-12-13",
+  "sample": "https://e-teatr.pl/ocalone-s29252"
  },
  "5|Fundacja Teatr Klasyki Polskiej": {
   "city": "Konstancin-Jeziorna",
