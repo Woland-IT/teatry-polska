@@ -94,6 +94,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/adonis-ma-goscia-s30881"
  },
+ "13|Małopolski Ogród Sztuki": {
+  "city": "Kraków",
+  "checked": "2026-12-16",
+  "sample": "https://e-teatr.pl/wielki-gatsby-s28885"
+ },
  "13|Narodowy Stary Teatr im. Heleny Modrzejewskiej": {
   "city": "Kraków",
   "checked": "2026-12-01",
@@ -379,6 +384,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/plywajacy-melonik-s31760"
  },
+ "5|Teatr Gudejko": {
+  "city": "Warszawa",
+  "checked": "2026-12-16",
+  "sample": "https://e-teatr.pl/dwoje-na-hustawce-s12870"
+ },
  "5|Teatr IMKA": {
   "city": "Warszawa",
   "checked": "2026-12-07",
@@ -463,6 +473,11 @@
   "city": "Warszawa",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/pippi-s30808"
+ },
+ "5|Teatr Skene Warszawa": {
+  "city": "Warszawa",
+  "checked": "2026-12-16",
+  "sample": "https://e-teatr.pl/cudowna-terapia-s21363"
  },
  "5|Teatr Syrena": {
   "city": "Warszawa",
