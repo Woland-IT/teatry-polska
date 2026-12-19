@@ -474,6 +474,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/pippi-s30808"
  },
+ "5|Teatr Scena Współczesna": {
+  "city": "Warszawa",
+  "checked": "2026-12-19",
+  "sample": "https://e-teatr.pl/cala-prawda-o-klamstwie-s30804"
+ },
  "5|Teatr Skene Warszawa": {
   "city": "Warszawa",
   "checked": "2026-12-16",
