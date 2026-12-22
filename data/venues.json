@@ -29,6 +29,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/amelka-bobr-i-krol-na-dachu-s25374"
  },
+ "12|Teatr Miejski w Gliwicach": {
+  "city": "Gliwice",
+  "checked": "2026-12-22",
+  "sample": "https://e-teatr.pl/cale-zycie-s26312"
+ },
  "12|Teatr Nowy w Zabrzu": {
   "city": "Zabrze",
   "checked": "2026-12-01",
@@ -309,6 +314,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/stara-nowa-pastoralka-s30679"
  },
+ "5|Grupa Artystyczna Teraz Poliż": {
+  "city": "Warszawa",
+  "checked": "2026-12-22",
+  "sample": "https://e-teatr.pl/reprezentacja-s31403"
+ },
  "5|Komuna//Warszawa": {
   "city": "Warszawa",
   "checked": "2026-12-01",
@@ -328,6 +338,11 @@
   "city": "Warszawa",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/the-fairy-queen-s31079"
+ },
+ "5|Resort Komedii": {
+  "city": "Warszawa",
+  "checked": "2026-12-22",
+  "sample": "https://e-teatr.pl/wsciekly-pies-s28759"
  },
  "5|STUDIO teatrgaleria": {
   "city": "Warszawa",
