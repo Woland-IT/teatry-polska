@@ -1,48 +1,4 @@
 date,time,city_id,city,title,venue,type,url,source
-2026-12-22,09:00,krakow,Kraków,Dzika banda,Teatr Groteska,teatr,https://e-teatr.pl/dzika-banda-s31449,eteatr-krakow
-2026-12-22,09:30,poznan,Poznań,Bombka z gwiazdką,Teatr Animacji,teatr,https://e-teatr.pl/bombka-z-gwiazdka-s20243,eteatr-poznan
-2026-12-22,09:30,katowice,Katowice,Brzydkie kaczątko,Śląski Teatr Lalki i Aktora Ateneum,teatr,https://e-teatr.pl/brzydkie-kaczatko-s29809,eteatr-katowice
-2026-12-22,09:30,warszawa,Warszawa,"jaśniej! gwiazda, która nie chciała być pierwsza",Teatr Lalek Guliwer,teatr,https://e-teatr.pl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza-s30714,eteatr-warszawa
-2026-12-22,10:00,warszawa,Warszawa,Choinka,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/choinka-s21627,eteatr-warszawa
-2026-12-22,10:00,warszawa,Warszawa,Karlsson z Dachu,Teatr Baj,teatr,https://e-teatr.pl/karlsson-z-dachu-s31767,eteatr-warszawa
-2026-12-22,10:00,wroclaw,Wrocław,Słoń mi na ucho nadepnął,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/slon-mi-na-ucho-nadepnal-s31759,eteatr-wroclaw
-2026-12-22,11:00,poznan,Poznań,DZIADEK DO ORZECHÓW – Piotr Czajkowski,"Teatr Wielki w Poznaniu, Scena Duża",balet,https://opera.poznan.pl/dziadek-do-orzechow,opera-poznan
-2026-12-22,11:30,poznan,Poznań,Bombka z gwiazdką,Teatr Animacji,teatr,https://e-teatr.pl/bombka-z-gwiazdka-s20243,eteatr-poznan
-2026-12-22,11:30,krakow,Kraków,Dzika banda,Teatr Groteska,teatr,https://e-teatr.pl/dzika-banda-s31449,eteatr-krakow
-2026-12-22,11:30,warszawa,Warszawa,"jaśniej! gwiazda, która nie chciała być pierwsza",Teatr Lalek Guliwer,teatr,https://e-teatr.pl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza-s30714,eteatr-warszawa
-2026-12-22,11:45,warszawa,Warszawa,Choinka,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/choinka-s21627,eteatr-warszawa
-2026-12-22,12:00,warszawa,Warszawa,Coppélia,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_12-00/,tw-on
-2026-12-22,16:00,krakow,Kraków,Szalone nożyczki,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/szalone-nozyczki-s2729,eteatr-krakow
-2026-12-22,17:30,wroclaw,Wrocław,Wąż,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/waz-s12718,eteatr-wroclaw
-2026-12-22,18:00,warszawa,Warszawa,Choinka z panem Andersenem,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/choinka-z-panem-andersenem-s31761,eteatr-warszawa
-2026-12-22,18:00,katowice,Bytom,Czarodziejska góra. Wykasływanie,"Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie, Wydział Teatru Tańca w Bytomiu",teatr,https://e-teatr.pl/czarodziejska-gora-wykaslywanie-s31097,eteatr-katowice
-2026-12-22,18:00,poznan,Poznań,DZIADEK DO ORZECHÓW – Piotr Czajkowski,"Teatr Wielki w Poznaniu, Scena Duża",balet,https://opera.poznan.pl/dziadek-do-orzechow,opera-poznan
-2026-12-22,18:00,krakow,Kraków,Nonfiction,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/nonfiction-s31447,eteatr-krakow
-2026-12-22,18:30,krakow,Kraków,Ariadna na Naxos,Opera Krakowska w Krakowie,opera,https://e-teatr.pl/ariadna-na-naxos-s30426,eteatr-krakow
-2026-12-22,19:00,warszawa,Warszawa,451° Fahrenheita,Teatr Narodowy,teatr,https://e-teatr.pl/451-fahrenheita-s31752,eteatr-warszawa
-2026-12-22,19:00,warszawa,Warszawa,Coppélia,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_19-00/,tw-on
-2026-12-22,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2026-12-22T19:00,opera-wroclawska
-2026-12-22,19:00,lodz,Łódź,Kasta la vista,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/kasta-la-vista-s28663,eteatr-lodz
-2026-12-22,19:00,warszawa,Warszawa,Między nami dobrze jest,TR Warszawa,teatr,https://e-teatr.pl/miedzy-nami-dobrze-jest-s8666,eteatr-warszawa
-2026-12-22,19:00,krakow,Kraków,"Proszę państwa, Wyspiański umiera",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/prosze-panstwa-wyspianski-umiera-s28608,eteatr-krakow
-2026-12-22,19:00,warszawa,Warszawa,Przedstawienie świąteczne w szpitalu św. Andrzeja,Och-Teatr,teatr,https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s15112,eteatr-warszawa
-2026-12-22,19:00,krakow,Kraków,Szczeliny istnienia,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/szczeliny-istnienia-s28368,eteatr-krakow
-2026-12-22,19:00,warszawa,Warszawa,Usuń ze znajomych,Teatr Kwadrat,teatr,https://e-teatr.pl/usun-ze-znajomych-s28466,eteatr-warszawa
-2026-12-22,19:00,krakow,Kraków,Wszystko o kobietach,Teatr Ludowy,teatr,https://e-teatr.pl/wszystko-o-kobietach-s2989,eteatr-krakow
-2026-12-22,19:15,krakow,Kraków,Szalone nożyczki,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/szalone-nozyczki-s2729,eteatr-krakow
-2026-12-22,19:30,poznan,Poznań,Baśń dla wkur...onych,Teatr Nowy im. Izabelli Cywińskiej,teatr,https://e-teatr.pl/basn-dla-wkur-onych-s29446,eteatr-poznan
-2026-12-23,11:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2026-12-23T11:00,opera-wroclawska
-2026-12-23,18:00,wroclaw,Wrocław,Czarownice z Salem,Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu,teatr,https://e-teatr.pl/czarownice-z-salem-s31756,eteatr-wroclaw
-2026-12-23,18:30,lodz,Łódź,Dziadek do orzechów. Opowieść wigilijna,Teatr Wielki,balet,https://e-teatr.pl/dziadek-do-orzechow-opowiesc-wigilijna-s30653,eteatr-lodz
-2026-12-23,19:00,warszawa,Warszawa,Coppélia,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-23_19-00/,tw-on
-2026-12-23,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2026-12-23T19:00,opera-wroclawska
-2026-12-23,19:00,lodz,Łódź,Kasta la vista,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/kasta-la-vista-s28663,eteatr-lodz
-2026-12-23,19:15,krakow,Kraków,Szalone nożyczki,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/szalone-nozyczki-s2729,eteatr-krakow
-2026-12-24,13:00,wroclaw,Wrocław,Wąż,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/waz-s12718,eteatr-wroclaw
-2026-12-24,14:30,warszawa,Warszawa,Pół żartem,Teatr Capitol,teatr,https://e-teatr.pl/pol-zartem-s30448,eteatr-warszawa
-2026-12-24,16:30,krakow,Kraków,Umrzeć ze śmiechu,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/umrzec-ze-smiechu-s30354,eteatr-krakow
-2026-12-24,18:00,wroclaw,Wrocław,Czarownice z Salem,Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu,teatr,https://e-teatr.pl/czarownice-z-salem-s31756,eteatr-wroclaw
-2026-12-24,19:00,warszawa,Warszawa,Il ritorno d’Ulisse in patria,Polska Opera Królewska,opera,https://e-teatr.pl/il-ritorno-d-ulisse-in-patria-s31657,eteatr-warszawa
 2026-12-25,18:00,wroclaw,Wrocław,Czarownice z Salem,Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu,teatr,https://e-teatr.pl/czarownice-z-salem-s31756,eteatr-wroclaw
 2026-12-25,19:30,warszawa,Warszawa,Na boku,Teatr Kamienica,teatr,https://e-teatr.pl/na-boku-s31315,eteatr-warszawa
 2026-12-26,10:30,wroclaw,Wrocław,Wąż,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/waz-s12718,eteatr-wroclaw
@@ -275,7 +231,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-02,16:00,wroclaw,Wrocław,Tartuffe albo Szalbierz,Teatr Polski,teatr,https://e-teatr.pl/tartuffe-albo-szalbierz-s31625,eteatr-wroclaw
 2027-01-02,16:00,wroclaw,Wrocław,Wodecki. Dobry wieczór Państwu,Teatr Polski,teatr,https://e-teatr.pl/wodecki-dobry-wieczor-panstwu-s31329,eteatr-wroclaw
 2027-01-02,16:00,warszawa,Warszawa,Zbłąkany Amor,Teatr Kamienica,teatr,https://e-teatr.pl/zblakany-amor-s31692,eteatr-warszawa
+2027-01-02,16:00,warszawa,Warszawa,Świętogranie,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/Swietogranie-s30778,eteatr-warszawa
 2027-01-02,16:30,warszawa,Warszawa,Muszenie,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/muszenie-s31166,eteatr-warszawa
+2027-01-02,16:30,warszawa,Warszawa,Roma i Julian,Teatr Kwadrat,teatr,https://e-teatr.pl/roma-i-julian-s22337,eteatr-warszawa
 2027-01-02,17:00,warszawa,Warszawa,"jaśniej! gwiazda, która nie chciała być pierwsza",Teatr Lalek Guliwer,teatr,https://e-teatr.pl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza-s30714,eteatr-warszawa
 2027-01-02,17:00,warszawa,Warszawa,Karlsson z Dachu,Teatr Baj,teatr,https://e-teatr.pl/karlsson-z-dachu-s31767,eteatr-warszawa
 2027-01-02,17:00,warszawa,Warszawa,Krawiec Niteczka,Teatr Lalka,teatr,https://e-teatr.pl/krawiec-niteczka-s20346,eteatr-warszawa
@@ -287,10 +245,16 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-02,19:00,trojmiasto,Gdańsk,1989,Gdański Teatr Szekspirowski,teatr,https://e-teatr.pl/1989-s27436,eteatr-trojmiasto
 2027-01-02,19:00,warszawa,Warszawa,Bracia Lehman,Teatr Współczesny,teatr,https://e-teatr.pl/bracia-lehman-s31135,eteatr-warszawa
 2027-01-02,19:00,krakow,Kraków,Cabaret,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/cabaret-s22148,eteatr-krakow
+2027-01-02,19:00,warszawa,Warszawa,Dom otwarty,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/dom-otwarty-s28289,eteatr-warszawa
+2027-01-02,19:00,warszawa,Warszawa,EKS,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/eks-s31271,eteatr-warszawa
 2027-01-02,19:00,warszawa,Warszawa,Genialny pomysł,Teatr Capitol,teatr,https://e-teatr.pl/genialny-pomysl-s30699,eteatr-warszawa
 2027-01-02,19:00,trojmiasto,Gdynia,"Kochanie, wróciłem!",Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/kochanie-wrocilem-s29275,eteatr-trojmiasto
+2027-01-02,19:00,warszawa,Warszawa,Komediant,Teatr Narodowy,teatr,https://e-teatr.pl/komediant-s27631,eteatr-warszawa
 2027-01-02,19:00,warszawa,Warszawa,Lily,Och-Teatr,teatr,https://e-teatr.pl/lily-s24166,eteatr-warszawa
+2027-01-02,19:00,warszawa,Warszawa,Magiczna rana,STUDIO teatrgaleria,teatr,https://e-teatr.pl/magiczna-rana-s30686,eteatr-warszawa
 2027-01-02,19:00,katowice,Katowice,Mayday,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/mayday-s1041,eteatr-katowice
+2027-01-02,19:00,warszawa,Warszawa,Moviestar,Teatr Kwadrat,teatr,https://e-teatr.pl/moviestar-s31164,eteatr-warszawa
+2027-01-02,19:00,warszawa,Warszawa,Napis,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/napis-s28515,eteatr-warszawa
 2027-01-02,19:00,krakow,Kraków,Niemęski,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/niemeski-s27898,eteatr-krakow
 2027-01-02,19:00,warszawa,Warszawa,Osiecka. Dzikość serca,Teatr Rampa,teatr,https://e-teatr.pl/osiecka-dzikosc-serca-s31332,eteatr-warszawa
 2027-01-02,19:00,warszawa,Warszawa,Pacyfiści,Teatr Współczesny,teatr,https://e-teatr.pl/pacyfisci-s31134,eteatr-warszawa
@@ -306,6 +270,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-02,19:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-02,19:15,wroclaw,Wrocław,Wspólnota mieszkaniowa,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/wspolnota-mieszkaniowa-s29684,eteatr-wroclaw
 2027-01-02,19:30,warszawa,Warszawa,Bożyszcze kobiet,Teatr Capitol,teatr,https://e-teatr.pl/bozyszcze-kobiet-s10178,eteatr-warszawa
+2027-01-02,19:30,warszawa,Warszawa,Zaćmienie w dwóch aktach,Teatr Narodowy,teatr,https://e-teatr.pl/zacmienie-w-dwoch-aktach-s30157,eteatr-warszawa
 2027-01-02,20:00,warszawa,Warszawa,Kinky Boots,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/kinky-boots-s19627,eteatr-warszawa
 2027-01-02,20:00,warszawa,Warszawa,"Seks, siano i sekrety",Teatr Capitol,teatr,https://e-teatr.pl/seks-siano-i-sekrety-s30959,eteatr-warszawa
 2027-01-02,20:30,trojmiasto,Gdańsk,Testament psa,Teatr Wybrzeże,teatr,https://e-teatr.pl/testament-psa-s31627,eteatr-trojmiasto
@@ -325,11 +290,16 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-03,16:00,warszawa,Warszawa,Choinka,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/choinka-s21627,eteatr-warszawa
 2027-01-03,16:00,trojmiasto,Gdańsk,"Dziewczyna, która podeptała chleb",Teatr Wybrzeże,teatr,https://e-teatr.pl/dziewczyna-ktora-podeptala-chleb-s28572,eteatr-trojmiasto
 2027-01-03,16:00,warszawa,Warszawa,Lily,Och-Teatr,teatr,https://e-teatr.pl/lily-s24166,eteatr-warszawa
+2027-01-03,16:00,warszawa,Warszawa,Świętogranie,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/Swietogranie-s30778,eteatr-warszawa
 2027-01-03,16:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
+2027-01-03,16:30,warszawa,Warszawa,Mała empiria,STUDIO teatrgaleria,teatr,https://e-teatr.pl/mala-empiria-s30970,eteatr-warszawa
 2027-01-03,17:00,warszawa,Warszawa,Bracia Lehman,Teatr Współczesny,teatr,https://e-teatr.pl/bracia-lehman-s31135,eteatr-warszawa
+2027-01-03,17:00,warszawa,Warszawa,Dom otwarty,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/dom-otwarty-s28289,eteatr-warszawa
 2027-01-03,17:00,trojmiasto,Gdynia,"Kochanie, wróciłem!",Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/kochanie-wrocilem-s29275,eteatr-trojmiasto
+2027-01-03,17:00,warszawa,Warszawa,Komediant,Teatr Narodowy,teatr,https://e-teatr.pl/komediant-s27631,eteatr-warszawa
 2027-01-03,17:00,trojmiasto,Gdańsk,La Bohème,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/la-boheme-s29390,eteatr-trojmiasto
 2027-01-03,17:00,katowice,Katowice,Mayday,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/mayday-s1041,eteatr-katowice
+2027-01-03,17:00,warszawa,Warszawa,Moviestar,Teatr Kwadrat,teatr,https://e-teatr.pl/moviestar-s31164,eteatr-warszawa
 2027-01-03,17:00,krakow,Kraków,Niemęski,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/niemeski-s27898,eteatr-krakow
 2027-01-03,17:00,katowice,Gliwice,Opowieść wigilijna,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/opowiesc-wigilijna-s27478,eteatr-katowice
 2027-01-03,17:00,warszawa,Warszawa,Osiecka. Dzikość serca,Teatr Rampa,teatr,https://e-teatr.pl/osiecka-dzikosc-serca-s31332,eteatr-warszawa
@@ -339,14 +309,19 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-03,17:00,warszawa,Warszawa,Strach przed lataniem,TR Warszawa,teatr,https://e-teatr.pl/strach-przed-lataniem-s30832,eteatr-warszawa
 2027-01-03,17:00,krakow,Kraków,"Szymborska. Kropki, przecinki, papierosy",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/szymborska-kropki-przecinki-papierosy-s28073,eteatr-krakow
 2027-01-03,17:30,warszawa,Warszawa,Muszenie,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/muszenie-s31166,eteatr-warszawa
+2027-01-03,17:30,warszawa,Warszawa,Zaćmienie w dwóch aktach,Teatr Narodowy,teatr,https://e-teatr.pl/zacmienie-w-dwoch-aktach-s30157,eteatr-warszawa
 2027-01-03,18:00,warszawa,Warszawa,Bożyszcze kobiet,Teatr Capitol,teatr,https://e-teatr.pl/bozyszcze-kobiet-s10178,eteatr-warszawa
 2027-01-03,18:00,krakow,Kraków,Cabaret,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/cabaret-s22148,eteatr-krakow
+2027-01-03,18:00,warszawa,Warszawa,"Kochany, najukochańszy...",Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/kochany-najukochanszy-s29147,eteatr-warszawa
 2027-01-03,18:00,katowice,Zabrze,Szczęściarz,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/szczesciarz-s31242,eteatr-katowice
 2027-01-03,18:00,wroclaw,Wrocław,Tartuffe albo Szalbierz,Teatr Polski,teatr,https://e-teatr.pl/tartuffe-albo-szalbierz-s31625,eteatr-wroclaw
 2027-01-03,18:00,katowice,Katowice,Weltmajstry,Teatr Korez,teatr,https://e-teatr.pl/weltmajstry-s27206,eteatr-katowice
 2027-01-03,18:00,wroclaw,Wrocław,Wodecki. Dobry wieczór Państwu,Teatr Polski,teatr,https://e-teatr.pl/wodecki-dobry-wieczor-panstwu-s31329,eteatr-wroclaw
 2027-01-03,18:15,wroclaw,Wrocław,Wspólnota mieszkaniowa,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/wspolnota-mieszkaniowa-s29684,eteatr-wroclaw
 2027-01-03,19:00,trojmiasto,Gdańsk,1989,Gdański Teatr Szekspirowski,teatr,https://e-teatr.pl/1989-s27436,eteatr-trojmiasto
+2027-01-03,19:00,warszawa,Warszawa,EKS,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/eks-s31271,eteatr-warszawa
+2027-01-03,19:00,warszawa,Warszawa,Magiczna rana,STUDIO teatrgaleria,teatr,https://e-teatr.pl/magiczna-rana-s30686,eteatr-warszawa
+2027-01-03,19:00,warszawa,Warszawa,Napis,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/napis-s28515,eteatr-warszawa
 2027-01-03,19:00,trojmiasto,Gdańsk,Potop,Teatr Wybrzeże,teatr,https://e-teatr.pl/potop-s29694,eteatr-trojmiasto
 2027-01-03,19:00,krakow,Kraków,Samotny mężczyzna,Teatr Ludowy,teatr,https://e-teatr.pl/samotny-mezczyzna-s31122,eteatr-krakow
 2027-01-03,19:00,lodz,Łódź,Szalone nożyczki. Morderstwo u fryzjera,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906,eteatr-lodz
@@ -361,6 +336,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-05,18:00,krakow,Kraków,Sceny z życia małżeńskiego,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/sceny-z-zycia-malzenskiego-s29932,eteatr-krakow
 2027-01-05,19:00,katowice,Katowice,Boska!,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/boska-s28477,eteatr-katowice
 2027-01-05,19:00,warszawa,Warszawa,Bracia Lehman,Teatr Współczesny,teatr,https://e-teatr.pl/bracia-lehman-s31135,eteatr-warszawa
+2027-01-05,19:00,warszawa,Warszawa,EKS,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/eks-s31271,eteatr-warszawa
 2027-01-05,19:00,wroclaw,Wrocław,Genialna przyjaciółka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/genialna-przyjaciolka-s20745,eteatr-wroclaw
 2027-01-05,19:00,krakow,Kraków,Kamień na kamieniu,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/kamien-na-kamieniu-s29250,eteatr-krakow
 2027-01-05,19:00,warszawa,Warszawa,Kto chce być Żydem?,Teatr Współczesny,teatr,https://e-teatr.pl/kto-chce-byc-Zydem-s26481,eteatr-warszawa
@@ -370,10 +346,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-05,19:00,krakow,Kraków,Niemęski,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/niemeski-s27898,eteatr-krakow
 2027-01-05,19:00,warszawa,Warszawa,Okno na parlament,Och-Teatr,teatr,https://e-teatr.pl/okno-na-parlament-s27754,eteatr-warszawa
 2027-01-05,19:00,warszawa,Warszawa,Strach przed lataniem,TR Warszawa,teatr,https://e-teatr.pl/strach-przed-lataniem-s30832,eteatr-warszawa
+2027-01-05,19:00,warszawa,Warszawa,Szalone nożyczki,Teatr Kwadrat,teatr,https://e-teatr.pl/szalone-nozyczki-s594,eteatr-warszawa
 2027-01-05,19:00,lodz,Łódź,Szalone nożyczki. Morderstwo u fryzjera,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906,eteatr-lodz
+2027-01-05,19:30,warszawa,Warszawa,"Kochany, najukochańszy...",Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/kochany-najukochanszy-s29147,eteatr-warszawa
 2027-01-05,20:30,trojmiasto,Gdańsk,"Dziewczyna, która podeptała chleb",Teatr Wybrzeże,teatr,https://e-teatr.pl/dziewczyna-ktora-podeptala-chleb-s28572,eteatr-trojmiasto
 2027-01-06,16:00,trojmiasto,Gdańsk,"Dziewczyna, która podeptała chleb",Teatr Wybrzeże,teatr,https://e-teatr.pl/dziewczyna-ktora-podeptala-chleb-s28572,eteatr-trojmiasto
 2027-01-06,16:00,krakow,Kraków,Opowieść wigilijna,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/opowiesc-wigilijna-s26460,eteatr-krakow
+2027-01-06,16:00,warszawa,Warszawa,Szalone nożyczki,Teatr Kwadrat,teatr,https://e-teatr.pl/szalone-nozyczki-s594,eteatr-warszawa
 2027-01-06,16:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-06,17:00,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
 2027-01-06,18:00,katowice,Katowice,Mrożona papuga,Teatr Korez,teatr,https://e-teatr.pl/mrozona-papuga-s20678,eteatr-katowice
@@ -386,9 +365,12 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-06,19:00,krakow,Kraków,Pacyfiści,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/pacyfisci-s31131,eteatr-krakow
 2027-01-06,19:00,warszawa,Warszawa,Przedstawienie świąteczne w szpitalu św. Andrzeja,Och-Teatr,teatr,https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s14296,eteatr-warszawa
 2027-01-06,19:00,warszawa,Warszawa,Strach przed lataniem,TR Warszawa,teatr,https://e-teatr.pl/strach-przed-lataniem-s30832,eteatr-warszawa
+2027-01-06,19:00,warszawa,Warszawa,Szalone nożyczki,Teatr Kwadrat,teatr,https://e-teatr.pl/szalone-nozyczki-s594,eteatr-warszawa
 2027-01-06,19:00,warszawa,Warszawa,Trucizna,Teatr Współczesny,teatr,https://e-teatr.pl/trucizna-s31714,eteatr-warszawa
+2027-01-06,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-06,19:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-06,19:15,krakow,Kraków,Tożsamość Davida,Teatr Nowy Proxima,teatr,https://e-teatr.pl/tozsamosc-davida-s31693,eteatr-krakow
+2027-01-06,19:30,warszawa,Warszawa,4000 dni,Teatr Kwadrat,teatr,https://e-teatr.pl/4000-dni-s26089,eteatr-warszawa
 2027-01-06,19:30,warszawa,Warszawa,Cała prawda o kłamstwie,Teatr Scena Współczesna,teatr,https://e-teatr.pl/cala-prawda-o-klamstwie-s30804,eteatr-warszawa
 2027-01-07,09:00,katowice,Zabrze,Scrooge. Opowieść wigilijna,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/scrooge-opowiesc-wigilijna-s17295,eteatr-katowice
 2027-01-07,09:45,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Syrena,musical,https://e-teatr.pl/dzieci-z-bullerbyn-s14491,eteatr-warszawa
@@ -402,6 +384,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-07,12:30,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Syrena,musical,https://e-teatr.pl/dzieci-z-bullerbyn-s14491,eteatr-warszawa
 2027-01-07,17:30,warszawa,Warszawa,Matka,Teatr Polonia,teatr,https://e-teatr.pl/matka-s30183,eteatr-warszawa
 2027-01-07,18:00,lodz,Łódź,Czas na wielki numer,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/czas-na-wielki-numer-s30530,eteatr-lodz
+2027-01-07,18:00,warszawa,Warszawa,Damy i huzary,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/damy-i-huzary-s31272,eteatr-warszawa
 2027-01-07,18:00,krakow,Kraków,Triumf woli,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/triumf-woli-s18795,eteatr-krakow
 2027-01-07,19:00,katowice,Zabrze,Akompaniator,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/akompaniator-s31673,eteatr-katowice
 2027-01-07,19:00,krakow,Kraków,Byłam żoną Boba Marleya,Teatr KTO,teatr,https://e-teatr.pl/bylam-zona-boba-marleya-s27604,eteatr-krakow
@@ -413,18 +396,23 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-07,19:00,wroclaw,Wrocław,Genialna przyjaciółka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/genialna-przyjaciolka-s20745,eteatr-wroclaw
 2027-01-07,19:00,krakow,Kraków,Jak nie zabiłem swojego ojca i jak bardzo tego żałuję,Teatr Łaźnia Nowa,teatr,https://e-teatr.pl/jak-nie-zabilem-swojego-ojca-i-jak-bardzo-tego-zaluje-s27616,eteatr-krakow
 2027-01-07,19:00,warszawa,Warszawa,Kto chce być Żydem?,Teatr Współczesny,teatr,https://e-teatr.pl/kto-chce-byc-Zydem-s26481,eteatr-warszawa
+2027-01-07,19:00,warszawa,Warszawa,Moralność pani Dulskiej,Teatr Narodowy,teatr,https://e-teatr.pl/moralnosc-pani-dulskiej-s30828,eteatr-warszawa
 2027-01-07,19:00,warszawa,Warszawa,Noc Walpurgi,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/noc-walpurgi-s25397,eteatr-warszawa
 2027-01-07,19:00,krakow,Kraków,Pacyfiści,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/pacyfisci-s31131,eteatr-krakow
 2027-01-07,19:00,krakow,Kraków,Państwo,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/panstwo-s28284,eteatr-krakow
 2027-01-07,19:00,warszawa,Warszawa,Prezent urodzinowy,Teatr Capitol,teatr,https://e-teatr.pl/prezent-urodzinowy-s27389,eteatr-warszawa
 2027-01-07,19:00,warszawa,Warszawa,Przedstawienie świąteczne w szpitalu św. Andrzeja,Och-Teatr,teatr,https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s14296,eteatr-warszawa
+2027-01-07,19:00,warszawa,Warszawa,Szalone nożyczki,Teatr Kwadrat,teatr,https://e-teatr.pl/szalone-nozyczki-s594,eteatr-warszawa
 2027-01-07,19:00,trojmiasto,Gdańsk,Testament psa,Teatr Wybrzeże,teatr,https://e-teatr.pl/testament-psa-s31627,eteatr-trojmiasto
 2027-01-07,19:00,warszawa,Warszawa,Trucizna,Teatr Współczesny,teatr,https://e-teatr.pl/trucizna-s31714,eteatr-warszawa
 2027-01-07,19:00,warszawa,Warszawa,Trzy epizody z życia rodziny,Międzynarodowe Centrum Kultury Nowy Teatr,teatr,https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382,eteatr-warszawa
+2027-01-07,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-07,19:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-07,19:07,lodz,Łódź,Medea,Teatr Studyjny,teatr,https://e-teatr.pl/medea-s31831,eteatr-lodz
 2027-01-07,19:15,krakow,Kraków,Ryzykowna forsa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/ryzykowna-forsa-s22334,eteatr-krakow
 2027-01-07,19:15,krakow,Kraków,Tożsamość Davida,Teatr Nowy Proxima,teatr,https://e-teatr.pl/tozsamosc-davida-s31693,eteatr-krakow
+2027-01-07,19:30,warszawa,Warszawa,4000 dni,Teatr Kwadrat,teatr,https://e-teatr.pl/4000-dni-s26089,eteatr-warszawa
+2027-01-07,19:30,warszawa,Warszawa,"Kochany, najukochańszy...",Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/kochany-najukochanszy-s29147,eteatr-warszawa
 2027-01-08,09:00,krakow,Kraków,Lokomotywą przez świat,Teatr Ludowy,teatr,https://e-teatr.pl/lokomotywa-przez-swiat-s22067,eteatr-krakow
 2027-01-08,09:00,katowice,Zabrze,Scrooge. Opowieść wigilijna,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/scrooge-opowiesc-wigilijna-s17295,eteatr-katowice
 2027-01-08,09:00,krakow,Kraków,Skąpiec,Teatr Groteska,teatr,https://e-teatr.pl/skapiec-s16427,eteatr-krakow
@@ -432,6 +420,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-08,09:30,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
 2027-01-08,10:00,katowice,Katowice,Chłopcy z Placu Miarki,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/chlopcy-z-placu-miarki-s30765,eteatr-katowice
 2027-01-08,10:00,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Lalka,teatr,https://e-teatr.pl/dzieci-z-bullerbyn-s26968,eteatr-warszawa
+2027-01-08,10:00,warszawa,Warszawa,Dzielny Głębinek,Teatr Muzyczny Roma,musical,https://e-teatr.pl/dzielny-glebinek-s28031,eteatr-warszawa
 2027-01-08,10:00,warszawa,Warszawa,Karlsson z Dachu,Teatr Baj,teatr,https://e-teatr.pl/karlsson-z-dachu-s31767,eteatr-warszawa
 2027-01-08,10:00,lodz,Łódź,Szalone nożyczki. Morderstwo u fryzjera,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906,eteatr-lodz
 2027-01-08,11:00,wroclaw,Wrocław,Babcia na jabłoni,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/babcia-na-jabloni-s21248,eteatr-wroclaw
@@ -440,9 +429,11 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-08,11:00,krakow,Kraków,Przygody Tomka Sawyera,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/przygody-tomka-sawyera-s28898,eteatr-krakow
 2027-01-08,11:30,katowice,Zabrze,Scrooge. Opowieść wigilijna,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/scrooge-opowiesc-wigilijna-s17295,eteatr-katowice
 2027-01-08,11:45,krakow,Kraków,Skąpiec,Teatr Groteska,teatr,https://e-teatr.pl/skapiec-s16427,eteatr-krakow
+2027-01-08,12:30,warszawa,Warszawa,Dzielny Głębinek,Teatr Muzyczny Roma,musical,https://e-teatr.pl/dzielny-glebinek-s28031,eteatr-warszawa
 2027-01-08,17:30,wroclaw,Wrocław,Kulka,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/kulka-s26964,eteatr-wroclaw
 2027-01-08,18:00,katowice,Bytom,Baron cygański,"Opera Śląska, Duża Scena Opery Śląskiej",musical,https://opera-slaska.pl/spektakle/event/37/baron-cyganski,opera-slaska
 2027-01-08,18:00,lodz,Łódź,Czas na wielki numer,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/czas-na-wielki-numer-s30530,eteatr-lodz
+2027-01-08,18:00,warszawa,Warszawa,Osiecka,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/osiecka-s31491,eteatr-warszawa
 2027-01-08,18:00,krakow,Kraków,Triumf woli,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/triumf-woli-s18795,eteatr-krakow
 2027-01-08,19:00,katowice,Zabrze,Akompaniator,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/akompaniator-s31673,eteatr-katowice
 2027-01-08,19:00,krakow,Kraków,Aktorzy prowincjonalni czyli pociąg do Hollywood,Teatr Ludowy,teatr,https://e-teatr.pl/aktorzy-prowincjonalni-czyli-pociag-do-hollywood-s28614,eteatr-krakow
@@ -450,6 +441,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-08,19:00,krakow,Kraków,Boska,Teatr Ludowy,teatr,https://e-teatr.pl/boska-s25196,eteatr-krakow
 2027-01-08,19:00,krakow,Kraków,Byłam żoną Boba Marleya,Teatr KTO,teatr,https://e-teatr.pl/bylam-zona-boba-marleya-s27604,eteatr-krakow
 2027-01-08,19:00,katowice,Gliwice,Całe życie,Teatr Miejski w Gliwicach,teatr,https://e-teatr.pl/cale-zycie-s26312,eteatr-katowice
+2027-01-08,19:00,warszawa,Warszawa,Chamowo,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/chamowo-s30903,eteatr-warszawa
 2027-01-08,19:00,krakow,Kraków,Ciało i krew albo niewypowiedziane,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/cialo-i-krew-albo-niewypowiedziane-s30574,eteatr-krakow
 2027-01-08,19:00,lodz,Łódź,Dom niespokojnej starości,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/dom-niespokojnej-starosci-s31599,eteatr-lodz
 2027-01-08,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-08T19:00,opera-wroclawska
@@ -459,22 +451,27 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-08,19:00,warszawa,Warszawa,FOGG 2126,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/fogg-2126-s31383,eteatr-warszawa
 2027-01-08,19:00,wroclaw,Wrocław,Folwark zwierzęcy,Teatr Polski,teatr,https://e-teatr.pl/folwark-zwierzecy-s31280,eteatr-wroclaw
 2027-01-08,19:00,wroclaw,Wrocław,Genialna przyjaciółka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/genialna-przyjaciolka-s20745,eteatr-wroclaw
+2027-01-08,19:00,warszawa,Warszawa,Horacjusz,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/horacjusz-s31078,eteatr-warszawa
 2027-01-08,19:00,warszawa,Warszawa,Il trionfo del Tempo e del Disinganno,Polska Opera Królewska,opera,https://e-teatr.pl/il-trionfo-del-tempo-e-del-disinganno-s29944,eteatr-warszawa
 2027-01-08,19:00,krakow,Kraków,Jak nie zabiłem swojego ojca i jak bardzo tego żałuję,Teatr Łaźnia Nowa,teatr,https://e-teatr.pl/jak-nie-zabilem-swojego-ojca-i-jak-bardzo-tego-zaluje-s27616,eteatr-krakow
 2027-01-08,19:00,wroclaw,Wrocław,Kartoteka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/kartoteka-s1627,eteatr-wroclaw
 2027-01-08,19:00,wroclaw,Wrocław,Krwawe gody,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/krwawe-gody-s31631,eteatr-wroclaw
+2027-01-08,19:00,warszawa,Warszawa,Kłamstewka,Teatr Kwadrat,teatr,https://e-teatr.pl/klamstewka-s18006,eteatr-warszawa
 2027-01-08,19:00,trojmiasto,Gdańsk,La Bohème,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/la-boheme-s29390,eteatr-trojmiasto
 2027-01-08,19:00,warszawa,Warszawa,Lalka ’89. Kapitalistyczna komedia romantyczna,Teatr Rampa,teatr,https://e-teatr.pl/lalka-89-kapitalistyczna-komedia-romantyczna-s31087,eteatr-warszawa
 2027-01-08,19:00,trojmiasto,Gdańsk,"Memling, czyli historia końca świata",Teatr Wybrzeże,teatr,https://e-teatr.pl/memling-czyli-historia-konca-swiata-s29959,eteatr-trojmiasto
+2027-01-08,19:00,warszawa,Warszawa,Moralność pani Dulskiej,Teatr Narodowy,teatr,https://e-teatr.pl/moralnosc-pani-dulskiej-s30828,eteatr-warszawa
 2027-01-08,19:00,krakow,Kraków,Nieustraszona miłość Eve Adams,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/nieustraszona-milosc-eve-adams-s29592,eteatr-krakow
 2027-01-08,19:00,warszawa,Warszawa,Noc Walpurgi,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/noc-walpurgi-s25397,eteatr-warszawa
 2027-01-08,19:00,krakow,Kraków,Pacyfiści,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/pacyfisci-s31131,eteatr-krakow
 2027-01-08,19:00,krakow,Kraków,Państwo,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/panstwo-s28284,eteatr-krakow
 2027-01-08,19:00,warszawa,Warszawa,Przedstawienie świąteczne w szpitalu św. Andrzeja,Och-Teatr,teatr,https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s14296,eteatr-warszawa
 2027-01-08,19:00,katowice,Katowice,Scenariusz dla 3 aktorów,Teatr Korez,teatr,https://e-teatr.pl/scenariusz-dla-3-aktorow-s600,eteatr-katowice
+2027-01-08,19:00,warszawa,Warszawa,Sukcesja,STUDIO teatrgaleria,teatr,https://e-teatr.pl/sukcesja-s31670,eteatr-warszawa
 2027-01-08,19:00,warszawa,Warszawa,Tosca,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-08_19-00/,tw-on
 2027-01-08,19:00,warszawa,Warszawa,Trucizna,Teatr Współczesny,teatr,https://e-teatr.pl/trucizna-s31714,eteatr-warszawa
 2027-01-08,19:00,warszawa,Warszawa,Trzy epizody z życia rodziny,Międzynarodowe Centrum Kultury Nowy Teatr,teatr,https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382,eteatr-warszawa
+2027-01-08,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-08,19:00,warszawa,Warszawa,Wypiór,Teatr Syrena,musical,https://e-teatr.pl/wypior-s28514,eteatr-warszawa
 2027-01-08,19:00,warszawa,Warszawa,Zapętlona,Teatr Polonia,teatr,https://e-teatr.pl/zapetlona-s31163,eteatr-warszawa
 2027-01-08,19:00,warszawa,Warszawa,Łóżko pełne cudzoziemców,Teatr Capitol,teatr,https://e-teatr.pl/Lozko-pelne-cudzoziemcow-s28758,eteatr-warszawa
@@ -482,7 +479,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-08,19:15,krakow,Kraków,Ryzykowna forsa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/ryzykowna-forsa-s22334,eteatr-krakow
 2027-01-08,19:15,krakow,Kraków,Tożsamość Davida,Teatr Nowy Proxima,teatr,https://e-teatr.pl/tozsamosc-davida-s31693,eteatr-krakow
 2027-01-08,19:30,warszawa,Warszawa,Cała prawda o kłamstwie,Teatr Scena Współczesna,teatr,https://e-teatr.pl/cala-prawda-o-klamstwie-s30804,eteatr-warszawa
+2027-01-08,19:30,warszawa,Warszawa,Mężczyźni objaśniają mi świat,Teatr Narodowy,teatr,https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016,eteatr-warszawa
 2027-01-08,19:30,warszawa,Warszawa,Prezent urodzinowy,Teatr Capitol,teatr,https://e-teatr.pl/prezent-urodzinowy-s27389,eteatr-warszawa
+2027-01-08,19:30,warszawa,Warszawa,Pół na pół,Teatr Kwadrat,teatr,https://e-teatr.pl/pol-na-pol-s31690,eteatr-warszawa
 2027-01-08,20:00,warszawa,Warszawa,A planety szaleją... (Młodzi w hołdzie Korze),Teatr Współczesny,teatr,https://e-teatr.pl/a-planety-szaleja-mlodzi-w-holdzie-korze-s23824,eteatr-warszawa
 2027-01-08,20:00,warszawa,Warszawa,Jak uszczęśliwić faceta,Teatr Capitol,teatr,https://e-teatr.pl/jak-uszczesliwic-faceta-s31570,eteatr-warszawa
 2027-01-08,20:00,warszawa,Warszawa,Petarda,Teatr Kamienica,teatr,https://e-teatr.pl/petarda-s28208,eteatr-warszawa
@@ -490,6 +489,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-09,10:00,trojmiasto,Gdańsk,Bajki z królestwa Lailonii,Teatr Miniatura,teatr,https://e-teatr.pl/bajki-z-krolestwa-lailonii-s31629,eteatr-trojmiasto
 2027-01-09,11:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-09T11:00,opera-wroclawska
 2027-01-09,11:00,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Syrena,musical,https://e-teatr.pl/dzieci-z-bullerbyn-s14491,eteatr-warszawa
+2027-01-09,11:00,warszawa,Warszawa,Dzielny Głębinek,Teatr Muzyczny Roma,musical,https://e-teatr.pl/dzielny-glebinek-s28031,eteatr-warszawa
 2027-01-09,11:00,krakow,Kraków,Kopciuszek,Opera Krakowska w Krakowie,opera,https://e-teatr.pl/kopciuszek-s9840,eteatr-krakow
 2027-01-09,11:00,warszawa,Warszawa,Ryjówka przeznaczenia,Teatr Collegium Nobilium,teatr,https://e-teatr.pl/ryjowka-przeznaczenia-s31703,eteatr-warszawa
 2027-01-09,11:00,lodz,Łódź,Showtime - koncert,Teatr Muzyczny,musical,https://e-teatr.pl/showtime-koncert-s9546,eteatr-lodz
@@ -500,6 +500,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-09,13:00,wroclaw,Wrocław,Kulka,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/kulka-s26964,eteatr-wroclaw
 2027-01-09,13:00,warszawa,Warszawa,Zorza. Opowieści ze światła,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335,eteatr-warszawa
 2027-01-09,13:30,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Syrena,musical,https://e-teatr.pl/dzieci-z-bullerbyn-s14491,eteatr-warszawa
+2027-01-09,13:30,warszawa,Warszawa,Dzielny Głębinek,Teatr Muzyczny Roma,musical,https://e-teatr.pl/dzielny-glebinek-s28031,eteatr-warszawa
 2027-01-09,13:30,krakow,Kraków,Miś Tymoteusz,Teatr Groteska,teatr,https://e-teatr.pl/mis-tymoteusz-s29853,eteatr-krakow
 2027-01-09,15:00,wroclaw,Wrocław,Babcia na jabłoni,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/babcia-na-jabloni-s21248,eteatr-wroclaw
 2027-01-09,15:00,trojmiasto,Gdańsk,Bajki z królestwa Lailonii,Teatr Miniatura,teatr,https://e-teatr.pl/bajki-z-krolestwa-lailonii-s31629,eteatr-trojmiasto
@@ -507,15 +508,18 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-09,15:00,trojmiasto,Gdańsk,"Memling, czyli historia końca świata",Teatr Wybrzeże,teatr,https://e-teatr.pl/memling-czyli-historia-konca-swiata-s29959,eteatr-trojmiasto
 2027-01-09,15:00,trojmiasto,Gdynia,Okno na parlament,Teatr Muzyczny im. Danuty Baduszkowej,musical,https://e-teatr.pl/okno-na-parlament-s16273,eteatr-trojmiasto
 2027-01-09,15:00,katowice,Gliwice,Pippi,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/pippi-s31550,eteatr-katowice
+2027-01-09,15:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-09,15:30,warszawa,Warszawa,Pozytywka,Teatr Baj,teatr,https://e-teatr.pl/pozytywka-s30873,eteatr-warszawa
 2027-01-09,15:30,warszawa,Warszawa,Reniferek,Teatr Polonia,teatr,https://e-teatr.pl/reniferek-s31672,eteatr-warszawa
 2027-01-09,16:00,lodz,Łódź,Kołysanka dla myszy,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/kolysanka-dla-myszy-s30944,eteatr-lodz
+2027-01-09,16:00,warszawa,Warszawa,Kłamstewka,Teatr Kwadrat,teatr,https://e-teatr.pl/klamstewka-s18006,eteatr-warszawa
 2027-01-09,16:00,krakow,Kraków,List,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/list-s31381,eteatr-krakow
 2027-01-09,16:00,warszawa,Warszawa,One-mąż show,Och-Teatr,teatr,https://e-teatr.pl/one-maz-show-s11100,eteatr-warszawa
 2027-01-09,16:00,krakow,Kraków,Opowieści z Narnii,Teatr Ludowy,teatr,https://e-teatr.pl/opowiesci-z-narnii-s31836,eteatr-krakow
 2027-01-09,16:00,katowice,Będzin,Opowieści z Narnii,Teatr Dzieci Zagłębia im. Jana Dormana,teatr,https://e-teatr.pl/opowiesci-z-narnii-s28989,eteatr-katowice
 2027-01-09,16:00,krakow,Kraków,Opowieść wigilijna,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/opowiesc-wigilijna-s26460,eteatr-krakow
 2027-01-09,16:00,krakow,Kraków,Ryzykowna forsa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/ryzykowna-forsa-s22334,eteatr-krakow
+2027-01-09,16:30,warszawa,Warszawa,Byk,STUDIO teatrgaleria,teatr,https://e-teatr.pl/byk-s26612,eteatr-warszawa
 2027-01-09,16:30,warszawa,Warszawa,Petarda,Teatr Kamienica,teatr,https://e-teatr.pl/petarda-s28208,eteatr-warszawa
 2027-01-09,17:00,warszawa,Warszawa,Dziadek do orzechów,Teatr Baj,teatr,https://e-teatr.pl/dziadek-do-orzechow-s23841,eteatr-warszawa
 2027-01-09,17:00,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Lalka,teatr,https://e-teatr.pl/dzieci-z-bullerbyn-s26968,eteatr-warszawa
@@ -523,35 +527,44 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-09,17:00,warszawa,Warszawa,Noc Walpurgi,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/noc-walpurgi-s25397,eteatr-warszawa
 2027-01-09,17:00,krakow,Kraków,Państwo,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/panstwo-s28284,eteatr-krakow
 2027-01-09,17:00,katowice,Zabrze,Scrooge. Opowieść wigilijna,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/scrooge-opowiesc-wigilijna-s17295,eteatr-katowice
+2027-01-09,17:30,warszawa,Warszawa,Osiecka,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/osiecka-s31491,eteatr-warszawa
 2027-01-09,18:00,katowice,Bytom,Baron cygański,"Opera Śląska, Duża Scena Opery Śląskiej",musical,https://opera-slaska.pl/spektakle/event/37/baron-cyganski,opera-slaska
 2027-01-09,18:00,trojmiasto,Gdańsk,La Bohème,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/la-boheme-s29390,eteatr-trojmiasto
 2027-01-09,18:00,krakow,Kraków,Mała apokalipsa 20XX,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/mala-apokalipsa-20xx-s29025,eteatr-krakow
 2027-01-09,18:00,lodz,Łódź,Prowadź swój pług przez kości umarłych,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s30651,eteatr-lodz
 2027-01-09,18:00,krakow,Kraków,Skąpiec,Teatr Groteska,teatr,https://e-teatr.pl/skapiec-s16427,eteatr-krakow
 2027-01-09,18:30,lodz,Łódź,Dziadek do orzechów. Opowieść wigilijna,Teatr Wielki,balet,https://e-teatr.pl/dziadek-do-orzechow-opowiesc-wigilijna-s30653,eteatr-lodz
+2027-01-09,19:00,warszawa,Warszawa,1984,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/1984-s21214,eteatr-warszawa
 2027-01-09,19:00,krakow,Kraków,Aktorzy prowincjonalni czyli pociąg do Hollywood,Teatr Ludowy,teatr,https://e-teatr.pl/aktorzy-prowincjonalni-czyli-pociag-do-hollywood-s28614,eteatr-krakow
 2027-01-09,19:00,warszawa,Warszawa,Anioły w Warszawie,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/anioly-w-warszawie-s29785,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Bardzo długa i powolna katastrofa tramwaju nr 26,TR Warszawa,teatr,https://e-teatr.pl/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26-s31404,eteatr-warszawa
 2027-01-09,19:00,trojmiasto,Gdynia,Bóg mordu,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/bog-mordu-s12163,eteatr-trojmiasto
 2027-01-09,19:00,katowice,Gliwice,Całe życie,Teatr Miejski w Gliwicach,teatr,https://e-teatr.pl/cale-zycie-s26312,eteatr-katowice
+2027-01-09,19:00,warszawa,Warszawa,Chamowo,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/chamowo-s30903,eteatr-warszawa
 2027-01-09,19:00,krakow,Kraków,Ciało i krew albo niewypowiedziane,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/cialo-i-krew-albo-niewypowiedziane-s30574,eteatr-krakow
 2027-01-09,19:00,lodz,Łódź,Dom niespokojnej starości,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/dom-niespokojnej-starosci-s31599,eteatr-lodz
 2027-01-09,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-09T19:00,opera-wroclawska
 2027-01-09,19:00,krakow,Kraków,Dzieci z dworca Zoo,Teatr Barakah,teatr,https://e-teatr.pl/dzieci-z-dworca-zoo-s20454,eteatr-krakow
 2027-01-09,19:00,wroclaw,Wrocław,Folwark zwierzęcy,Teatr Polski,teatr,https://e-teatr.pl/folwark-zwierzecy-s31280,eteatr-wroclaw
+2027-01-09,19:00,warszawa,Warszawa,Horacjusz,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/horacjusz-s31078,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Il trionfo del Tempo e del Disinganno,Polska Opera Królewska,opera,https://e-teatr.pl/il-trionfo-del-tempo-e-del-disinganno-s29944,eteatr-warszawa
 2027-01-09,19:00,katowice,Katowice,Jak płakać w miejscach publicznych,Teatr Korez,teatr,https://e-teatr.pl/jak-plakac-w-miejscach-publicznych-s31685,eteatr-katowice
 2027-01-09,19:00,krakow,Kraków,Jak spieprzyliśmy wszystko,Teatr KTO,teatr,https://e-teatr.pl/jak-spieprzylismy-wszystko-s28777,eteatr-krakow
 2027-01-09,19:00,wroclaw,Wrocław,Kartoteka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/kartoteka-s1627,eteatr-wroclaw
 2027-01-09,19:00,wroclaw,Wrocław,Krwawe gody,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/krwawe-gody-s31631,eteatr-wroclaw
+2027-01-09,19:00,warszawa,Warszawa,Kłamstewka,Teatr Kwadrat,teatr,https://e-teatr.pl/klamstewka-s18006,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Lalka ’89. Kapitalistyczna komedia romantyczna,Teatr Rampa,teatr,https://e-teatr.pl/lalka-89-kapitalistyczna-komedia-romantyczna-s31087,eteatr-warszawa
+2027-01-09,19:00,warszawa,Warszawa,Moralność pani Dulskiej,Teatr Narodowy,teatr,https://e-teatr.pl/moralnosc-pani-dulskiej-s30828,eteatr-warszawa
 2027-01-09,19:00,krakow,Kraków,Na rauszu,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/na-rauszu-s31412,eteatr-krakow
 2027-01-09,19:00,warszawa,Warszawa,Nie jesteśmy tu dla przyjemności,Teatr Komedia,teatr,https://e-teatr.pl/nie-jestesmy-tu-dla-przyjemnosci-s31825,eteatr-warszawa
 2027-01-09,19:00,krakow,Kraków,Nieustraszona miłość Eve Adams,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/nieustraszona-milosc-eve-adams-s29592,eteatr-krakow
 2027-01-09,19:00,katowice,Sosnowiec,Nikaj,Teatr Zagłębia,teatr,https://e-teatr.pl/nikaj-s26076,eteatr-katowice
+2027-01-09,19:00,warszawa,Warszawa,Ojciec,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/ojciec-s19387,eteatr-warszawa
+2027-01-09,19:00,warszawa,Warszawa,Sukcesja,STUDIO teatrgaleria,teatr,https://e-teatr.pl/sukcesja-s31670,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Trucizna,Teatr Współczesny,teatr,https://e-teatr.pl/trucizna-s31714,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Trzy epizody z życia rodziny,Międzynarodowe Centrum Kultury Nowy Teatr,teatr,https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Wady postawy,Teatr Ochoty im. Haliny i Jana Machulskich,teatr,https://e-teatr.pl/wady-postawy-s29903,eteatr-warszawa
+2027-01-09,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-09,19:00,warszawa,Warszawa,Zapętlona,Teatr Polonia,teatr,https://e-teatr.pl/zapetlona-s31163,eteatr-warszawa
 2027-01-09,19:00,lodz,Łódź,Śmieszy cię to?,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/Smieszy-cie-to-s28762,eteatr-lodz
 2027-01-09,19:07,lodz,Łódź,Medea,Teatr Studyjny,teatr,https://e-teatr.pl/medea-s31831,eteatr-lodz
@@ -560,7 +573,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-09,19:15,krakow,Kraków,Ryzykowna forsa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/ryzykowna-forsa-s22334,eteatr-krakow
 2027-01-09,19:15,krakow,Kraków,Tożsamość Davida,Teatr Nowy Proxima,teatr,https://e-teatr.pl/tozsamosc-davida-s31693,eteatr-krakow
 2027-01-09,19:15,wroclaw,Wrocław,W co wierzą Polacy,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/w-co-wierza-polacy-s26601,eteatr-wroclaw
+2027-01-09,19:30,warszawa,Warszawa,Mężczyźni objaśniają mi świat,Teatr Narodowy,teatr,https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016,eteatr-warszawa
 2027-01-09,19:30,warszawa,Warszawa,Petarda,Teatr Kamienica,teatr,https://e-teatr.pl/petarda-s28208,eteatr-warszawa
+2027-01-09,19:30,warszawa,Warszawa,Pół na pół,Teatr Kwadrat,teatr,https://e-teatr.pl/pol-na-pol-s31690,eteatr-warszawa
 2027-01-09,19:30,warszawa,Warszawa,Szczęśliwe dni,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/szczesliwe-dni-s7988,eteatr-warszawa
 2027-01-09,19:30,trojmiasto,Gdańsk,Testament psa,Teatr Wybrzeże,teatr,https://e-teatr.pl/testament-psa-s31627,eteatr-trojmiasto
 2027-01-09,19:30,warszawa,Warszawa,Wypiór,Teatr Syrena,musical,https://e-teatr.pl/wypior-s28514,eteatr-warszawa
@@ -575,6 +590,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-10,10:00,warszawa,Warszawa,Pozytywka,Teatr Baj,teatr,https://e-teatr.pl/pozytywka-s30873,eteatr-warszawa
 2027-01-10,10:00,warszawa,Warszawa,Trzy epizody z życia rodziny,Międzynarodowe Centrum Kultury Nowy Teatr,teatr,https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382,eteatr-warszawa
 2027-01-10,10:30,warszawa,Warszawa,Królowa Śniegu,Teatr Capitol,teatr,https://e-teatr.pl/krolowa-Sniegu-s27731,eteatr-warszawa
+2027-01-10,11:00,warszawa,Warszawa,Dzielny Głębinek,Teatr Muzyczny Roma,musical,https://e-teatr.pl/dzielny-glebinek-s28031,eteatr-warszawa
 2027-01-10,11:00,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
 2027-01-10,11:00,krakow,Kraków,Kopciuszek,Opera Krakowska w Krakowie,opera,https://e-teatr.pl/kopciuszek-s9840,eteatr-krakow
 2027-01-10,11:00,krakow,Kraków,Miś Tymoteusz,Teatr Groteska,teatr,https://e-teatr.pl/mis-tymoteusz-s29853,eteatr-krakow
@@ -593,6 +609,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-10,13:00,krakow,Kraków,Miś Tymoteusz,Teatr Groteska,teatr,https://e-teatr.pl/mis-tymoteusz-s29853,eteatr-krakow
 2027-01-10,13:00,krakow,Kraków,Opowieści z Narnii,Teatr Ludowy,teatr,https://e-teatr.pl/opowiesci-z-narnii-s31836,eteatr-krakow
 2027-01-10,13:30,warszawa,Warszawa,Dzieci z Bullerbyn,Teatr Syrena,musical,https://e-teatr.pl/dzieci-z-bullerbyn-s14491,eteatr-warszawa
+2027-01-10,13:30,warszawa,Warszawa,Dzielny Głębinek,Teatr Muzyczny Roma,musical,https://e-teatr.pl/dzielny-glebinek-s28031,eteatr-warszawa
 2027-01-10,14:30,warszawa,Warszawa,Kiedy kota nie ma w domu,Teatr Kwadrat,teatr,https://e-teatr.pl/kiedy-kota-nie-ma-w-domu-s5526,eteatr-warszawa
 2027-01-10,15:00,wroclaw,Wrocław,Babcia na jabłoni,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/babcia-na-jabloni-s21248,eteatr-wroclaw
 2027-01-10,15:00,trojmiasto,Gdańsk,Bajki z królestwa Lailonii,Teatr Miniatura,teatr,https://e-teatr.pl/bajki-z-krolestwa-lailonii-s31629,eteatr-trojmiasto
@@ -604,36 +621,48 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-10,16:00,warszawa,Warszawa,Nie jesteśmy tu dla przyjemności,Teatr Komedia,teatr,https://e-teatr.pl/nie-jestesmy-tu-dla-przyjemnosci-s31825,eteatr-warszawa
 2027-01-10,16:00,krakow,Kraków,Opowieści z Narnii,Teatr Ludowy,teatr,https://e-teatr.pl/opowiesci-z-narnii-s31836,eteatr-krakow
 2027-01-10,16:00,warszawa,Warszawa,Przedstawienie świąteczne w szpitalu św. Andrzeja,Och-Teatr,teatr,https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s14296,eteatr-warszawa
+2027-01-10,16:00,warszawa,Warszawa,Sukcesja,STUDIO teatrgaleria,teatr,https://e-teatr.pl/sukcesja-s31670,eteatr-warszawa
 2027-01-10,16:00,warszawa,Warszawa,Zorza. Opowieści ze światła,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335,eteatr-warszawa
 2027-01-10,16:15,lodz,Łódź,Klątwa,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/klatwa-s31640,eteatr-lodz
+2027-01-10,17:00,warszawa,Warszawa,1984,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/1984-s21214,eteatr-warszawa
 2027-01-10,17:00,warszawa,Warszawa,Bardzo długa i powolna katastrofa tramwaju nr 26,TR Warszawa,teatr,https://e-teatr.pl/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26-s31404,eteatr-warszawa
 2027-01-10,17:00,warszawa,Warszawa,Boeing Boeing,Teatr Capitol,teatr,https://e-teatr.pl/boeing-boeing-s29554,eteatr-warszawa
 2027-01-10,17:00,trojmiasto,Gdynia,Bóg mordu,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/bog-mordu-s12163,eteatr-trojmiasto
 2027-01-10,17:00,krakow,Kraków,Ciało i krew albo niewypowiedziane,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/cialo-i-krew-albo-niewypowiedziane-s30574,eteatr-krakow
 2027-01-10,17:00,warszawa,Warszawa,Cravate Club,Teatr Współczesny,teatr,https://e-teatr.pl/cravate-club-s30753,eteatr-warszawa
+2027-01-10,17:00,warszawa,Warszawa,Horacjusz,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/horacjusz-s31078,eteatr-warszawa
 2027-01-10,17:00,wroclaw,Wrocław,Krwawe gody,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/krwawe-gody-s31631,eteatr-wroclaw
 2027-01-10,17:00,warszawa,Warszawa,Lalka ’89. Kapitalistyczna komedia romantyczna,Teatr Rampa,teatr,https://e-teatr.pl/lalka-89-kapitalistyczna-komedia-romantyczna-s31087,eteatr-warszawa
 2027-01-10,17:00,krakow,Kraków,List,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/list-s31381,eteatr-krakow
 2027-01-10,17:00,krakow,Kraków,Mała apokalipsa 20XX,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/mala-apokalipsa-20xx-s29025,eteatr-krakow
+2027-01-10,17:00,warszawa,Warszawa,Moralność pani Dulskiej,Teatr Narodowy,teatr,https://e-teatr.pl/moralnosc-pani-dulskiej-s30828,eteatr-warszawa
 2027-01-10,17:00,warszawa,Warszawa,Noc Walpurgi,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/noc-walpurgi-s25397,eteatr-warszawa
+2027-01-10,17:00,warszawa,Warszawa,Prowadź swój pług przez kości umarłych,Teatr Narodowy,teatr,https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s31064,eteatr-warszawa
 2027-01-10,17:00,lodz,Łódź,Prowadź swój pług przez kości umarłych,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s30651,eteatr-lodz
 2027-01-10,17:00,krakow,Kraków,Ryzykowna forsa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/ryzykowna-forsa-s22334,eteatr-krakow
 2027-01-10,17:00,krakow,Kraków,Sceny z życia małżeńskiego,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/sceny-z-zycia-malzenskiego-s29932,eteatr-krakow
 2027-01-10,17:00,katowice,Zabrze,Scrooge. Opowieść wigilijna,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/scrooge-opowiesc-wigilijna-s17295,eteatr-katowice
 2027-01-10,17:00,warszawa,Warszawa,Tresowany mężczyzna,Teatr Kamienica,teatr,https://e-teatr.pl/tresowany-mezczyzna-s20850,eteatr-warszawa
+2027-01-10,17:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
+2027-01-10,17:30,warszawa,Warszawa,Mężczyźni objaśniają mi świat,Teatr Narodowy,teatr,https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016,eteatr-warszawa
+2027-01-10,17:30,warszawa,Warszawa,Osiecka,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/osiecka-s31491,eteatr-warszawa
 2027-01-10,18:00,katowice,Bytom,Baron cygański,"Opera Śląska, Duża Scena Opery Śląskiej",musical,https://opera-slaska.pl/spektakle/event/37/baron-cyganski,opera-slaska
 2027-01-10,18:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-10T18:00,opera-wroclawska
 2027-01-10,18:00,wroclaw,Wrocław,Folwark zwierzęcy,Teatr Polski,teatr,https://e-teatr.pl/folwark-zwierzecy-s31280,eteatr-wroclaw
 2027-01-10,18:00,krakow,Kraków,Na rauszu,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/na-rauszu-s31412,eteatr-krakow
 2027-01-10,18:00,katowice,Katowice,Obserwator,Teatr Korez,teatr,https://e-teatr.pl/obserwator-s25858,eteatr-katowice
+2027-01-10,18:00,warszawa,Warszawa,Romantyczność. Zgliszcza,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/romantycznosc-zgliszcza-s31540,eteatr-warszawa
 2027-01-10,18:00,warszawa,Warszawa,Tosca,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-10_18-00/,tw-on
 2027-01-10,18:00,krakow,Kraków,Tożsamość Davida,Teatr Nowy Proxima,teatr,https://e-teatr.pl/tozsamosc-davida-s31693,eteatr-krakow
 2027-01-10,18:00,lodz,Łódź,Śmieszy cię to?,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/Smieszy-cie-to-s28762,eteatr-lodz
 2027-01-10,18:15,wroclaw,Wrocław,W co wierzą Polacy,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/w-co-wierza-polacy-s26601,eteatr-wroclaw
 2027-01-10,19:00,warszawa,Warszawa,Anioły w Warszawie,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/anioly-w-warszawie-s29785,eteatr-warszawa
+2027-01-10,19:00,warszawa,Warszawa,Byk,STUDIO teatrgaleria,teatr,https://e-teatr.pl/byk-s26612,eteatr-warszawa
 2027-01-10,19:00,katowice,Gliwice,Całe życie,Teatr Miejski w Gliwicach,teatr,https://e-teatr.pl/cale-zycie-s26312,eteatr-katowice
+2027-01-10,19:00,warszawa,Warszawa,Chamowo,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/chamowo-s30903,eteatr-warszawa
 2027-01-10,19:00,lodz,Łódź,Dom niespokojnej starości,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/dom-niespokojnej-starosci-s31599,eteatr-lodz
 2027-01-10,19:00,katowice,Sosnowiec,Nikaj,Teatr Zagłębia,teatr,https://e-teatr.pl/nikaj-s26076,eteatr-katowice
+2027-01-10,19:00,warszawa,Warszawa,Ojciec,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/ojciec-s19387,eteatr-warszawa
 2027-01-10,19:00,warszawa,Warszawa,Reniferek,Teatr Polonia,teatr,https://e-teatr.pl/reniferek-s31672,eteatr-warszawa
 2027-01-10,19:00,warszawa,Warszawa,Wady postawy,Teatr Ochoty im. Haliny i Jana Machulskich,teatr,https://e-teatr.pl/wady-postawy-s29903,eteatr-warszawa
 2027-01-10,19:00,krakow,Kraków,Wstyd,Teatr Ludowy,teatr,https://e-teatr.pl/wstyd-s26464,eteatr-krakow
@@ -672,11 +701,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-12,10:00,warszawa,Warszawa,Piotruś Pan,Teatr Capitol,teatr,https://e-teatr.pl/piotrus-pan-s12668,eteatr-warszawa
 2027-01-12,10:00,warszawa,Warszawa,Zorza. Opowieści ze światła,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335,eteatr-warszawa
 2027-01-12,10:30,lodz,Łódź,Kołysanka dla myszy,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/kolysanka-dla-myszy-s30944,eteatr-lodz
+2027-01-12,11:00,warszawa,Warszawa,1984,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/1984-s21214,eteatr-warszawa
 2027-01-12,11:00,krakow,Kraków,Miś Tymoteusz,Teatr Groteska,teatr,https://e-teatr.pl/mis-tymoteusz-s29853,eteatr-krakow
 2027-01-12,11:00,krakow,Kraków,Opowieści z Narnii,Teatr Ludowy,teatr,https://e-teatr.pl/opowiesci-z-narnii-s31836,eteatr-krakow
 2027-01-12,11:00,katowice,Gliwice,Pippi,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/pippi-s31550,eteatr-katowice
 2027-01-12,11:30,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
 2027-01-12,11:30,warszawa,Warszawa,Zorza. Opowieści ze światła,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335,eteatr-warszawa
+2027-01-12,12:00,warszawa,Warszawa,Horacjusz,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/horacjusz-s31078,eteatr-warszawa
 2027-01-12,12:00,krakow,Kraków,Opowieść wigilijna,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/opowiesc-wigilijna-s26460,eteatr-krakow
 2027-01-12,13:00,warszawa,Warszawa,Dreams,Teatr Capitol,teatr,https://e-teatr.pl/dreams-s30961,eteatr-warszawa
 2027-01-12,16:00,warszawa,Warszawa,Rodzinne rewolucje,Tito Productions,teatr,https://e-teatr.pl/rodzinne-rewolucje-s29176,eteatr-warszawa
@@ -689,12 +720,15 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-12,19:00,lodz,Łódź,50 słów,Fundacja Kamila Maćkowiaka,teatr,https://e-teatr.pl/50-slow-s21501,eteatr-lodz
 2027-01-12,19:00,warszawa,Warszawa,Bardzo długa i powolna katastrofa tramwaju nr 26,TR Warszawa,teatr,https://e-teatr.pl/bardzo-dluga-i-powolna-katastrofa-tramwaju-nr-26-s31404,eteatr-warszawa
 2027-01-12,19:00,warszawa,Warszawa,Cravate Club,Teatr Współczesny,teatr,https://e-teatr.pl/cravate-club-s30753,eteatr-warszawa
+2027-01-12,19:00,warszawa,Warszawa,Godzinka spokoju,Teatr Kwadrat,teatr,https://e-teatr.pl/godzinka-spokoju-s17465,eteatr-warszawa
 2027-01-12,19:00,warszawa,Warszawa,Jak zawsze,Teatr Komedia,teatr,https://e-teatr.pl/jak-zawsze-s30615,eteatr-warszawa
 2027-01-12,19:00,krakow,Kraków,Koriolan,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/koriolan-s31080,eteatr-krakow
 2027-01-12,19:00,trojmiasto,Gdynia,Okno na parlament,Teatr Muzyczny im. Danuty Baduszkowej,musical,https://e-teatr.pl/okno-na-parlament-s16273,eteatr-trojmiasto
 2027-01-12,19:00,warszawa,Warszawa,Prapremiera dreszczowca,Och-Teatr,teatr,https://e-teatr.pl/prapremiera-dreszczowca-s16207,eteatr-warszawa
+2027-01-12,19:00,warszawa,Warszawa,Prowadź swój pług przez kości umarłych,Teatr Narodowy,teatr,https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s31064,eteatr-warszawa
 2027-01-12,19:00,lodz,Łódź,"Teraz, zaraz, naraz",Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/teraz-zaraz-naraz-s31509,eteatr-lodz
 2027-01-12,19:30,katowice,Chorzów,Kura na plecach,Teatr Rozrywki,musical,https://e-teatr.pl/kura-na-plecach-s23588,eteatr-katowice
+2027-01-12,19:30,warszawa,Warszawa,Mężczyźni objaśniają mi świat,Teatr Narodowy,teatr,https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016,eteatr-warszawa
 2027-01-12,20:30,warszawa,Warszawa,Pomoc domowa,Och-Teatr,teatr,https://e-teatr.pl/pomoc-domowa-s19620,eteatr-warszawa
 2027-01-13,09:00,lodz,Łódź,Bajka Zjajka,Teatr Pinokio w Łodzi,teatr,https://e-teatr.pl/bajka-zjajka-s25707,eteatr-lodz
 2027-01-13,09:00,lodz,Łódź,Kołysanka dla myszy,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/kolysanka-dla-myszy-s30944,eteatr-lodz
@@ -722,6 +756,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-13,10:00,lodz,Łódź,"Teraz, zaraz, naraz",Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/teraz-zaraz-naraz-s31509,eteatr-lodz
 2027-01-13,10:00,warszawa,Warszawa,Zorza. Opowieści ze światła,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335,eteatr-warszawa
 2027-01-13,10:30,lodz,Łódź,Kołysanka dla myszy,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/kolysanka-dla-myszy-s30944,eteatr-lodz
+2027-01-13,11:00,warszawa,Warszawa,1984,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/1984-s21214,eteatr-warszawa
 2027-01-13,11:00,katowice,Gliwice,Pippi,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/pippi-s31550,eteatr-katowice
 2027-01-13,11:00,trojmiasto,Gdańsk,Sprawa Davida Frankfurtera,Teatr Wybrzeże,teatr,https://e-teatr.pl/sprawa-davida-frankfurtera-s31008,eteatr-trojmiasto
 2027-01-13,11:30,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
@@ -741,12 +776,14 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-13,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-13T19:00,opera-wroclawska
 2027-01-13,19:00,krakow,Kraków,Dziady,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/dziady-s26235,eteatr-krakow
 2027-01-13,19:00,warszawa,Warszawa,Genialny pomysł,Teatr Capitol,teatr,https://e-teatr.pl/genialny-pomysl-s30699,eteatr-warszawa
+2027-01-13,19:00,warszawa,Warszawa,Godzinka spokoju,Teatr Kwadrat,teatr,https://e-teatr.pl/godzinka-spokoju-s17465,eteatr-warszawa
 2027-01-13,19:00,lodz,Łódź,Internat,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/internat-s30797,eteatr-lodz
 2027-01-13,19:00,warszawa,Warszawa,Jak zawsze,Teatr Komedia,teatr,https://e-teatr.pl/jak-zawsze-s30615,eteatr-warszawa
 2027-01-13,19:00,krakow,Kraków,Koriolan,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/koriolan-s31080,eteatr-krakow
 2027-01-13,19:00,warszawa,Warszawa,Reprezentacja,Grupa Artystyczna Teraz Poliż,teatr,https://e-teatr.pl/reprezentacja-s31403,eteatr-warszawa
 2027-01-13,19:00,warszawa,Warszawa,Stowarzyszenie Umarłych Poetów,Och-Teatr,teatr,https://e-teatr.pl/stowarzyszenie-umarlych-poetow-s22600,eteatr-warszawa
 2027-01-13,19:00,katowice,Katowice,Sztuka,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/sztuka-s19804,eteatr-katowice
+2027-01-13,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-13,19:00,krakow,Kraków,Wstyd,Teatr Ludowy,teatr,https://e-teatr.pl/wstyd-s26464,eteatr-krakow
 2027-01-13,19:30,katowice,Chorzów,Kura na plecach,Teatr Rozrywki,musical,https://e-teatr.pl/kura-na-plecach-s23588,eteatr-katowice
 2027-01-13,19:30,warszawa,Warszawa,Miłość od ostatniego wejrzenia,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/milosc-od-ostatniego-wejrzenia-s21289,eteatr-warszawa
@@ -771,6 +808,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-14,10:00,katowice,Będzin,Tymoteusz wśród ptaków,Teatr Dzieci Zagłębia im. Jana Dormana,teatr,https://e-teatr.pl/tymoteusz-wsrod-ptakow-s31677,eteatr-katowice
 2027-01-14,10:00,warszawa,Warszawa,Zorza. Opowieści ze światła,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335,eteatr-warszawa
 2027-01-14,10:30,lodz,Łódź,Kołysanka dla myszy,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/kolysanka-dla-myszy-s30944,eteatr-lodz
+2027-01-14,11:00,warszawa,Warszawa,1984,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/1984-s21214,eteatr-warszawa
 2027-01-14,11:00,szczecin,Szczecin,Lalka,Opera na Zamku w Szczecinie,opera,https://e-teatr.pl/lalka-s31529,eteatr-szczecin
 2027-01-14,11:00,warszawa,Warszawa,Matylda,Teatr Syrena,musical,https://e-teatr.pl/matylda-s26618,eteatr-warszawa
 2027-01-14,11:00,katowice,Gliwice,Pippi,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/pippi-s31550,eteatr-katowice
@@ -788,16 +826,20 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-14,19:00,krakow,Kraków,Do dwóch razy sztuka,Krakowski Teatr Variete,musical,https://e-teatr.pl/do-dwoch-razy-sztuka-s27603,eteatr-krakow
 2027-01-14,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-14T19:00,opera-wroclawska
 2027-01-14,19:00,krakow,Kraków,Dziady,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/dziady-s26235,eteatr-krakow
+2027-01-14,19:00,warszawa,Warszawa,Godzinka spokoju,Teatr Kwadrat,teatr,https://e-teatr.pl/godzinka-spokoju-s17465,eteatr-warszawa
 2027-01-14,19:00,lodz,Łódź,Internat,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/internat-s30797,eteatr-lodz
 2027-01-14,19:00,warszawa,Warszawa,Jak się starzeć bez godności,Teatr Komedia,teatr,https://e-teatr.pl/jak-sie-starzec-bez-godnosci-s28410,eteatr-warszawa
 2027-01-14,19:00,warszawa,Warszawa,Kat,Teatr Druga Strefa,teatr,https://e-teatr.pl/kat-s31822,eteatr-warszawa
 2027-01-14,19:00,warszawa,Warszawa,"Komedia odlotowa, czyli lumbago",Teatr Capitol,teatr,https://e-teatr.pl/komedia-odlotowa-czyli-lumbago-s28417,eteatr-warszawa
+2027-01-14,19:00,warszawa,Warszawa,Mary Jane,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/mary-jane-s31630,eteatr-warszawa
 2027-01-14,19:00,lodz,Łódź,Meczycho,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/meczycho-s31189,eteatr-lodz
 2027-01-14,19:00,warszawa,Warszawa,Orgazmy i upiory. Duchowa historia polskiego libido,Teatr Rampa,teatr,https://e-teatr.pl/orgazmy-i-upiory-duchowa-historia-polskiego-libido-s31711,eteatr-warszawa
 2027-01-14,19:00,krakow,Kraków,Pogo,Teatr Ludowy,teatr,https://e-teatr.pl/pogo-s29793,eteatr-krakow
 2027-01-14,19:00,katowice,Zabrze,Pół na pół,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/pol-na-pol-s30529,eteatr-katowice
 2027-01-14,19:00,warszawa,Warszawa,Reprezentacja,Grupa Artystyczna Teraz Poliż,teatr,https://e-teatr.pl/reprezentacja-s31403,eteatr-warszawa
 2027-01-14,19:00,warszawa,Warszawa,Stowarzyszenie Umarłych Poetów,Och-Teatr,teatr,https://e-teatr.pl/stowarzyszenie-umarlych-poetow-s22600,eteatr-warszawa
+2027-01-14,19:00,warszawa,Warszawa,Słodki ptak młodości,Teatr Narodowy,teatr,https://e-teatr.pl/slodki-ptak-mlodosci-s30825,eteatr-warszawa
+2027-01-14,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-14,19:07,lodz,Łódź,Medea,Teatr Studyjny,teatr,https://e-teatr.pl/medea-s31831,eteatr-lodz
 2027-01-14,19:15,wroclaw,Wrocław,Deus sex machina,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/deus-sex-machina-s31393,eteatr-wroclaw
 2027-01-14,19:30,warszawa,Warszawa,Widelec w głowie,Agencja Produkcyjna Palma,teatr,https://e-teatr.pl/widelec-w-glowie-s29923,eteatr-warszawa
@@ -818,8 +860,10 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-15,11:00,szczecin,Szczecin,Lalka,Opera na Zamku w Szczecinie,opera,https://e-teatr.pl/lalka-s31529,eteatr-szczecin
 2027-01-15,11:00,warszawa,Warszawa,Matylda,Teatr Syrena,musical,https://e-teatr.pl/matylda-s26618,eteatr-warszawa
 2027-01-15,11:00,katowice,Gliwice,Pippi,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/pippi-s31550,eteatr-katowice
+2027-01-15,11:00,warszawa,Warszawa,Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/rekopis-znaleziony-w-saragossie-dziedzictwo-gomelezow-s30025,eteatr-warszawa
 2027-01-15,11:45,krakow,Kraków,Tarabumba! Ale Cyrk...,Teatr Groteska,teatr,https://e-teatr.pl/tarabumba-ale-cyrk-s30329,eteatr-krakow
 2027-01-15,16:00,krakow,Kraków,Mayday odNowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/mayday-odnowa-s26056,eteatr-krakow
+2027-01-15,17:00,warszawa,Warszawa,Ostatnia lekcja,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/ostatnia-lekcja-s29901,eteatr-warszawa
 2027-01-15,17:30,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-15,18:00,poznan,Poznań,AIDA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/aida-giuseppe-verdi,opera-poznan
 2027-01-15,18:00,katowice,Gliwice,"Archiwum głosów. Punkt przyjęć marzeń, problemów i wątpliwości",Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/archiwum-glosow-punkt-przyjec-marzen-problemow-i-watpliwosci-s31533,eteatr-katowice
@@ -830,6 +874,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-15,18:30,wroclaw,Wrocław,Kościuszko,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/kosciuszko-s31519,eteatr-wroclaw
 2027-01-15,18:30,lodz,Łódź,Tadek na tropach Minotaura,Teatr Muzyczny,musical,https://e-teatr.pl/tadek-na-tropach-minotaura-s26673,eteatr-lodz
 2027-01-15,18:30,lodz,Łódź,Zemsta nietoperza,Teatr Wielki,musical,https://e-teatr.pl/zemsta-nietoperza-s20450,eteatr-lodz
+2027-01-15,19:00,warszawa,Warszawa,AlphaGo_Lee. Teoria Poświęcenia,STUDIO teatrgaleria,teatr,https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336,eteatr-warszawa
+2027-01-15,19:00,warszawa,Warszawa,Ambasador,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/ambasador-s28437,eteatr-warszawa
 2027-01-15,19:00,krakow,Kraków,Australia,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/australia-s29669,eteatr-krakow
 2027-01-15,19:00,wroclaw,Wrocław,Ballady i romanse,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/ballady-i-romanse-s27267,eteatr-wroclaw
 2027-01-15,19:00,warszawa,Warszawa,Biała bluzka,Och-Teatr,teatr,https://e-teatr.pl/biala-bluzka-s10028,eteatr-warszawa
@@ -839,14 +885,17 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-15,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-15T19:00,opera-wroclawska
 2027-01-15,19:00,krakow,Kraków,Dziady,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/dziady-s26235,eteatr-krakow
 2027-01-15,19:00,katowice,Katowice,Godej do mie,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/godej-do-mie-s28849,eteatr-katowice
+2027-01-15,19:00,warszawa,Warszawa,Gra w randki,Teatr Kwadrat,teatr,https://e-teatr.pl/gra-w-randki-s29181,eteatr-warszawa
 2027-01-15,19:00,lodz,Łódź,Internat,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/internat-s30797,eteatr-lodz
 2027-01-15,19:00,warszawa,Warszawa,Jak się starzeć bez godności,Teatr Komedia,teatr,https://e-teatr.pl/jak-sie-starzec-bez-godnosci-s28410,eteatr-warszawa
 2027-01-15,19:00,wroclaw,Wrocław,Kartoteka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/kartoteka-s1627,eteatr-wroclaw
+2027-01-15,19:00,warszawa,Warszawa,Mary Jane,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/mary-jane-s31630,eteatr-warszawa
 2027-01-15,19:00,warszawa,Warszawa,Matylda,Teatr Syrena,musical,https://e-teatr.pl/matylda-s26618,eteatr-warszawa
 2027-01-15,19:00,lodz,Łódź,Meczycho,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/meczycho-s31189,eteatr-lodz
 2027-01-15,19:00,warszawa,Warszawa,Nie tylko o miłości – recital Zbigniewa Zamachowskiego,Och-Teatr,teatr,https://e-teatr.pl/nie-tylko-o-milosci-recital-zbigniewa-zamachowskiego-s25152,eteatr-warszawa
 2027-01-15,19:00,warszawa,Warszawa,Nina. Wieczna królowa,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/nina-wieczna-krolowa-s31712,eteatr-warszawa
 2027-01-15,19:00,katowice,Katowice,Od jednego Lucypera,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/od-jednego-lucypera-s31376,eteatr-katowice
+2027-01-15,19:00,warszawa,Warszawa,Oresteja,Teatr Narodowy,teatr,https://e-teatr.pl/oresteja-s31547,eteatr-warszawa
 2027-01-15,19:00,warszawa,Warszawa,Orgazmy i upiory. Duchowa historia polskiego libido,Teatr Rampa,teatr,https://e-teatr.pl/orgazmy-i-upiory-duchowa-historia-polskiego-libido-s31711,eteatr-warszawa
 2027-01-15,19:00,krakow,Kraków,Pan Twardowski Faust krakowski,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/pan-twardowski-faust-krakowski-s30801,eteatr-krakow
 2027-01-15,19:00,krakow,Kraków,Panny z Wilka,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/panny-z-wilka-s22480,eteatr-krakow
@@ -856,6 +905,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-15,19:00,warszawa,Warszawa,Pływający melonik,Teatr Druga Strefa,teatr,https://e-teatr.pl/plywajacy-melonik-s31760,eteatr-warszawa
 2027-01-15,19:00,warszawa,Warszawa,Reprezentacja,Grupa Artystyczna Teraz Poliż,teatr,https://e-teatr.pl/reprezentacja-s31403,eteatr-warszawa
 2027-01-15,19:00,lodz,Łódź,Sztuka,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/sztuka-s27882,eteatr-lodz
+2027-01-15,19:00,warszawa,Warszawa,Słodki ptak młodości,Teatr Narodowy,teatr,https://e-teatr.pl/slodki-ptak-mlodosci-s30825,eteatr-warszawa
+2027-01-15,19:00,warszawa,Warszawa,To wiem na pewno,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/to-wiem-na-pewno-s26616,eteatr-warszawa
+2027-01-15,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-15,19:00,warszawa,Warszawa,Wiera Gran,Teatr Kamienica,teatr,https://e-teatr.pl/wiera-gran-s13201,eteatr-warszawa
 2027-01-15,19:00,trojmiasto,Gdańsk,Wszystko szwindel,Teatr Wybrzeże,teatr,https://e-teatr.pl/wszystko-szwindel-s29083,eteatr-trojmiasto
 2027-01-15,19:07,lodz,Łódź,Medea,Teatr Studyjny,teatr,https://e-teatr.pl/medea-s31831,eteatr-lodz
@@ -864,6 +916,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-15,19:15,krakow,Kraków,Nasza mama Sinead,Teatr Nowy Proxima,teatr,https://e-teatr.pl/nasza-mama-sinead-s31114,eteatr-krakow
 2027-01-15,19:30,warszawa,Warszawa,Dzieła wszystkie Szekspira,Teatr Scena Współczesna,teatr,https://e-teatr.pl/dziela-wszystkie-szekspira-s10421,eteatr-warszawa
 2027-01-15,19:30,warszawa,Warszawa,"Komedia odlotowa, czyli lumbago",Teatr Capitol,teatr,https://e-teatr.pl/komedia-odlotowa-czyli-lumbago-s28417,eteatr-warszawa
+2027-01-15,19:30,warszawa,Warszawa,Końcówka,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/koncowka-s31851,eteatr-warszawa
+2027-01-15,19:30,warszawa,Warszawa,"tik, tik… BUM!",Teatr Muzyczny Roma,musical,https://e-teatr.pl/tik-tik-bum-s28390,eteatr-warszawa
 2027-01-15,20:00,warszawa,Warszawa,Casanova,Teatr Capitol,teatr,https://e-teatr.pl/casanova-s31572,eteatr-warszawa
 2027-01-15,20:00,lodz,Łódź,Mój pierwszy rave,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/moj-pierwszy-rave-s28337,eteatr-lodz
 2027-01-15,20:00,warszawa,Warszawa,Widelec w głowie,Agencja Produkcyjna Palma,teatr,https://e-teatr.pl/widelec-w-glowie-s29923,eteatr-warszawa
@@ -884,6 +938,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-16,15:00,wroclaw,Wrocław,Karolcia,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/karolcia-s29318,eteatr-wroclaw
 2027-01-16,15:00,trojmiasto,Gdynia,Okno na parlament,Teatr Muzyczny im. Danuty Baduszkowej,musical,https://e-teatr.pl/okno-na-parlament-s16273,eteatr-trojmiasto
 2027-01-16,15:00,warszawa,Warszawa,Pippi,Teatr Rampa,teatr,https://e-teatr.pl/pippi-s30808,eteatr-warszawa
+2027-01-16,15:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-16,15:30,warszawa,Warszawa,Boeing Boeing,Teatr Capitol,teatr,https://e-teatr.pl/boeing-boeing-s29554,eteatr-warszawa
 2027-01-16,15:30,warszawa,Warszawa,Ciałogranie,Teatr Baj,teatr,https://e-teatr.pl/cialogranie-s27381,eteatr-warszawa
 2027-01-16,15:30,warszawa,Warszawa,Najdroższy,Teatr Capitol,teatr,https://e-teatr.pl/najdrozszy-s31571,eteatr-warszawa
@@ -898,9 +953,12 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-16,16:00,warszawa,Warszawa,Niespodzianka,Teatr Kamienica,teatr,https://e-teatr.pl/niespodzianka-s22630,eteatr-warszawa
 2027-01-16,16:00,wroclaw,Wrocław,Prawdziwa historia,Teatr Polski,teatr,https://e-teatr.pl/prawdziwa-historia-s30510,eteatr-wroclaw
 2027-01-16,16:00,krakow,Kraków,Tarabumba! Ale Cyrk...,Teatr Groteska,teatr,https://e-teatr.pl/tarabumba-ale-cyrk-s30329,eteatr-krakow
+2027-01-16,16:00,warszawa,Warszawa,"tik, tik… BUM!",Teatr Muzyczny Roma,musical,https://e-teatr.pl/tik-tik-bum-s28390,eteatr-warszawa
+2027-01-16,16:30,warszawa,Warszawa,Nieśmiała Dżokejka,STUDIO teatrgaleria,teatr,https://e-teatr.pl/niesmiala-dzokejka-s30558,eteatr-warszawa
 2027-01-16,17:00,warszawa,Warszawa,Alicja w Krainie Cyberczarów,Teatr Baj,teatr,https://e-teatr.pl/alicja-w-krainie-cyberczarow-s30636,eteatr-warszawa
 2027-01-16,17:00,warszawa,Warszawa,Doktor Dolittle. Opowieści zwierząt,Teatr Lalka,teatr,https://e-teatr.pl/doktor-dolittle-opowiesci-zwierzat-s31552,eteatr-warszawa
 2027-01-16,17:00,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
+2027-01-16,17:00,warszawa,Warszawa,Ostatnia lekcja,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/ostatnia-lekcja-s29901,eteatr-warszawa
 2027-01-16,17:00,lodz,Łódź,Śmierć komiwojażera,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/Smierc-komiwojazera-s28342,eteatr-lodz
 2027-01-16,17:00,trojmiasto,Gdańsk,Życie intymne Jarosława,Teatr Wybrzeże,teatr,https://e-teatr.pl/Zycie-intymne-jaroslawa-s24837,eteatr-trojmiasto
 2027-01-16,18:00,poznan,Poznań,AIDA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/aida-giuseppe-verdi,opera-poznan
@@ -916,6 +974,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-16,18:30,krakow,Kraków,Cyrulik sewilski,Opera Krakowska w Krakowie,opera,https://e-teatr.pl/cyrulik-sewilski-s22329,eteatr-krakow
 2027-01-16,18:30,lodz,Łódź,Tadek na tropach Minotaura,Teatr Muzyczny,musical,https://e-teatr.pl/tadek-na-tropach-minotaura-s26673,eteatr-lodz
 2027-01-16,18:30,lodz,Łódź,Zemsta nietoperza,Teatr Wielki,musical,https://e-teatr.pl/zemsta-nietoperza-s20450,eteatr-lodz
+2027-01-16,19:00,warszawa,Warszawa,AlphaGo_Lee. Teoria Poświęcenia,STUDIO teatrgaleria,teatr,https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336,eteatr-warszawa
 2027-01-16,19:00,krakow,Kraków,Australia,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/australia-s29669,eteatr-krakow
 2027-01-16,19:00,wroclaw,Wrocław,Ballady i romanse,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/ballady-i-romanse-s27267,eteatr-wroclaw
 2027-01-16,19:00,katowice,Bytom,Czarodziejska góra. Wykasływanie,"Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie, Wydział Teatru Tańca w Bytomiu",teatr,https://e-teatr.pl/czarodziejska-gora-wykaslywanie-s31097,eteatr-katowice
@@ -923,27 +982,35 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-16,19:00,wroclaw,Wrocław,Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos,Opera Wrocławska,balet,https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2027-01-16T19:00,opera-wroclawska
 2027-01-16,19:00,krakow,Kraków,Dziady,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/dziady-s26235,eteatr-krakow
 2027-01-16,19:00,katowice,Katowice,Godej do mie,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/godej-do-mie-s28849,eteatr-katowice
+2027-01-16,19:00,warszawa,Warszawa,Gra w randki,Teatr Kwadrat,teatr,https://e-teatr.pl/gra-w-randki-s29181,eteatr-warszawa
+2027-01-16,19:00,warszawa,Warszawa,Il matrimonio segreto / Potajemne małżeństwo,Warszawska Opera Kameralna,opera,https://e-teatr.pl/il-matrimonio-segreto-potajemne-malzenstwo-s31852,eteatr-warszawa
 2027-01-16,19:00,wroclaw,Wrocław,Kartoteka,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/kartoteka-s1627,eteatr-wroclaw
 2027-01-16,19:00,warszawa,Warszawa,Laborantka,Teatr Współczesny,teatr,https://e-teatr.pl/laborantka-s29725,eteatr-warszawa
 2027-01-16,19:00,szczecin,Szczecin,Lalka,Opera na Zamku w Szczecinie,opera,https://e-teatr.pl/lalka-s31529,eteatr-szczecin
 2027-01-16,19:00,warszawa,Warszawa,Le Nozze di Figaro,Polska Opera Królewska,opera,https://e-teatr.pl/le-nozze-di-figaro-s31327,eteatr-warszawa
 2027-01-16,19:00,warszawa,Warszawa,Lepiej już było...,Teatr Współczesny,teatr,https://e-teatr.pl/lepiej-juz-bylo-s18613,eteatr-warszawa
+2027-01-16,19:00,warszawa,Warszawa,Mary Jane,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/mary-jane-s31630,eteatr-warszawa
 2027-01-16,19:00,lodz,Łódź,Meczycho,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/meczycho-s31189,eteatr-lodz
 2027-01-16,19:00,warszawa,Warszawa,Najdroższy,Teatr Capitol,teatr,https://e-teatr.pl/najdrozszy-s31571,eteatr-warszawa
 2027-01-16,19:00,katowice,Katowice,Nerwica natręctw,Teatr Korez,teatr,https://e-teatr.pl/nerwica-natrectw-s24036,eteatr-katowice
 2027-01-16,19:00,warszawa,Warszawa,Nina. Wieczna królowa,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/nina-wieczna-krolowa-s31712,eteatr-warszawa
 2027-01-16,19:00,katowice,Katowice,Od jednego Lucypera,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/od-jednego-lucypera-s31376,eteatr-katowice
+2027-01-16,19:00,warszawa,Warszawa,Oresteja,Teatr Narodowy,teatr,https://e-teatr.pl/oresteja-s31547,eteatr-warszawa
 2027-01-16,19:00,warszawa,Warszawa,Orgazmy i upiory. Duchowa historia polskiego libido,Teatr Rampa,teatr,https://e-teatr.pl/orgazmy-i-upiory-duchowa-historia-polskiego-libido-s31711,eteatr-warszawa
 2027-01-16,19:00,krakow,Kraków,Ostatnie Kuszenie Chrystusa. Ewangelia Wątpliwości,Teatr Barakah,teatr,https://e-teatr.pl/ostatnie-kuszenie-chrystusa-ewangelia-watpliwosci-s31517,eteatr-krakow
 2027-01-16,19:00,krakow,Kraków,Pan Twardowski Faust krakowski,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/pan-twardowski-faust-krakowski-s30801,eteatr-krakow
 2027-01-16,19:00,krakow,Kraków,Panny z Wilka,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/panny-z-wilka-s22480,eteatr-krakow
 2027-01-16,19:00,wroclaw,Wrocław,Prawdziwa historia,Teatr Polski,teatr,https://e-teatr.pl/prawdziwa-historia-s30510,eteatr-wroclaw
 2027-01-16,19:00,krakow,Kraków,Recital Marty Bizoń,Teatr Ludowy,teatr,https://e-teatr.pl/recital-marty-bizon-s19278,eteatr-krakow
+2027-01-16,19:00,warszawa,Warszawa,Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/rekopis-znaleziony-w-saragossie-dziedzictwo-gomelezow-s30025,eteatr-warszawa
 2027-01-16,19:00,warszawa,Warszawa,Seks dla opornych,Teatr Polonia,teatr,https://e-teatr.pl/seks-dla-opornych-s12306,eteatr-warszawa
 2027-01-16,19:00,katowice,Gliwice,Szalone nożyczki,Teatr Miejski w Gliwicach,teatr,https://e-teatr.pl/szalone-nozyczki-s27479,eteatr-katowice
+2027-01-16,19:00,warszawa,Warszawa,Słodki ptak młodości,Teatr Narodowy,teatr,https://e-teatr.pl/slodki-ptak-mlodosci-s30825,eteatr-warszawa
+2027-01-16,19:00,warszawa,Warszawa,To wiem na pewno,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/to-wiem-na-pewno-s26616,eteatr-warszawa
 2027-01-16,19:00,warszawa,Warszawa,Tosca,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/tosca/termin/2027-01-16_19-00/,tw-on
 2027-01-16,19:00,lodz,Łódź,VHS,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/vhs-s29326,eteatr-lodz
 2027-01-16,19:00,krakow,Kraków,Wegetarianka,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/wegetarianka-s30712,eteatr-krakow
+2027-01-16,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-16,19:00,trojmiasto,Gdańsk,Wszystko szwindel,Teatr Wybrzeże,teatr,https://e-teatr.pl/wszystko-szwindel-s29083,eteatr-trojmiasto
 2027-01-16,19:00,wroclaw,Wrocław,Wyskubki,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/wyskubki-s26643,eteatr-wroclaw
 2027-01-16,19:00,trojmiasto,Gdynia,Wzgórze Psów,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/wzgorze-psow-s31689,eteatr-trojmiasto
@@ -953,9 +1020,11 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-16,19:15,krakow,Kraków,Mayday odNowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/mayday-odnowa-s26056,eteatr-krakow
 2027-01-16,19:15,krakow,Kraków,Nasza mama Sinead,Teatr Nowy Proxima,teatr,https://e-teatr.pl/nasza-mama-sinead-s31114,eteatr-krakow
 2027-01-16,19:30,warszawa,Warszawa,Boeing Boeing,Teatr Capitol,teatr,https://e-teatr.pl/boeing-boeing-s29554,eteatr-warszawa
+2027-01-16,19:30,warszawa,Warszawa,Końcówka,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/koncowka-s31851,eteatr-warszawa
 2027-01-16,19:30,warszawa,Warszawa,Kruk z Tower,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/kruk-z-tower-s25464,eteatr-warszawa
 2027-01-16,19:30,krakow,Kraków,List,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/list-s31381,eteatr-krakow
 2027-01-16,19:30,warszawa,Warszawa,Niespodzianka,Teatr Kamienica,teatr,https://e-teatr.pl/niespodzianka-s22630,eteatr-warszawa
+2027-01-16,19:30,warszawa,Warszawa,"tik, tik… BUM!",Teatr Muzyczny Roma,musical,https://e-teatr.pl/tik-tik-bum-s28390,eteatr-warszawa
 2027-01-16,20:00,poznan,Poznań,24/7 Nowych Grzechów,Polski Teatr Tańca,balet,https://e-teatr.pl/24-7-nowych-grzechow-s28884,eteatr-poznan
 2027-01-16,20:00,warszawa,Warszawa,Casanova,Teatr Capitol,teatr,https://e-teatr.pl/casanova-s31572,eteatr-warszawa
 2027-01-16,20:00,lodz,Łódź,Mój pierwszy rave,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/moj-pierwszy-rave-s28337,eteatr-lodz
@@ -984,10 +1053,12 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-17,15:00,warszawa,Warszawa,Niespodzianka,Teatr Kamienica,teatr,https://e-teatr.pl/niespodzianka-s22630,eteatr-warszawa
 2027-01-17,15:00,warszawa,Warszawa,Pippi,Teatr Rampa,teatr,https://e-teatr.pl/pippi-s30808,eteatr-warszawa
 2027-01-17,15:00,trojmiasto,Gdańsk,Życie intymne Jarosława,Teatr Wybrzeże,teatr,https://e-teatr.pl/Zycie-intymne-jaroslawa-s24837,eteatr-trojmiasto
+2027-01-17,16:00,warszawa,Warszawa,AlphaGo_Lee. Teoria Poświęcenia,STUDIO teatrgaleria,teatr,https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336,eteatr-warszawa
 2027-01-17,16:00,krakow,Kraków,Arianie,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/arianie-s25056,eteatr-krakow
 2027-01-17,16:00,warszawa,Warszawa,Jak działa odkurzacz?,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/jak-dziala-odkurzacz-s16377,eteatr-warszawa
 2027-01-17,16:00,warszawa,Warszawa,Koniec czerwonego człowieka,Och-Teatr,teatr,https://e-teatr.pl/koniec-czerwonego-czlowieka-s29375,eteatr-warszawa
 2027-01-17,16:00,katowice,Katowice,Kopciuszek,Śląski Teatr Lalki i Aktora Ateneum,teatr,https://e-teatr.pl/kopciuszek-s25553,eteatr-katowice
+2027-01-17,16:00,warszawa,Warszawa,"tik, tik… BUM!",Teatr Muzyczny Roma,musical,https://e-teatr.pl/tik-tik-bum-s28390,eteatr-warszawa
 2027-01-17,16:00,krakow,Kraków,Wszystko o kobietach,Teatr Ludowy,teatr,https://e-teatr.pl/wszystko-o-kobietach-s2989,eteatr-krakow
 2027-01-17,16:00,warszawa,Warszawa,Złodziej,Teatr Komedia,teatr,https://e-teatr.pl/zlodziej-s29508,eteatr-warszawa
 2027-01-17,17:00,krakow,Kraków,Australia,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/australia-s29669,eteatr-krakow
@@ -997,17 +1068,24 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-17,17:00,warszawa,Warszawa,Czarodziejska góra,TR Warszawa,teatr,https://e-teatr.pl/czarodziejska-gora-s28764,eteatr-warszawa
 2027-01-17,17:00,katowice,Bytom,Czarodziejska góra. Wykasływanie,"Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie, Wydział Teatru Tańca w Bytomiu",teatr,https://e-teatr.pl/czarodziejska-gora-wykaslywanie-s31097,eteatr-katowice
 2027-01-17,17:00,warszawa,Warszawa,Der Szturem. Cwiszyn/ Burza. Pomiędzy,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/der-szturem-cwiszyn-burza-pomiedzy-s25132,eteatr-warszawa
+2027-01-17,17:00,warszawa,Warszawa,Gra w randki,Teatr Kwadrat,teatr,https://e-teatr.pl/gra-w-randki-s29181,eteatr-warszawa
 2027-01-17,17:00,krakow,Kraków,Halka,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/halka-s25582,eteatr-krakow
 2027-01-17,17:00,wroclaw,Wrocław,Kościuszko,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/kosciuszko-s31519,eteatr-wroclaw
 2027-01-17,17:00,warszawa,Warszawa,Lepiej już było...,Teatr Współczesny,teatr,https://e-teatr.pl/lepiej-juz-bylo-s18613,eteatr-warszawa
 2027-01-17,17:00,krakow,Kraków,Mayday odNowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/mayday-odnowa-s26056,eteatr-krakow
 2027-01-17,17:00,warszawa,Warszawa,Najdroższy,Teatr Capitol,teatr,https://e-teatr.pl/najdrozszy-s31571,eteatr-warszawa
+2027-01-17,17:00,warszawa,Warszawa,Oresteja,Teatr Narodowy,teatr,https://e-teatr.pl/oresteja-s31547,eteatr-warszawa
+2027-01-17,17:00,warszawa,Warszawa,Ostatnia lekcja,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/ostatnia-lekcja-s29901,eteatr-warszawa
+2027-01-17,17:00,warszawa,Warszawa,Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/rekopis-znaleziony-w-saragossie-dziedzictwo-gomelezow-s30025,eteatr-warszawa
+2027-01-17,17:00,warszawa,Warszawa,Słodki ptak młodości,Teatr Narodowy,teatr,https://e-teatr.pl/slodki-ptak-mlodosci-s30825,eteatr-warszawa
+2027-01-17,17:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-17,17:00,trojmiasto,Gdynia,Wzgórze Psów,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/wzgorze-psow-s31689,eteatr-trojmiasto
 2027-01-17,17:00,lodz,Łódź,Zemsta nietoperza,Teatr Wielki,musical,https://e-teatr.pl/zemsta-nietoperza-s20450,eteatr-lodz
 2027-01-17,17:00,lodz,Łódź,Łaknąć,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/Laknac-s31639,eteatr-lodz
 2027-01-17,18:00,poznan,Poznań,AIDA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/aida-giuseppe-verdi,opera-poznan
 2027-01-17,18:00,katowice,Bytom,Cyganeria,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/16/cyganeria,opera-slaska
 2027-01-17,18:00,warszawa,Warszawa,Katia Kabanowa,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-17_18-00/,tw-on
+2027-01-17,18:00,warszawa,Warszawa,Końcówka,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/koncowka-s31851,eteatr-warszawa
 2027-01-17,18:00,szczecin,Szczecin,Lalka,Opera na Zamku w Szczecinie,opera,https://e-teatr.pl/lalka-s31529,eteatr-szczecin
 2027-01-17,18:00,warszawa,Warszawa,Nina. Wieczna królowa,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/nina-wieczna-krolowa-s31712,eteatr-warszawa
 2027-01-17,18:00,katowice,Zabrze,Okno na parlament,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/okno-na-parlament-s23814,eteatr-katowice
@@ -1021,22 +1099,29 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-17,19:00,katowice,Katowice,Godej do mie,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/godej-do-mie-s28849,eteatr-katowice
 2027-01-17,19:00,warszawa,Warszawa,Laborantka,Teatr Współczesny,teatr,https://e-teatr.pl/laborantka-s29725,eteatr-warszawa
 2027-01-17,19:00,warszawa,Warszawa,Le Nozze di Figaro,Polska Opera Królewska,opera,https://e-teatr.pl/le-nozze-di-figaro-s31327,eteatr-warszawa
+2027-01-17,19:00,warszawa,Warszawa,Mary Jane,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/mary-jane-s31630,eteatr-warszawa
 2027-01-17,19:00,lodz,Łódź,Meczycho,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/meczycho-s31189,eteatr-lodz
 2027-01-17,19:00,katowice,Katowice,Nerwica natręctw,Teatr Korez,teatr,https://e-teatr.pl/nerwica-natrectw-s24036,eteatr-katowice
+2027-01-17,19:00,warszawa,Warszawa,Nieśmiała Dżokejka,STUDIO teatrgaleria,teatr,https://e-teatr.pl/niesmiala-dzokejka-s30558,eteatr-warszawa
 2027-01-17,19:00,katowice,Katowice,Od jednego Lucypera,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/od-jednego-lucypera-s31376,eteatr-katowice
 2027-01-17,19:00,krakow,Kraków,Ostatnie Kuszenie Chrystusa. Ewangelia Wątpliwości,Teatr Barakah,teatr,https://e-teatr.pl/ostatnie-kuszenie-chrystusa-ewangelia-watpliwosci-s31517,eteatr-krakow
 2027-01-17,19:00,krakow,Kraków,Panny z Wilka,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/panny-z-wilka-s22480,eteatr-krakow
 2027-01-17,19:00,warszawa,Warszawa,Pogo,Teatr Polonia,teatr,https://e-teatr.pl/pogo-s28047,eteatr-warszawa
 2027-01-17,19:00,warszawa,Warszawa,Seks dla opornych,Teatr Polonia,teatr,https://e-teatr.pl/seks-dla-opornych-s12306,eteatr-warszawa
+2027-01-17,19:00,warszawa,Warszawa,To wiem na pewno,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/to-wiem-na-pewno-s26616,eteatr-warszawa
 2027-01-17,19:00,lodz,Łódź,VHS,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/vhs-s29326,eteatr-lodz
 2027-01-17,19:00,krakow,Kraków,Wichrowe Wzgórza,Teatr Ludowy,teatr,https://e-teatr.pl/wichrowe-wzgorza-s31741,eteatr-krakow
 2027-01-17,19:00,trojmiasto,Gdańsk,Wszystko szwindel,Teatr Wybrzeże,teatr,https://e-teatr.pl/wszystko-szwindel-s29083,eteatr-trojmiasto
 2027-01-17,19:07,lodz,Łódź,Medea,Teatr Studyjny,teatr,https://e-teatr.pl/medea-s31831,eteatr-lodz
 2027-01-17,19:30,warszawa,Warszawa,Kruk z Tower,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/kruk-z-tower-s25464,eteatr-warszawa
+2027-01-17,19:30,warszawa,Warszawa,"tik, tik… BUM!",Teatr Muzyczny Roma,musical,https://e-teatr.pl/tik-tik-bum-s28390,eteatr-warszawa
 2027-01-18,10:00,warszawa,Warszawa,Calineczka,Teatr Capitol,teatr,https://e-teatr.pl/calineczka-s31197,eteatr-warszawa
 2027-01-18,10:00,warszawa,Warszawa,Doktor Dolittle i jego zwierzęta,Teatr Capitol,teatr,https://e-teatr.pl/doktor-dolittle-i-jego-zwierzeta-s18162,eteatr-warszawa
 2027-01-18,10:00,warszawa,Warszawa,W 80 dni dookoła świata. Tam i z powrotem,Teatr Capitol,teatr,https://e-teatr.pl/w-80-dni-dookola-swiata-tam-i-z-powrotem-s31006,eteatr-warszawa
+2027-01-18,12:00,warszawa,Warszawa,Damy i huzary,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/damy-i-huzary-s31272,eteatr-warszawa
 2027-01-18,17:00,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
+2027-01-18,19:00,warszawa,Warszawa,Damy i huzary,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/damy-i-huzary-s31272,eteatr-warszawa
+2027-01-18,19:00,warszawa,Warszawa,Il matrimonio segreto / Potajemne małżeństwo,Warszawska Opera Kameralna,opera,https://e-teatr.pl/il-matrimonio-segreto-potajemne-malzenstwo-s31852,eteatr-warszawa
 2027-01-18,19:00,katowice,Katowice,Mrożona papuga,Teatr Korez,teatr,https://e-teatr.pl/mrozona-papuga-s20678,eteatr-katowice
 2027-01-18,19:00,warszawa,Warszawa,Mąż i żona,Teatr Polonia,teatr,https://e-teatr.pl/maz-i-zona-s26922,eteatr-warszawa
 2027-01-18,19:30,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
@@ -1074,11 +1159,15 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-19,19:00,warszawa,Warszawa,Power Play,TR Warszawa,teatr,https://e-teatr.pl/power-play-s31018,eteatr-warszawa
 2027-01-19,19:00,warszawa,Warszawa,Przedstawienie świąteczne w szpitalu św. Andrzeja,Och-Teatr,teatr,https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s14296,eteatr-warszawa
 2027-01-19,19:00,warszawa,Warszawa,Shirley Valentine,Teatr Polonia,teatr,https://e-teatr.pl/shirley-valentine-s3040,eteatr-warszawa
+2027-01-19,19:00,warszawa,Warszawa,Siostrunie,Teatr Kwadrat,teatr,https://e-teatr.pl/siostrunie-s28644,eteatr-warszawa
+2027-01-19,19:00,warszawa,Warszawa,Sonata jesienna,Teatr Narodowy,teatr,https://e-teatr.pl/sonata-jesienna-s25018,eteatr-warszawa
 2027-01-19,19:00,krakow,Kraków,Sprzedawcy gumek,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/sprzedawcy-gumek-s30365,eteatr-krakow
 2027-01-19,19:00,lodz,Łódź,Sztuka,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/sztuka-s27882,eteatr-lodz
 2027-01-19,19:00,warszawa,Warszawa,Wstyd,Teatr Współczesny,teatr,https://e-teatr.pl/wstyd-s22346,eteatr-warszawa
 2027-01-19,19:00,wroclaw,Wrocław,Wyskubki,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/wyskubki-s26643,eteatr-wroclaw
 2027-01-19,19:00,warszawa,Warszawa,Zdziczenie obyczajów,Teatr Kamienica,teatr,https://e-teatr.pl/zdziczenie-obyczajow-s31750,eteatr-warszawa
+2027-01-19,19:30,warszawa,Warszawa,Aniołki Mussoliniego,Teatr Muzyczny Roma,musical,https://e-teatr.pl/aniolki-mussoliniego-s30440,eteatr-warszawa
+2027-01-19,19:30,warszawa,Warszawa,Końcówka,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/koncowka-s31851,eteatr-warszawa
 2027-01-19,20:00,warszawa,Warszawa,Sztuka wywiadu,Teatr Polonia,teatr,https://e-teatr.pl/sztuka-wywiadu-s29574,eteatr-warszawa
 2027-01-20,09:00,warszawa,Warszawa,Jak działa odkurzacz?,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/jak-dziala-odkurzacz-s16377,eteatr-warszawa
 2027-01-20,09:00,krakow,Kraków,Królowa Śniegu,Teatr Ludowy,teatr,https://e-teatr.pl/krolowa-Sniegu-s4533,eteatr-krakow
@@ -1101,6 +1190,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-20,11:30,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
 2027-01-20,11:30,krakow,Kraków,"Ronja, córka zbójnika",Teatr Groteska,teatr,https://e-teatr.pl/ronja-corka-zbojnika-s22939,eteatr-krakow
 2027-01-20,12:00,warszawa,Warszawa,Annie Jr.,Teatr Kamienica,teatr,https://e-teatr.pl/annie-jr-s31846,eteatr-warszawa
+2027-01-20,12:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-20,18:00,poznan,Poznań,AIDA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/aida-giuseppe-verdi,opera-poznan
 2027-01-20,18:00,warszawa,Warszawa,Juvenalia 5,"Teatr Wielki – Opera Narodowa, Sala Młynarskiego",balet,https://teatrwielki.pl/kalendarium/2026-2027/juvenalia-5/termin/2027-01-20_18-00/,tw-on
 2027-01-20,18:00,trojmiasto,Gdańsk,Nosferatu,Teatr Wybrzeże,teatr,https://e-teatr.pl/nosferatu-s30646,eteatr-trojmiasto
@@ -1117,6 +1207,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-20,19:00,trojmiasto,Gdańsk,Musical Kosmos,Gdański Teatr Szekspirowski,teatr,https://e-teatr.pl/musical-kosmos-s21896,eteatr-trojmiasto
 2027-01-20,19:00,krakow,Kraków,Od nowa,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/od-nowa-s30060,eteatr-krakow
 2027-01-20,19:00,krakow,Kraków,Paw królowej,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/paw-krolowej-s12826,eteatr-krakow
+2027-01-20,19:00,warszawa,Warszawa,Siostrunie,Teatr Kwadrat,teatr,https://e-teatr.pl/siostrunie-s28644,eteatr-warszawa
+2027-01-20,19:00,warszawa,Warszawa,Sonata jesienna,Teatr Narodowy,teatr,https://e-teatr.pl/sonata-jesienna-s25018,eteatr-warszawa
 2027-01-20,19:00,krakow,Kraków,Sprzedawcy gumek,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/sprzedawcy-gumek-s30365,eteatr-krakow
 2027-01-20,19:00,warszawa,Warszawa,Słoneczni chłopcy,Och-Teatr,teatr,https://e-teatr.pl/sloneczni-chlopcy-s26483,eteatr-warszawa
 2027-01-20,19:00,krakow,Kraków,Wielki Gatsby,Małopolski Ogród Sztuki,teatr,https://e-teatr.pl/wielki-gatsby-s28885,eteatr-krakow
@@ -1124,7 +1216,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-20,19:00,krakow,Kraków,Wszystko o kobietach,Teatr Ludowy,teatr,https://e-teatr.pl/wszystko-o-kobietach-s2989,eteatr-krakow
 2027-01-20,19:00,wroclaw,Wrocław,Wyskubki,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/wyskubki-s26643,eteatr-wroclaw
 2027-01-20,19:15,krakow,Kraków,Kora. Boska,Teatr Nowy Proxima,teatr,https://e-teatr.pl/kora-boska-s26140,eteatr-krakow
+2027-01-20,19:30,warszawa,Warszawa,Aniołki Mussoliniego,Teatr Muzyczny Roma,musical,https://e-teatr.pl/aniolki-mussoliniego-s30440,eteatr-warszawa
 2027-01-20,19:30,warszawa,Warszawa,Krótki spektakl o matce i córce,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/krotki-spektakl-o-matce-i-corce-s31382,eteatr-warszawa
+2027-01-20,19:30,warszawa,Warszawa,Matka Joanna od Aniołów,Teatr Narodowy,teatr,https://e-teatr.pl/matka-joanna-od-aniolow-s24592,eteatr-warszawa
 2027-01-21,09:00,warszawa,Warszawa,Jak działa odkurzacz?,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/jak-dziala-odkurzacz-s16377,eteatr-warszawa
 2027-01-21,09:00,krakow,Kraków,"Ronja, córka zbójnika",Teatr Groteska,teatr,https://e-teatr.pl/ronja-corka-zbojnika-s22939,eteatr-krakow
 2027-01-21,09:30,warszawa,Warszawa,Doktor Dolittle. Opowieści zwierząt,Teatr Lalka,teatr,https://e-teatr.pl/doktor-dolittle-opowiesci-zwierzat-s31552,eteatr-warszawa
@@ -1153,6 +1247,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-21,18:00,krakow,Kraków,Proces. Spektakl muzyczny,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/proces-spektakl-muzyczny-s30076,eteatr-krakow
 2027-01-21,18:30,wroclaw,Wrocław,Kościuszko,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/kosciuszko-s31519,eteatr-wroclaw
 2027-01-21,18:30,krakow,Kraków,Zemsta nietoperza,Opera Krakowska w Krakowie,musical,https://e-teatr.pl/zemsta-nietoperza-s3162,eteatr-krakow
+2027-01-21,19:00,warszawa,Warszawa,451° Fahrenheita,Teatr Narodowy,teatr,https://e-teatr.pl/451-fahrenheita-s31752,eteatr-warszawa
 2027-01-21,19:00,krakow,Kraków,Atrament dla leworęcznych,Teatr KTO,teatr,https://e-teatr.pl/atrament-dla-leworecznych-s15037,eteatr-krakow
 2027-01-21,19:00,warszawa,Warszawa,Bracia Lehman,Teatr Współczesny,teatr,https://e-teatr.pl/bracia-lehman-s31135,eteatr-warszawa
 2027-01-21,19:00,warszawa,Warszawa,Depesze,Teatr Rampa,teatr,https://e-teatr.pl/depesze-s27253,eteatr-warszawa
@@ -1164,15 +1259,19 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-21,19:00,warszawa,Warszawa,Matka,Teatr Polonia,teatr,https://e-teatr.pl/matka-s30183,eteatr-warszawa
 2027-01-21,19:00,warszawa,Warszawa,Metoda na wnuczka,Teatr Kamienica,teatr,https://e-teatr.pl/metoda-na-wnuczka-s26003,eteatr-warszawa
 2027-01-21,19:00,lodz,Łódź,Mroczne perwersje codzienności,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/mroczne-perwersje-codziennosci-s15603,eteatr-lodz
+2027-01-21,19:00,warszawa,Warszawa,Promethidion,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/promethidion-s31107,eteatr-warszawa
 2027-01-21,19:00,warszawa,Warszawa,Rigoletto,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-21_19-00/,tw-on
 2027-01-21,19:00,wroclaw,Wrocław,Ryszard III,Teatr Polski w Podziemiu,teatr,https://e-teatr.pl/ryszard-iii-s31608,eteatr-wroclaw
+2027-01-21,19:00,warszawa,Warszawa,Siostrunie,Teatr Kwadrat,teatr,https://e-teatr.pl/siostrunie-s28644,eteatr-warszawa
 2027-01-21,19:00,krakow,Kraków,SIX,Krakowski Teatr Variete,musical,https://e-teatr.pl/six-s29907,eteatr-krakow
 2027-01-21,19:00,katowice,Katowice,Skazany na bluesa,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/skazany-na-bluesa-s15564,eteatr-katowice
 2027-01-21,19:00,warszawa,Warszawa,Skóra po dziadku,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/skora-po-dziadku-s31705,eteatr-warszawa
+2027-01-21,19:00,warszawa,Warszawa,Sonata jesienna,Teatr Narodowy,teatr,https://e-teatr.pl/sonata-jesienna-s25018,eteatr-warszawa
 2027-01-21,19:00,krakow,Kraków,Sprzedawcy gumek,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/sprzedawcy-gumek-s30365,eteatr-krakow
 2027-01-21,19:00,trojmiasto,Gdańsk,"Syn, matka i ojciec siedzą przy stole i długo milczą",Teatr Wybrzeże,teatr,https://e-teatr.pl/syn-matka-i-ojciec-siedza-przy-stole-i-dlugo-milcza-s31482,eteatr-trojmiasto
 2027-01-21,19:00,warszawa,Warszawa,Słoneczni chłopcy,Och-Teatr,teatr,https://e-teatr.pl/sloneczni-chlopcy-s26483,eteatr-warszawa
 2027-01-21,19:00,krakow,Kraków,Wesele,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/wesele-s28726,eteatr-krakow
+2027-01-21,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-21,19:00,krakow,Kraków,Wielki Gatsby,Małopolski Ogród Sztuki,teatr,https://e-teatr.pl/wielki-gatsby-s28885,eteatr-krakow
 2027-01-21,19:00,warszawa,Warszawa,Wstyd,Teatr Współczesny,teatr,https://e-teatr.pl/wstyd-s22346,eteatr-warszawa
 2027-01-21,19:00,krakow,Kraków,Wszystko o kobietach,Teatr Ludowy,teatr,https://e-teatr.pl/wszystko-o-kobietach-s2989,eteatr-krakow
@@ -1181,8 +1280,10 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-21,19:01,krakow,Kraków,Paw królowej,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/paw-krolowej-s12826,eteatr-krakow
 2027-01-21,19:07,lodz,Łódź,Ludzie się zmieniają,Państwowa Wyższa Szkoła Filmowa Telewizyjna i Teatralna im. Leona Schillera/Szkoła Filmowa w Łodzi,teatr,https://e-teatr.pl/ludzie-sie-zmieniaja-s31606,eteatr-lodz
 2027-01-21,19:15,krakow,Kraków,Kora. Boska,Teatr Nowy Proxima,teatr,https://e-teatr.pl/kora-boska-s26140,eteatr-krakow
+2027-01-21,19:30,warszawa,Warszawa,Aniołki Mussoliniego,Teatr Muzyczny Roma,musical,https://e-teatr.pl/aniolki-mussoliniego-s30440,eteatr-warszawa
 2027-01-21,19:30,warszawa,Warszawa,Co na to Maria?,Teatr Komedia,teatr,https://e-teatr.pl/co-na-to-maria-s31505,eteatr-warszawa
 2027-01-21,19:30,warszawa,Warszawa,Krótki spektakl o matce i córce,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/krotki-spektakl-o-matce-i-corce-s31382,eteatr-warszawa
+2027-01-21,19:30,warszawa,Warszawa,Matka Joanna od Aniołów,Teatr Narodowy,teatr,https://e-teatr.pl/matka-joanna-od-aniolow-s24592,eteatr-warszawa
 2027-01-22,09:00,krakow,Kraków,"Ronja, córka zbójnika",Teatr Groteska,teatr,https://e-teatr.pl/ronja-corka-zbojnika-s22939,eteatr-krakow
 2027-01-22,09:30,warszawa,Warszawa,Kocia szajka i duchy w teatrze,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384,eteatr-warszawa
 2027-01-22,10:00,warszawa,Warszawa,Alicja w Krainie Cyberczarów,Teatr Baj,teatr,https://e-teatr.pl/alicja-w-krainie-cyberczarow-s30636,eteatr-warszawa
@@ -1201,8 +1302,11 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-22,12:00,warszawa,Warszawa,Wszechmocni w sieci,Teatr Kamienica,teatr,https://e-teatr.pl/wszechmocni-w-sieci-s23325,eteatr-warszawa
 2027-01-22,16:00,krakow,Kraków,"Boeing, boeing – Odlotowe narzeczone",Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/boeing-boeing-odlotowe-narzeczone-s25073,eteatr-krakow
 2027-01-22,17:00,warszawa,Warszawa,Klaps! 50 twarzy Greya,Teatr Polonia,teatr,https://e-teatr.pl/klaps-50-twarzy-greya-s14834,eteatr-warszawa
+2027-01-22,17:00,warszawa,Warszawa,Uciekinierki,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/uciekinierki-s25771,eteatr-warszawa
+2027-01-22,17:00,warszawa,Warszawa,Wariacje enigmatyczne,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/wariacje-enigmatyczne-s27244,eteatr-warszawa
 2027-01-22,17:00,warszawa,Warszawa,Wszechmocni w sieci,Teatr Kamienica,teatr,https://e-teatr.pl/wszechmocni-w-sieci-s23325,eteatr-warszawa
 2027-01-22,18:00,poznan,Poznań,AIDA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/aida-giuseppe-verdi,opera-poznan
+2027-01-22,18:00,warszawa,Warszawa,Capri - Wyspa uciekinierów,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/capri-wyspa-uciekinierow-s23276,eteatr-warszawa
 2027-01-22,18:00,katowice,Katowice,Cholonek,Teatr Korez,teatr,https://e-teatr.pl/cholonek-s31834,eteatr-katowice
 2027-01-22,18:00,katowice,Bytom,Cyganeria,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/16/cyganeria,opera-slaska
 2027-01-22,18:00,wroclaw,Wrocław,Kościuszko,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/kosciuszko-s31519,eteatr-wroclaw
@@ -1212,17 +1316,21 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-22,18:30,poznan,Poznań,Pogoda na szczęście – pamięci Magdy Umer,Teatr Muzyczny,musical,https://e-teatr.pl/pogoda-na-szczescie-pamieci-magdy-umer-s31830,eteatr-poznan
 2027-01-22,18:30,lodz,Łódź,Straszny dwór,Teatr Wielki,opera,https://e-teatr.pl/straszny-dwor-s15563,eteatr-lodz
 2027-01-22,18:30,krakow,Kraków,Zemsta nietoperza,Opera Krakowska w Krakowie,musical,https://e-teatr.pl/zemsta-nietoperza-s3162,eteatr-krakow
+2027-01-22,19:00,warszawa,Warszawa,451° Fahrenheita,Teatr Narodowy,teatr,https://e-teatr.pl/451-fahrenheita-s31752,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,Aleja Zasłużonych,Teatr Polonia,teatr,https://e-teatr.pl/aleja-zasluzonych-s25010,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,Bezdech,Teatr Collegium Nobilium,teatr,https://e-teatr.pl/bezdech-s31704,eteatr-warszawa
 2027-01-22,19:00,krakow,Kraków,Boska,Teatr Ludowy,teatr,https://e-teatr.pl/boska-s25196,eteatr-krakow
+2027-01-22,19:00,warszawa,Warszawa,Cygan w Polskim. Życie jest piosenką,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/cygan-w-polskim-Zycie-jest-piosenka-s15803,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,Depesze,Teatr Rampa,teatr,https://e-teatr.pl/depesze-s27253,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,Dwunastu gniewnych ludzi,Teatr Współczesny,teatr,https://e-teatr.pl/dwunastu-gniewnych-ludzi-s31425,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,Ferdydurke,Och-Teatr,teatr,https://e-teatr.pl/ferdydurke-s29658,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,"Halo, tu Bielicka! Czyli być jak Hanka",Teatr Kamienica,teatr,https://e-teatr.pl/halo-tu-bielicka-czyli-byc-jak-hanka-s27593,eteatr-warszawa
 2027-01-22,19:00,lodz,Łódź,Kasta la vista,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/kasta-la-vista-s28663,eteatr-lodz
+2027-01-22,19:00,warszawa,Warszawa,Koniec z Eddym,STUDIO teatrgaleria,teatr,https://e-teatr.pl/koniec-z-eddym-s24052,eteatr-warszawa
 2027-01-22,19:00,lodz,Łódź,Korepetycje z miłości,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/korepetycje-z-milosci-s28431,eteatr-lodz
 2027-01-22,19:00,warszawa,Warszawa,Kosmiczny Dom,TR Warszawa,teatr,https://e-teatr.pl/kosmiczny-dom-s29897,eteatr-warszawa
 2027-01-22,19:00,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
+2027-01-22,19:00,warszawa,Warszawa,Moja kochana Judith,Teatr Kwadrat,teatr,https://e-teatr.pl/moja-kochana-judith-s29730,eteatr-warszawa
 2027-01-22,19:00,lodz,Łódź,Mroczne perwersje codzienności,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/mroczne-perwersje-codziennosci-s15603,eteatr-lodz
 2027-01-22,19:00,krakow,Kraków,Nasze żony,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/nasze-zony-s28806,eteatr-krakow
 2027-01-22,19:00,wroclaw,Wrocław,Niedokończona łza,Instytut im. Jerzego Grotowskiego,teatr,https://e-teatr.pl/niedokonczona-lza-s31591,eteatr-wroclaw
@@ -1237,6 +1345,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-22,19:00,lodz,Łódź,Uciekinierki,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/uciekinierki-s28893,eteatr-lodz
 2027-01-22,19:00,krakow,Kraków,Wesele,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/wesele-s28726,eteatr-krakow
 2027-01-22,19:00,krakow,Kraków,Wichrowe Wzgórza,Teatr Ludowy,teatr,https://e-teatr.pl/wichrowe-wzgorza-s31741,eteatr-krakow
+2027-01-22,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-22,19:00,krakow,Kraków,Wielki Gatsby,Małopolski Ogród Sztuki,teatr,https://e-teatr.pl/wielki-gatsby-s28885,eteatr-krakow
 2027-01-22,19:00,warszawa,Warszawa,Wizyta,Teatr Druga Strefa,teatr,https://e-teatr.pl/wizyta-s29861,eteatr-warszawa
 2027-01-22,19:00,katowice,Gliwice,"Wszystko jest w porządku, dopóki umieramy we właściwej kolejności",Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/wszystko-jest-w-porzadku-dopoki-umieramy-we-wlasciwej-kolejnosci-s31745,eteatr-katowice
@@ -1248,7 +1357,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-22,19:15,lodz,Łódź,Niech żyje życie. Rapsodia,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/niech-zyje-zycie-rapsodia-s31407,eteatr-lodz
 2027-01-22,19:15,krakow,Kraków,Po latach o tej samej porze,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/po-latach-o-tej-samej-porze-s22453,eteatr-krakow
 2027-01-22,19:30,warszawa,Warszawa,Co na to Maria?,Teatr Komedia,teatr,https://e-teatr.pl/co-na-to-maria-s31505,eteatr-warszawa
+2027-01-22,19:30,warszawa,Warszawa,"Iwona, księżniczka Burgunda",Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/iwona-ksiezniczka-burgunda-s31155,eteatr-warszawa
 2027-01-22,19:30,warszawa,Warszawa,Kochane pieniążki,Teatr Capitol,teatr,https://e-teatr.pl/kochane-pieniazki-s25272,eteatr-warszawa
+2027-01-22,19:30,warszawa,Warszawa,Matka Joanna od Aniołów,Teatr Narodowy,teatr,https://e-teatr.pl/matka-joanna-od-aniolow-s24592,eteatr-warszawa
 2027-01-22,20:00,poznan,Poznań,Dziady II,Polski Teatr Tańca,balet,https://e-teatr.pl/dziady-ii-s31256,eteatr-poznan
 2027-01-22,20:00,trojmiasto,Gdańsk,Kim jest pan Schmitt?,Teatr Wybrzeże,teatr,https://e-teatr.pl/kim-jest-pan-schmitt-s27130,eteatr-trojmiasto
 2027-01-22,20:00,warszawa,Warszawa,"Seks, siano i sekrety",Teatr Capitol,teatr,https://e-teatr.pl/seks-siano-i-sekrety-s30959,eteatr-warszawa
@@ -1256,6 +1367,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-22,20:45,lodz,Łódź,Scena IMPRO,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/scena-impro-s29294,eteatr-lodz
 2027-01-23,10:00,trojmiasto,Gdańsk,Cztery pory roku,Teatr Miniatura,teatr,https://e-teatr.pl/cztery-pory-roku-s23405,eteatr-trojmiasto
 2027-01-23,11:00,warszawa,Warszawa,#Kopciuszek,Teatr Capitol,teatr,https://e-teatr.pl/kopciuszek-s24056,eteatr-warszawa
+2027-01-23,11:00,warszawa,Warszawa,Aniołki Mussoliniego,Teatr Muzyczny Roma,musical,https://e-teatr.pl/aniolki-mussoliniego-s30440,eteatr-warszawa
 2027-01-23,11:00,wroclaw,Wrocław,Dżungla,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/dzungla-s18789,eteatr-wroclaw
 2027-01-23,11:00,warszawa,Warszawa,Wszystko w głowie,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/wszystko-w-glowie-s27851,eteatr-warszawa
 2027-01-23,11:30,katowice,Katowice,Kompania Kompletnej Klęski,Śląski Teatr Lalki i Aktora Ateneum,teatr,https://e-teatr.pl/kompania-kompletnej-kleski-s30782,eteatr-katowice
@@ -1268,8 +1380,10 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-23,15:00,warszawa,Warszawa,Klaps! 50 twarzy Greya,Teatr Polonia,teatr,https://e-teatr.pl/klaps-50-twarzy-greya-s14834,eteatr-warszawa
 2027-01-23,15:00,warszawa,Warszawa,Pan Twardowski. Szkoła czarów,Teatr Rampa,teatr,https://e-teatr.pl/pan-twardowski-szkola-czarow-s31401,eteatr-warszawa
 2027-01-23,15:00,wroclaw,Wrocław,Tesla vs Edison,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/tesla-vs-edison-s17649,eteatr-wroclaw
+2027-01-23,15:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-23,15:30,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
 2027-01-23,16:00,krakow,Kraków,"Boeing, boeing – Odlotowe narzeczone",Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/boeing-boeing-odlotowe-narzeczone-s25073,eteatr-krakow
+2027-01-23,16:00,warszawa,Warszawa,Capri - Wyspa uciekinierów,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/capri-wyspa-uciekinierow-s23276,eteatr-warszawa
 2027-01-23,16:00,katowice,Katowice,Inteligenci,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/inteligenci-s22291,eteatr-katowice
 2027-01-23,16:00,lodz,Łódź,Kołysanka dla myszy,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/kolysanka-dla-myszy-s30944,eteatr-lodz
 2027-01-23,16:00,wroclaw,Wrocław,Kościuszko,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/kosciuszko-s31519,eteatr-wroclaw
@@ -1286,6 +1400,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-23,17:00,warszawa,Warszawa,Kosmiczny pokój,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kosmiczny-pokoj-s28594,eteatr-warszawa
 2027-01-23,17:00,warszawa,Warszawa,Królowa Śniegu,Teatr Lalka,teatr,https://e-teatr.pl/krolowa-Sniegu-s27854,eteatr-warszawa
 2027-01-23,17:00,krakow,Kraków,Paw królowej,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/paw-krolowej-s12826,eteatr-krakow
+2027-01-23,17:00,warszawa,Warszawa,Uciekinierki,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/uciekinierki-s25771,eteatr-warszawa
+2027-01-23,17:00,warszawa,Warszawa,Wariacje enigmatyczne,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/wariacje-enigmatyczne-s27244,eteatr-warszawa
 2027-01-23,17:00,warszawa,Warszawa,Zielony wędrowiec,Teatr Bajka,teatr,https://e-teatr.pl/zielony-wedrowiec-s31691,eteatr-warszawa
 2027-01-23,18:00,trojmiasto,Gdańsk,Aida,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/aida-s26808,eteatr-trojmiasto
 2027-01-23,18:00,katowice,Bytom,Cyganeria,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/16/cyganeria,opera-slaska
@@ -1299,10 +1415,12 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-23,18:30,wroclaw,Wrocław,Państwo Snu,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/panstwo-snu-s31108,eteatr-wroclaw
 2027-01-23,18:30,poznan,Poznań,Pogoda na szczęście – pamięci Magdy Umer,Teatr Muzyczny,musical,https://e-teatr.pl/pogoda-na-szczescie-pamieci-magdy-umer-s31830,eteatr-poznan
 2027-01-23,18:30,krakow,Kraków,Zemsta nietoperza,Opera Krakowska w Krakowie,musical,https://e-teatr.pl/zemsta-nietoperza-s3162,eteatr-krakow
+2027-01-23,19:00,warszawa,Warszawa,451° Fahrenheita,Teatr Narodowy,teatr,https://e-teatr.pl/451-fahrenheita-s31752,eteatr-warszawa
 2027-01-23,19:00,warszawa,Warszawa,Aleja Zasłużonych,Teatr Polonia,teatr,https://e-teatr.pl/aleja-zasluzonych-s25010,eteatr-warszawa
 2027-01-23,19:00,katowice,Bytom,Behind the sun [miłość w czasach zarazy],Bytomski Teatr Tańca i Ruchu Rozbark,balet,https://e-teatr.pl/behind-the-sun-milosc-w-czasach-zarazy-s31848,eteatr-katowice
 2027-01-23,19:00,warszawa,Warszawa,Bezdech,Teatr Collegium Nobilium,teatr,https://e-teatr.pl/bezdech-s31704,eteatr-warszawa
 2027-01-23,19:00,katowice,Katowice,Cholonek,Teatr Korez,teatr,https://e-teatr.pl/cholonek-s31834,eteatr-katowice
+2027-01-23,19:00,warszawa,Warszawa,Cygan w Polskim. Życie jest piosenką,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/cygan-w-polskim-Zycie-jest-piosenka-s15803,eteatr-warszawa
 2027-01-23,19:00,warszawa,Warszawa,Depesze,Teatr Rampa,teatr,https://e-teatr.pl/depesze-s27253,eteatr-warszawa
 2027-01-23,19:00,warszawa,Warszawa,Dwunastu gniewnych ludzi,Teatr Współczesny,teatr,https://e-teatr.pl/dwunastu-gniewnych-ludzi-s31425,eteatr-warszawa
 2027-01-23,19:00,warszawa,Warszawa,Ferdydurke,Och-Teatr,teatr,https://e-teatr.pl/ferdydurke-s29658,eteatr-warszawa
@@ -1311,6 +1429,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-23,19:00,warszawa,Warszawa,Kosmiczny Dom,TR Warszawa,teatr,https://e-teatr.pl/kosmiczny-dom-s29897,eteatr-warszawa
 2027-01-23,19:00,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
 2027-01-23,19:00,warszawa,Warszawa,Metro Afganistan,Teatr Współczesny,teatr,https://e-teatr.pl/metro-afganistan-s31659,eteatr-warszawa
+2027-01-23,19:00,warszawa,Warszawa,Mizantrop,Teatr Narodowy,teatr,https://e-teatr.pl/mizantrop-s27527,eteatr-warszawa
+2027-01-23,19:00,warszawa,Warszawa,Moja kochana Judith,Teatr Kwadrat,teatr,https://e-teatr.pl/moja-kochana-judith-s29730,eteatr-warszawa
 2027-01-23,19:00,krakow,Kraków,Nasze żony,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/nasze-zony-s28806,eteatr-krakow
 2027-01-23,19:00,wroclaw,Wrocław,Niedokończona łza,Instytut im. Jerzego Grotowskiego,teatr,https://e-teatr.pl/niedokonczona-lza-s31591,eteatr-wroclaw
 2027-01-23,19:00,wroclaw,Wrocław,Opowieści Hoffmanna - Jacques Offenbach,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/opowiesci-hoffmanna-2?date=2027-01-23T19:00,opera-wroclawska
@@ -1326,15 +1446,18 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-23,19:00,lodz,Łódź,Uciekinierki,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/uciekinierki-s28893,eteatr-lodz
 2027-01-23,19:00,krakow,Kraków,"Uczycie nas, jak suknie się podnosi",Teatr KTO,teatr,https://e-teatr.pl/uczycie-nas-jak-suknie-sie-podnosi-s27774,eteatr-krakow
 2027-01-23,19:00,krakow,Kraków,Wesele,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/wesele-s28726,eteatr-krakow
+2027-01-23,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-23,19:00,krakow,Kraków,Wielki Gatsby,Małopolski Ogród Sztuki,teatr,https://e-teatr.pl/wielki-gatsby-s28885,eteatr-krakow
 2027-01-23,19:00,katowice,Gliwice,"Wszystko jest w porządku, dopóki umieramy we właściwej kolejności",Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/wszystko-jest-w-porzadku-dopoki-umieramy-we-wlasciwej-kolejnosci-s31745,eteatr-katowice
 2027-01-23,19:00,trojmiasto,Gdynia,Wzgórze Psów,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/wzgorze-psow-s31689,eteatr-trojmiasto
+2027-01-23,19:00,warszawa,Warszawa,Zemsta,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/zemsta-s28352,eteatr-warszawa
 2027-01-23,19:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
 2027-01-23,19:07,lodz,Łódź,Ludzie się zmieniają,Państwowa Wyższa Szkoła Filmowa Telewizyjna i Teatralna im. Leona Schillera/Szkoła Filmowa w Łodzi,teatr,https://e-teatr.pl/ludzie-sie-zmieniaja-s31606,eteatr-lodz
 2027-01-23,19:15,krakow,Kraków,"Boeing, boeing – Odlotowe narzeczone",Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/boeing-boeing-odlotowe-narzeczone-s25073,eteatr-krakow
 2027-01-23,19:15,krakow,Kraków,Kora. Boska,Teatr Nowy Proxima,teatr,https://e-teatr.pl/kora-boska-s26140,eteatr-krakow
 2027-01-23,19:15,lodz,Łódź,Niech żyje życie. Rapsodia,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/niech-zyje-zycie-rapsodia-s31407,eteatr-lodz
 2027-01-23,19:15,krakow,Kraków,Po latach o tej samej porze,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/po-latach-o-tej-samej-porze-s22453,eteatr-krakow
+2027-01-23,19:30,warszawa,Warszawa,"Iwona, księżniczka Burgunda",Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/iwona-ksiezniczka-burgunda-s31155,eteatr-warszawa
 2027-01-23,19:30,warszawa,Warszawa,Król komedii,Teatr Komedia,teatr,https://e-teatr.pl/krol-komedii-s30309,eteatr-warszawa
 2027-01-23,19:30,warszawa,Warszawa,Pół żartem,Teatr Capitol,teatr,https://e-teatr.pl/pol-zartem-s30448,eteatr-warszawa
 2027-01-23,19:30,warszawa,Warszawa,Zacznijmy jeszcze raz,Teatr Kamienica,teatr,https://e-teatr.pl/zacznijmy-jeszcze-raz-s23447,eteatr-warszawa
@@ -1344,6 +1467,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-23,20:00,poznan,Poznań,Dziady II,Polski Teatr Tańca,balet,https://e-teatr.pl/dziady-ii-s31256,eteatr-poznan
 2027-01-23,20:00,trojmiasto,Gdańsk,Kim jest pan Schmitt?,Teatr Wybrzeże,teatr,https://e-teatr.pl/kim-jest-pan-schmitt-s27130,eteatr-trojmiasto
 2027-01-23,20:00,krakow,Kraków,Kwadrat,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/kwadrat-s27451,eteatr-krakow
+2027-01-24,10:00,warszawa,Warszawa,Aniołki Mussoliniego,Teatr Muzyczny Roma,musical,https://e-teatr.pl/aniolki-mussoliniego-s30440,eteatr-warszawa
 2027-01-24,10:00,trojmiasto,Gdańsk,Cztery pory roku,Teatr Miniatura,teatr,https://e-teatr.pl/cztery-pory-roku-s23405,eteatr-trojmiasto
 2027-01-24,10:00,lodz,Łódź,Tuliluli,Teatr Pinokio w Łodzi,teatr,https://e-teatr.pl/tuliluli-s17744,eteatr-lodz
 2027-01-24,11:00,trojmiasto,Gdynia,Brzechwa dla dzieci,Teatr Muzyczny im. Danuty Baduszkowej,musical,https://e-teatr.pl/brzechwa-dla-dzieci-s19378,eteatr-trojmiasto
@@ -1358,6 +1482,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-24,12:00,warszawa,Warszawa,Królowa Śniegu,Teatr Lalka,teatr,https://e-teatr.pl/krolowa-Sniegu-s27854,eteatr-warszawa
 2027-01-24,12:00,lodz,Łódź,Tuliluli,Teatr Pinokio w Łodzi,teatr,https://e-teatr.pl/tuliluli-s17744,eteatr-lodz
 2027-01-24,13:15,warszawa,Warszawa,Kosmiczny pokój,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kosmiczny-pokoj-s28594,eteatr-warszawa
+2027-01-24,13:30,warszawa,Warszawa,Aniołki Mussoliniego,Teatr Muzyczny Roma,musical,https://e-teatr.pl/aniolki-mussoliniego-s30440,eteatr-warszawa
 2027-01-24,13:30,krakow,Kraków,Kury z grubej rury,Teatr Groteska,teatr,https://e-teatr.pl/kury-z-grubej-rury-s31797,eteatr-krakow
 2027-01-24,14:00,warszawa,Warszawa,SIX,Teatr Syrena,musical,https://e-teatr.pl/six-s27411,eteatr-warszawa
 2027-01-24,14:30,krakow,Kraków,SIX,Krakowski Teatr Variete,musical,https://e-teatr.pl/six-s29907,eteatr-krakow
@@ -1368,6 +1493,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-24,15:00,warszawa,Warszawa,Opiekunka na zabój,Teatr Kamienica,teatr,https://e-teatr.pl/opiekunka-na-zaboj-s30264,eteatr-warszawa
 2027-01-24,15:00,wroclaw,Wrocław,Tesla vs Edison,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/tesla-vs-edison-s17649,eteatr-wroclaw
 2027-01-24,16:00,wroclaw,Wrocław,Alzheimer,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/alzheimer-s31808,eteatr-wroclaw
+2027-01-24,16:00,warszawa,Warszawa,Capri - Wyspa uciekinierów,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/capri-wyspa-uciekinierow-s23276,eteatr-warszawa
 2027-01-24,16:00,katowice,Katowice,Cholonek,Teatr Korez,teatr,https://e-teatr.pl/cholonek-s31834,eteatr-katowice
 2027-01-24,16:00,warszawa,Warszawa,Coś poszło nie tak,Teatr Komedia,teatr,https://e-teatr.pl/cos-poszlo-nie-tak-s31603,eteatr-warszawa
 2027-01-24,16:00,katowice,Katowice,Kompania Kompletnej Klęski,Śląski Teatr Lalki i Aktora Ateneum,teatr,https://e-teatr.pl/kompania-kompletnej-kleski-s30782,eteatr-katowice
@@ -1377,6 +1503,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-24,16:00,krakow,Kraków,Wielki Gatsby,Małopolski Ogród Sztuki,teatr,https://e-teatr.pl/wielki-gatsby-s28885,eteatr-krakow
 2027-01-24,16:00,warszawa,Warszawa,Wszystko w głowie,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/wszystko-w-glowie-s27851,eteatr-warszawa
 2027-01-24,16:00,warszawa,Warszawa,Życie pani Pomsel,Teatr Polonia,teatr,https://e-teatr.pl/Zycie-pani-pomsel-s27175,eteatr-warszawa
+2027-01-24,16:30,warszawa,Warszawa,U mnie wszystko w porządku,STUDIO teatrgaleria,teatr,https://e-teatr.pl/u-mnie-wszystko-w-porzadku-s30334,eteatr-warszawa
+2027-01-24,17:00,warszawa,Warszawa,451° Fahrenheita,Teatr Narodowy,teatr,https://e-teatr.pl/451-fahrenheita-s31752,eteatr-warszawa
 2027-01-24,17:00,trojmiasto,Gdańsk,Aida,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/aida-s26808,eteatr-trojmiasto
 2027-01-24,17:00,krakow,Kraków,"Boeing, boeing – Odlotowe narzeczone",Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/boeing-boeing-odlotowe-narzeczone-s25073,eteatr-krakow
 2027-01-24,17:00,warszawa,Warszawa,Bożyszcze kobiet,Teatr Capitol,teatr,https://e-teatr.pl/bozyszcze-kobiet-s10178,eteatr-warszawa
@@ -1389,6 +1517,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-24,17:00,warszawa,Warszawa,Król komedii,Teatr Komedia,teatr,https://e-teatr.pl/krol-komedii-s30309,eteatr-warszawa
 2027-01-24,17:00,krakow,Kraków,Kwadrat,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/kwadrat-s27451,eteatr-krakow
 2027-01-24,17:00,warszawa,Warszawa,Metro Afganistan,Teatr Współczesny,teatr,https://e-teatr.pl/metro-afganistan-s31659,eteatr-warszawa
+2027-01-24,17:00,warszawa,Warszawa,Mizantrop,Teatr Narodowy,teatr,https://e-teatr.pl/mizantrop-s27527,eteatr-warszawa
+2027-01-24,17:00,warszawa,Warszawa,Moja kochana Judith,Teatr Kwadrat,teatr,https://e-teatr.pl/moja-kochana-judith-s29730,eteatr-warszawa
 2027-01-24,17:00,krakow,Kraków,Po latach o tej samej porze,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/po-latach-o-tej-samej-porze-s22453,eteatr-krakow
 2027-01-24,17:00,poznan,Poznań,Pogoda na szczęście – pamięci Magdy Umer,Teatr Muzyczny,musical,https://e-teatr.pl/pogoda-na-szczescie-pamieci-magdy-umer-s31830,eteatr-poznan
 2027-01-24,17:00,wroclaw,Wrocław,Ryszard III,Teatr Polski w Podziemiu,teatr,https://e-teatr.pl/ryszard-iii-s31608,eteatr-wroclaw
@@ -1397,7 +1527,10 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-24,17:00,katowice,Katowice,Skazany na bluesa,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/skazany-na-bluesa-s15564,eteatr-katowice
 2027-01-24,17:00,warszawa,Warszawa,Skóra po dziadku,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/skora-po-dziadku-s31705,eteatr-warszawa
 2027-01-24,17:00,warszawa,Warszawa,The Wall,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/the-wall-s30004,eteatr-warszawa
+2027-01-24,17:00,warszawa,Warszawa,Uciekinierki,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/uciekinierki-s25771,eteatr-warszawa
+2027-01-24,17:00,warszawa,Warszawa,Wariacje enigmatyczne,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/wariacje-enigmatyczne-s27244,eteatr-warszawa
 2027-01-24,17:00,krakow,Kraków,Wesele,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/wesele-s28726,eteatr-krakow
+2027-01-24,17:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-24,17:00,trojmiasto,Gdynia,Wzgórze Psów,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/wzgorze-psow-s31689,eteatr-trojmiasto
 2027-01-24,17:00,krakow,Kraków,Zemsta nietoperza,Opera Krakowska w Krakowie,musical,https://e-teatr.pl/zemsta-nietoperza-s3162,eteatr-krakow
 2027-01-24,17:00,warszawa,Warszawa,Zielony wędrowiec,Teatr Bajka,teatr,https://e-teatr.pl/zielony-wedrowiec-s31691,eteatr-warszawa
@@ -1416,13 +1549,16 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-24,18:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
 2027-01-24,18:30,warszawa,Warszawa,Ferdydurke,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/ferdydurke-s21380,eteatr-warszawa
 2027-01-24,19:00,katowice,Bytom,Behind the sun [miłość w czasach zarazy],Bytomski Teatr Tańca i Ruchu Rozbark,balet,https://e-teatr.pl/behind-the-sun-milosc-w-czasach-zarazy-s31848,eteatr-katowice
+2027-01-24,19:00,warszawa,Warszawa,Cygan w Polskim. Życie jest piosenką,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/cygan-w-polskim-Zycie-jest-piosenka-s15803,eteatr-warszawa
 2027-01-24,19:00,katowice,Katowice,Inteligenci,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/inteligenci-s22291,eteatr-katowice
+2027-01-24,19:00,warszawa,Warszawa,Koniec z Eddym,STUDIO teatrgaleria,teatr,https://e-teatr.pl/koniec-z-eddym-s24052,eteatr-warszawa
 2027-01-24,19:00,lodz,Łódź,Korepetycje z miłości,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/korepetycje-z-milosci-s28431,eteatr-lodz
 2027-01-24,19:00,warszawa,Warszawa,Pieśni piekarzy polskich,Międzynarodowe Centrum Kultury Nowy Teatr,teatr,https://e-teatr.pl/piesni-piekarzy-polskich-s30603,eteatr-warszawa
 2027-01-24,19:00,krakow,Kraków,Tramwaj zwany pożądaniem,Teatr Ludowy,teatr,https://e-teatr.pl/tramwaj-zwany-pozadaniem-s30161,eteatr-krakow
 2027-01-24,19:00,lodz,Łódź,Uciekinierki,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/uciekinierki-s28893,eteatr-lodz
 2027-01-24,19:07,lodz,Łódź,Ludzie się zmieniają,Państwowa Wyższa Szkoła Filmowa Telewizyjna i Teatralna im. Leona Schillera/Szkoła Filmowa w Łodzi,teatr,https://e-teatr.pl/ludzie-sie-zmieniaja-s31606,eteatr-lodz
 2027-01-24,19:30,warszawa,Warszawa,Coś poszło nie tak,Teatr Komedia,teatr,https://e-teatr.pl/cos-poszlo-nie-tak-s31603,eteatr-warszawa
+2027-01-24,19:30,warszawa,Warszawa,"Iwona, księżniczka Burgunda",Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/iwona-ksiezniczka-burgunda-s31155,eteatr-warszawa
 2027-01-24,20:00,trojmiasto,Gdańsk,Brytanik,Teatr Wybrzeże,teatr,https://e-teatr.pl/brytanik-s29695,eteatr-trojmiasto
 2027-01-24,20:00,trojmiasto,Gdańsk,Kim jest pan Schmitt?,Teatr Wybrzeże,teatr,https://e-teatr.pl/kim-jest-pan-schmitt-s27130,eteatr-trojmiasto
 2027-01-24,20:30,warszawa,Warszawa,Pieśni piekarzy polskich,Międzynarodowe Centrum Kultury Nowy Teatr,teatr,https://e-teatr.pl/piesni-piekarzy-polskich-s30603,eteatr-warszawa
@@ -1464,11 +1600,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-26,19:00,warszawa,Warszawa,Coś poszło nie tak,Teatr Komedia,teatr,https://e-teatr.pl/cos-poszlo-nie-tak-s31603,eteatr-warszawa
 2027-01-26,19:00,warszawa,Warszawa,Dwunastu gniewnych ludzi,Teatr Współczesny,teatr,https://e-teatr.pl/dwunastu-gniewnych-ludzi-s31425,eteatr-warszawa
 2027-01-26,19:00,warszawa,Warszawa,Ewelina płacze,TR Warszawa,teatr,https://e-teatr.pl/ewelina-placze-s16781,eteatr-warszawa
+2027-01-26,19:00,warszawa,Warszawa,Mizantrop,Teatr Narodowy,teatr,https://e-teatr.pl/mizantrop-s27527,eteatr-warszawa
 2027-01-26,19:00,warszawa,Warszawa,Niezidentyfikowane szczątki ludzkie i prawdziwa natura miłości,Teatr Collegium Nobilium,teatr,https://e-teatr.pl/niezidentyfikowane-szczatki-ludzkie-i-prawdziwa-natura-milosci-s31501,eteatr-warszawa
 2027-01-26,19:00,wroclaw,Wrocław,Opowieści Hoffmanna - Jacques Offenbach,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/opowiesci-hoffmanna-2?date=2027-01-26T19:00,opera-wroclawska
 2027-01-26,19:00,warszawa,Warszawa,Rigoletto,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/rigoletto/termin/2027-01-26_19-00/,tw-on
 2027-01-26,19:00,katowice,Katowice,Skazany na bluesa,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/skazany-na-bluesa-s15564,eteatr-katowice
 2027-01-26,19:00,krakow,Kraków,Trzy siostry,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/trzy-siostry-s25459,eteatr-krakow
+2027-01-26,19:00,warszawa,Warszawa,Wrócę przed północą,Teatr Kwadrat,teatr,https://e-teatr.pl/wroce-przed-polnoca-s22682,eteatr-warszawa
 2027-01-26,19:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
 2027-01-26,19:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-26,19:15,krakow,Kraków,Pomoc domowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/pomoc-domowa-s18047,eteatr-krakow
@@ -1489,11 +1627,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-27,11:30,warszawa,Warszawa,Królowa Śniegu,Teatr Lalka,teatr,https://e-teatr.pl/krolowa-Sniegu-s27854,eteatr-warszawa
 2027-01-27,11:30,krakow,Kraków,Kury z grubej rury,Teatr Groteska,teatr,https://e-teatr.pl/kury-z-grubej-rury-s31797,eteatr-krakow
 2027-01-27,11:30,warszawa,Warszawa,Wszystko w głowie,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/wszystko-w-glowie-s27851,eteatr-warszawa
+2027-01-27,12:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-27,13:00,warszawa,Warszawa,Tajemniczy ogród,Teatr Rampa,teatr,https://e-teatr.pl/tajemniczy-ogrod-s1255,eteatr-warszawa
 2027-01-27,18:00,krakow,Kraków,"Kraków Narodowej Sztuce, czyli tryumf miernoty",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/krakow-narodowej-sztuce-czyli-tryumf-miernoty-s31360,eteatr-krakow
 2027-01-27,19:00,warszawa,Warszawa,Afterplay,Teatr Współczesny,teatr,https://e-teatr.pl/afterplay-s31426,eteatr-warszawa
 2027-01-27,19:00,lodz,Łódź,Bim-Bom-Boom! Pracoholiczna komedia romantyczna,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/bim-bom-boom-pracoholiczna-komedia-romantyczna-s28569,eteatr-lodz
 2027-01-27,19:00,warszawa,Warszawa,Ewelina płacze,TR Warszawa,teatr,https://e-teatr.pl/ewelina-placze-s16781,eteatr-warszawa
+2027-01-27,19:00,warszawa,Warszawa,Inne rozkosze,Teatr Narodowy,teatr,https://e-teatr.pl/inne-rozkosze-s29432,eteatr-warszawa
 2027-01-27,19:00,krakow,Kraków,Jeszcze dziś będziesz ze mną w...,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/jeszcze-dzis-bedziesz-ze-mna-w-s31671,eteatr-krakow
 2027-01-27,19:00,warszawa,Warszawa,Katia Kabanowa,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-27_19-00/,tw-on
 2027-01-27,19:00,warszawa,Warszawa,Kochane pieniążki,Teatr Capitol,teatr,https://e-teatr.pl/kochane-pieniazki-s25272,eteatr-warszawa
@@ -1504,10 +1644,12 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-27,19:00,wroclaw,Wrocław,Syn maluje nasze życie,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/syn-maluje-nasze-zycie-s31718,eteatr-wroclaw
 2027-01-27,19:00,krakow,Kraków,Trzy siostry,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/trzy-siostry-s25459,eteatr-krakow
 2027-01-27,19:00,lodz,Łódź,Wojna na trzecim piętrze,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/wojna-na-trzecim-pietrze-s25507,eteatr-lodz
+2027-01-27,19:00,warszawa,Warszawa,Wrócę przed północą,Teatr Kwadrat,teatr,https://e-teatr.pl/wroce-przed-polnoca-s22682,eteatr-warszawa
 2027-01-27,19:00,krakow,Kraków,Wstyd,Teatr Ludowy,teatr,https://e-teatr.pl/wstyd-s26464,eteatr-krakow
 2027-01-27,19:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
 2027-01-27,19:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-27,19:15,krakow,Kraków,Pomoc domowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/pomoc-domowa-s18047,eteatr-krakow
+2027-01-27,19:30,warszawa,Warszawa,Lisa,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/lisa-s30784,eteatr-warszawa
 2027-01-27,19:30,warszawa,Warszawa,Zaklinanie węży w gorące wieczory,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/zaklinanie-wezy-w-gorace-wieczory-s30811,eteatr-warszawa
 2027-01-28,09:00,krakow,Kraków,Dziewczyna w ogniu,Teatr Groteska,teatr,https://e-teatr.pl/dziewczyna-w-ogniu-s29206,eteatr-krakow
 2027-01-28,09:30,warszawa,Warszawa,Kosmiczny pokój,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kosmiczny-pokoj-s28594,eteatr-warszawa
@@ -1527,16 +1669,22 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-28,11:00,warszawa,Warszawa,Lalka,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/lalka-s30931,eteatr-warszawa
 2027-01-28,11:30,krakow,Kraków,Dziewczyna w ogniu,Teatr Groteska,teatr,https://e-teatr.pl/dziewczyna-w-ogniu-s29206,eteatr-krakow
 2027-01-28,11:30,warszawa,Warszawa,Wszystko w głowie,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/wszystko-w-glowie-s27851,eteatr-warszawa
+2027-01-28,12:00,warszawa,Warszawa,Pchła Szachrajka,Teatr Narodowy,teatr,https://e-teatr.pl/pchla-szachrajka-s14060,eteatr-warszawa
 2027-01-28,13:00,warszawa,Warszawa,Tajemniczy ogród,Teatr Rampa,teatr,https://e-teatr.pl/tajemniczy-ogrod-s1255,eteatr-warszawa
 2027-01-28,16:30,krakow,Kraków,Pomoc domowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/pomoc-domowa-s18047,eteatr-krakow
 2027-01-28,17:00,krakow,Kraków,E:/migranci,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/e-migranci-s31646,eteatr-krakow
 2027-01-28,17:30,wroclaw,Wrocław,Wąż,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/waz-s12718,eteatr-wroclaw
 2027-01-28,18:00,krakow,Kraków,"Kraków Narodowej Sztuce, czyli tryumf miernoty",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/krakow-narodowej-sztuce-czyli-tryumf-miernoty-s31360,eteatr-krakow
 2027-01-28,18:00,krakow,Kraków,Sto spojrzeń,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/sto-spojrzen-s31348,eteatr-krakow
+2027-01-28,18:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-28,19:00,wroclaw,Wrocław,Alzheimer,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/alzheimer-s31808,eteatr-wroclaw
+2027-01-28,19:00,warszawa,Warszawa,Bal w operze,Warszawska Opera Kameralna,opera,https://e-teatr.pl/bal-w-operze-s31004,eteatr-warszawa
 2027-01-28,19:00,lodz,Łódź,Bim-Bom-Boom! Pracoholiczna komedia romantyczna,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/bim-bom-boom-pracoholiczna-komedia-romantyczna-s28569,eteatr-lodz
 2027-01-28,19:00,warszawa,Warszawa,Bujdagranda,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/bujdagranda-s31214,eteatr-warszawa
+2027-01-28,19:00,warszawa,Warszawa,Hamlet,Teatr Narodowy,teatr,https://e-teatr.pl/hamlet-s29807,eteatr-warszawa
+2027-01-28,19:00,warszawa,Warszawa,Inne rozkosze,Teatr Narodowy,teatr,https://e-teatr.pl/inne-rozkosze-s29432,eteatr-warszawa
 2027-01-28,19:00,krakow,Kraków,Jeszcze dziś będziesz ze mną w...,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/jeszcze-dzis-bedziesz-ze-mna-w-s31671,eteatr-krakow
+2027-01-28,19:00,warszawa,Warszawa,L'Orfeo,Warszawska Opera Kameralna,opera,https://e-teatr.pl/l-orfeo-s12347,eteatr-warszawa
 2027-01-28,19:00,krakow,Kraków,Leopold,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/leopold-s26340,eteatr-krakow
 2027-01-28,19:00,trojmiasto,Gdynia,Misery,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/misery-s26414,eteatr-trojmiasto
 2027-01-28,19:00,katowice,Zabrze,Mój boski rozwód,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/moj-boski-rozwod-s734,eteatr-katowice
@@ -1551,11 +1699,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-28,19:00,warszawa,Warszawa,Vanitas,Teatr Współczesny,teatr,https://e-teatr.pl/vanitas-s28934,eteatr-warszawa
 2027-01-28,19:00,katowice,Katowice,Wiwisexia,Teatr Korez,teatr,https://e-teatr.pl/wiwisexia-s18582,eteatr-katowice
 2027-01-28,19:00,lodz,Łódź,Wojna na trzecim piętrze,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/wojna-na-trzecim-pietrze-s25507,eteatr-lodz
+2027-01-28,19:00,warszawa,Warszawa,Wrócę przed północą,Teatr Kwadrat,teatr,https://e-teatr.pl/wroce-przed-polnoca-s22682,eteatr-warszawa
 2027-01-28,19:00,katowice,Gliwice,Zimny prysznic,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/zimny-prysznic-s30554,eteatr-katowice
 2027-01-28,19:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
 2027-01-28,19:00,warszawa,Warszawa,Żar,Teatr Polonia,teatr,https://e-teatr.pl/Zar-s30362,eteatr-warszawa
 2027-01-28,19:00,warszawa,Warszawa,Życie towarzyskie i uczuciowe,Teatr Ochoty im. Haliny i Jana Machulskich,teatr,https://e-teatr.pl/Zycie-towarzyskie-i-uczuciowe-s27780,eteatr-warszawa
 2027-01-28,19:15,krakow,Kraków,Pomoc domowa,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/pomoc-domowa-s18047,eteatr-krakow
+2027-01-28,19:30,warszawa,Warszawa,Lisa,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/lisa-s30784,eteatr-warszawa
 2027-01-28,19:30,warszawa,Warszawa,Teściowe wiecznie żywe,Teatr Kamienica,teatr,https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938,eteatr-warszawa
 2027-01-28,19:30,warszawa,Warszawa,Zaklinanie węży w gorące wieczory,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/zaklinanie-wezy-w-gorace-wieczory-s30811,eteatr-warszawa
 2027-01-29,09:00,krakow,Kraków,Dziewczyna w ogniu,Teatr Groteska,teatr,https://e-teatr.pl/dziewczyna-w-ogniu-s29206,eteatr-krakow
@@ -1572,6 +1722,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-29,11:00,lodz,Łódź,Królewna Śnieżka i siedmiu krasnoludków,Teatr Wielki,opera,https://e-teatr.pl/krolewna-Sniezka-i-siedmiu-krasnoludkow-s10957,eteatr-lodz
 2027-01-29,11:00,warszawa,Warszawa,Lalka,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/lalka-s30931,eteatr-warszawa
 2027-01-29,11:30,krakow,Kraków,Dziewczyna w ogniu,Teatr Groteska,teatr,https://e-teatr.pl/dziewczyna-w-ogniu-s29206,eteatr-krakow
+2027-01-29,12:00,warszawa,Warszawa,Pchła Szachrajka,Teatr Narodowy,teatr,https://e-teatr.pl/pchla-szachrajka-s14060,eteatr-warszawa
 2027-01-29,13:00,warszawa,Warszawa,Tajemniczy ogród,Teatr Rampa,teatr,https://e-teatr.pl/tajemniczy-ogrod-s1255,eteatr-warszawa
 2027-01-29,16:30,krakow,Kraków,Umrzeć ze śmiechu,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/umrzec-ze-smiechu-s30354,eteatr-krakow
 2027-01-29,17:00,krakow,Kraków,E:/migranci,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/e-migranci-s31646,eteatr-krakow
@@ -1581,14 +1732,19 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-29,18:00,katowice,Bytom,Zemsta nietoperza,"Opera Śląska, Duża Scena Opery Śląskiej",musical,https://opera-slaska.pl/spektakle/event/35/zemsta-nietoperza,opera-slaska
 2027-01-29,19:00,trojmiasto,Gdańsk,Aida,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/aida-s26808,eteatr-trojmiasto
 2027-01-29,19:00,wroclaw,Wrocław,Alzheimer,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/alzheimer-s31808,eteatr-wroclaw
+2027-01-29,19:00,warszawa,Warszawa,Bal w operze,Warszawska Opera Kameralna,opera,https://e-teatr.pl/bal-w-operze-s31004,eteatr-warszawa
+2027-01-29,19:00,warszawa,Warszawa,Belfer!,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/belfer-s29550,eteatr-warszawa
 2027-01-29,19:00,warszawa,Warszawa,Boeing Boeing,Teatr Capitol,teatr,https://e-teatr.pl/boeing-boeing-s29554,eteatr-warszawa
 2027-01-29,19:00,lodz,Łódź,"Boeing, Boeing",Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/boeing-boeing-s29327,eteatr-lodz
 2027-01-29,19:00,warszawa,Warszawa,Bujdagranda,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/bujdagranda-s31214,eteatr-warszawa
 2027-01-29,19:00,krakow,Kraków,Café Luna,Teatr KTO,teatr,https://e-teatr.pl/cafe-luna-s30640,eteatr-krakow
 2027-01-29,19:00,poznan,Poznań,CARAVAGGIO – Mauro Bigonzetti,"Teatr Wielki w Poznaniu, Scena Duża",balet,https://opera.poznan.pl/caravaggio,opera-poznan
+2027-01-29,19:00,warszawa,Warszawa,Hamlet,Teatr Narodowy,teatr,https://e-teatr.pl/hamlet-s29807,eteatr-warszawa
 2027-01-29,19:00,warszawa,Warszawa,Ich czworo,Teatr Komedia,teatr,https://e-teatr.pl/ich-czworo-s31178,eteatr-warszawa
 2027-01-29,19:00,katowice,Katowice,Jak płakać w miejscach publicznych,Teatr Korez,teatr,https://e-teatr.pl/jak-plakac-w-miejscach-publicznych-s31685,eteatr-katowice
 2027-01-29,19:00,krakow,Kraków,Jeszcze dziś będziesz ze mną w...,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/jeszcze-dzis-bedziesz-ze-mna-w-s31671,eteatr-krakow
+2027-01-29,19:00,warszawa,Warszawa,Każdy twój telefon,Teatr Kwadrat,teatr,https://e-teatr.pl/kazdy-twoj-telefon-s31030,eteatr-warszawa
+2027-01-29,19:00,warszawa,Warszawa,L'Orfeo,Warszawska Opera Kameralna,opera,https://e-teatr.pl/l-orfeo-s12347,eteatr-warszawa
 2027-01-29,19:00,warszawa,Warszawa,Lekcja,Teatr Druga Strefa,teatr,https://e-teatr.pl/lekcja-s31378,eteatr-warszawa
 2027-01-29,19:00,krakow,Kraków,Leopold,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/leopold-s26340,eteatr-krakow
 2027-01-29,19:00,trojmiasto,Gdynia,Misery,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/misery-s26414,eteatr-trojmiasto
@@ -1602,6 +1758,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-29,19:00,lodz,Łódź,Rewizor,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/rewizor-s31725,eteatr-lodz
 2027-01-29,19:00,krakow,Kraków,Saga rodu Szyców,Teatr Ludowy,teatr,https://e-teatr.pl/saga-rodu-szycow-s29795,eteatr-krakow
 2027-01-29,19:00,krakow,Kraków,SIX,Krakowski Teatr Variete,musical,https://e-teatr.pl/six-s29907,eteatr-krakow
+2027-01-29,19:00,warszawa,Warszawa,Stara kobieta wysiaduje,STUDIO teatrgaleria,teatr,https://e-teatr.pl/stara-kobieta-wysiaduje-s28826,eteatr-warszawa
 2027-01-29,19:00,katowice,Katowice,Strach zżera duszę,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/strach-zzera-dusze-s30306,eteatr-katowice
 2027-01-29,19:00,wroclaw,Wrocław,Syn maluje nasze życie,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/syn-maluje-nasze-zycie-s31718,eteatr-wroclaw
 2027-01-29,19:00,warszawa,Warszawa,Szkoła uwodzenia,Komuna//Warszawa,teatr,https://e-teatr.pl/szkola-uwodzenia-s31436,eteatr-warszawa
@@ -1610,9 +1767,11 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-29,19:00,katowice,Katowice,Udręka życia,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/udreka-zycia-s31172,eteatr-katowice
 2027-01-29,19:00,krakow,Kraków,Uroczystość,Teatr Ludowy,teatr,https://e-teatr.pl/uroczystosc-s30693,eteatr-krakow
 2027-01-29,19:00,szczecin,Szczecin,Wesoła wdówka,Opera na Zamku w Szczecinie,musical,https://e-teatr.pl/wesola-wdowka-s31837,eteatr-szczecin
+2027-01-29,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-29,19:00,warszawa,Warszawa,Wstyd,Teatr Współczesny,teatr,https://e-teatr.pl/wstyd-s22346,eteatr-warszawa
 2027-01-29,19:00,trojmiasto,Gdynia,Zakonnica w przebraniu,Teatr Muzyczny im. Danuty Baduszkowej,musical,https://e-teatr.pl/zakonnica-w-przebraniu-s31395,eteatr-trojmiasto
 2027-01-29,19:00,katowice,Gliwice,Zimny prysznic,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/zimny-prysznic-s30554,eteatr-katowice
+2027-01-29,19:00,warszawa,Warszawa,Zły,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/zly-s31575,eteatr-warszawa
 2027-01-29,19:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
 2027-01-29,19:00,warszawa,Warszawa,Życie towarzyskie i uczuciowe,Teatr Ochoty im. Haliny i Jana Machulskich,teatr,https://e-teatr.pl/Zycie-towarzyskie-i-uczuciowe-s27780,eteatr-warszawa
 2027-01-29,19:00,warszawa,Warszawa,Żyj teraz!,Teatr Kamienica,teatr,https://e-teatr.pl/Zyj-teraz-s30750,eteatr-warszawa
@@ -1620,10 +1779,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-29,19:15,krakow,Kraków,Matka odchodzi,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/matka-odchodzi-s31549,eteatr-krakow
 2027-01-29,19:15,krakow,Kraków,Umrzeć ze śmiechu,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/umrzec-ze-smiechu-s30354,eteatr-krakow
 2027-01-29,19:15,krakow,Kraków,Święty Rysiek ze Śląska,Teatr Nowy Proxima,teatr,https://e-teatr.pl/Swiety-rysiek-ze-Slaska-s29781,eteatr-krakow
+2027-01-29,19:30,warszawa,Warszawa,Akropolis nasze,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/akropolis-nasze-s31853,eteatr-warszawa
 2027-01-29,19:30,warszawa,Warszawa,Kobieta pracująca. Powraca,Teatr Komedia,teatr,https://e-teatr.pl/kobieta-pracujaca-powraca-s30038,eteatr-warszawa
 2027-01-29,19:30,warszawa,Warszawa,Lekarz na telefon,Teatr Scena Współczesna,teatr,https://e-teatr.pl/lekarz-na-telefon-s29237,eteatr-warszawa
 2027-01-29,19:30,warszawa,Warszawa,Najdroższy,Teatr Capitol,teatr,https://e-teatr.pl/najdrozszy-s31571,eteatr-warszawa
+2027-01-29,19:30,warszawa,Warszawa,Once,Teatr Muzyczny Roma,musical,https://e-teatr.pl/once-s21381,eteatr-warszawa
 2027-01-29,19:30,wroclaw,Wrocław,Reniferek,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/reniferek-s31119,eteatr-wroclaw
+2027-01-29,19:30,warszawa,Warszawa,Wzrusz moje serce,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/wzrusz-moje-serce-s27241,eteatr-warszawa
 2027-01-29,20:00,warszawa,Warszawa,Jak uszczęśliwić faceta,Teatr Capitol,teatr,https://e-teatr.pl/jak-uszczesliwic-faceta-s31570,eteatr-warszawa
 2027-01-29,20:00,warszawa,Warszawa,Teściowe wiecznie żywe,Teatr Kamienica,teatr,https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938,eteatr-warszawa
 2027-01-30,10:00,warszawa,Warszawa,Książeczka,Teatr Baj,teatr,https://e-teatr.pl/ksiazeczka-s18230,eteatr-warszawa
@@ -1634,6 +1796,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,12:00,trojmiasto,Gdańsk,Co u diabła,Teatr Miniatura,teatr,https://e-teatr.pl/co-u-diabla-s26415,eteatr-trojmiasto
 2027-01-30,12:00,warszawa,Warszawa,Czarodziejski flet. Przedstawienie dla dzieci,Polska Opera Królewska,opera,https://e-teatr.pl/czarodziejski-flet-przedstawienie-dla-dzieci-s28017,eteatr-warszawa
 2027-01-30,12:00,lodz,Łódź,Królewna Śnieżka i siedmiu krasnoludków,Teatr Wielki,opera,https://e-teatr.pl/krolewna-Sniezka-i-siedmiu-krasnoludkow-s10957,eteatr-lodz
+2027-01-30,12:00,warszawa,Warszawa,Pchła Szachrajka,Teatr Narodowy,teatr,https://e-teatr.pl/pchla-szachrajka-s14060,eteatr-warszawa
 2027-01-30,13:00,wroclaw,Wrocław,Wąż,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/waz-s12718,eteatr-wroclaw
 2027-01-30,13:30,krakow,Kraków,Kury z grubej rury,Teatr Groteska,teatr,https://e-teatr.pl/kury-z-grubej-rury-s31797,eteatr-krakow
 2027-01-30,14:00,warszawa,Warszawa,Kosmiczny pokój,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kosmiczny-pokoj-s28594,eteatr-warszawa
@@ -1641,6 +1804,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,15:00,krakow,Kraków,"Kraków Narodowej Sztuce, czyli tryumf miernoty",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/krakow-narodowej-sztuce-czyli-tryumf-miernoty-s31360,eteatr-krakow
 2027-01-30,15:00,warszawa,Warszawa,next to normal,Teatr Syrena,musical,https://e-teatr.pl/next-to-normal-s22906,eteatr-warszawa
 2027-01-30,15:00,wroclaw,Wrocław,Sprzedawcy bajek,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/sprzedawcy-bajek-s29040,eteatr-wroclaw
+2027-01-30,15:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-30,15:00,trojmiasto,Gdańsk,Zmień się !,Teatr Miniatura,teatr,https://e-teatr.pl/zmien-sie-s27477,eteatr-trojmiasto
 2027-01-30,15:30,warszawa,Warszawa,Książeczka,Teatr Baj,teatr,https://e-teatr.pl/ksiazeczka-s18230,eteatr-warszawa
 2027-01-30,16:00,krakow,Kraków,E:/migranci,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/e-migranci-s31646,eteatr-krakow
@@ -1648,6 +1812,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,16:00,trojmiasto,Gdańsk,Jej słowo. Jego słowo,Teatr Wybrzeże,teatr,https://e-teatr.pl/jej-slowo-jego-slowo-s30011,eteatr-trojmiasto
 2027-01-30,16:00,krakow,Kraków,Nonfiction,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/nonfiction-s31447,eteatr-krakow
 2027-01-30,16:00,warszawa,Warszawa,Ogrodnik,Teatr IMKA,teatr,https://e-teatr.pl/ogrodnik-s28775,eteatr-warszawa
+2027-01-30,16:00,warszawa,Warszawa,Once,Teatr Muzyczny Roma,musical,https://e-teatr.pl/once-s21381,eteatr-warszawa
 2027-01-30,16:00,warszawa,Warszawa,"Papier, kamień, nożyce. Relacje z pogranicza",Teatr Lalek Guliwer,teatr,https://e-teatr.pl/papier-kamien-nozyce-relacje-z-pogranicza-s31824,eteatr-warszawa
 2027-01-30,16:00,warszawa,Warszawa,Seks dla opornych,Teatr Polonia,teatr,https://e-teatr.pl/seks-dla-opornych-s12306,eteatr-warszawa
 2027-01-30,16:00,wroclaw,Wrocław,Śmierć komiwojażera,Teatr Polski,teatr,https://e-teatr.pl/Smierc-komiwojazera-s31807,eteatr-wroclaw
@@ -1659,6 +1824,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,17:00,warszawa,Warszawa,"Hokus Pokus, Czary Mary… i Król",Teatr Baj,teatr,https://e-teatr.pl/hokus-pokus-czary-mary-i-krol-s31308,eteatr-warszawa
 2027-01-30,17:00,krakow,Kraków,Jeszcze dziś będziesz ze mną w...,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/jeszcze-dzis-bedziesz-ze-mna-w-s31671,eteatr-krakow
 2027-01-30,17:00,warszawa,Warszawa,Kosmiczny pokój,Teatr Lalek Guliwer,teatr,https://e-teatr.pl/kosmiczny-pokoj-s28594,eteatr-warszawa
+2027-01-30,17:00,warszawa,Warszawa,Stara kobieta wysiaduje,STUDIO teatrgaleria,teatr,https://e-teatr.pl/stara-kobieta-wysiaduje-s28826,eteatr-warszawa
+2027-01-30,17:00,warszawa,Warszawa,W progu,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/w-progu-s13869,eteatr-warszawa
+2027-01-30,17:00,warszawa,Warszawa,Zły,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/zly-s31575,eteatr-warszawa
 2027-01-30,17:00,warszawa,Warszawa,Śpiąca królewna,Teatr Lalka,teatr,https://e-teatr.pl/Spiaca-krolewna-s23127,eteatr-warszawa
 2027-01-30,17:15,lodz,Łódź,Prawda,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/prawda-s29513,eteatr-lodz
 2027-01-30,18:00,trojmiasto,Gdańsk,Aida,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/aida-s26808,eteatr-trojmiasto
@@ -1666,6 +1834,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,18:00,lodz,Łódź,Arkadius is dead,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/arkadius-is-dead-s30848,eteatr-lodz
 2027-01-30,18:00,katowice,Zabrze,Kolacja dla głupca,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/kolacja-dla-glupca-s20387,eteatr-katowice
 2027-01-30,18:00,katowice,Sosnowiec,"Odyseja. Tato wróć, muszę cię zabić",Teatr Zagłębia,teatr,https://e-teatr.pl/odyseja-tato-wroc-musze-cie-zabic-s31695,eteatr-katowice
+2027-01-30,18:00,warszawa,Warszawa,Piekło - Niebo,Teatr Narodowy,teatr,https://e-teatr.pl/pieklo-niebo-s29727,eteatr-warszawa
 2027-01-30,18:00,krakow,Kraków,Proces Eligiusza Niewiadomskiego. Zabójcy prezydenta,Teatr Łaźnia Nowa,teatr,https://e-teatr.pl/proces-eligiusza-niewiadomskiego-zabojcy-prezydenta-s30552,eteatr-krakow
 2027-01-30,18:00,krakow,Kraków,SIX,Krakowski Teatr Variete,musical,https://e-teatr.pl/six-s29907,eteatr-krakow
 2027-01-30,18:00,krakow,Kraków,Uroczystość,Teatr Ludowy,teatr,https://e-teatr.pl/uroczystosc-s30693,eteatr-krakow
@@ -1673,16 +1842,21 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,18:30,krakow,Kraków,Aida,Opera Krakowska w Krakowie,opera,https://e-teatr.pl/aida-s29783,eteatr-krakow
 2027-01-30,18:30,wroclaw,Wrocław,Reniferek,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/reniferek-s31119,eteatr-wroclaw
 2027-01-30,18:30,warszawa,Warszawa,Seks dla opornych,Teatr Polonia,teatr,https://e-teatr.pl/seks-dla-opornych-s12306,eteatr-warszawa
+2027-01-30,19:00,warszawa,Warszawa,Bal w operze,Warszawska Opera Kameralna,opera,https://e-teatr.pl/bal-w-operze-s31004,eteatr-warszawa
+2027-01-30,19:00,warszawa,Warszawa,Belfer!,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/belfer-s29550,eteatr-warszawa
 2027-01-30,19:00,lodz,Łódź,"Boeing, Boeing",Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/boeing-boeing-s29327,eteatr-lodz
+2027-01-30,19:00,warszawa,Warszawa,Bowie w Warszawie,STUDIO teatrgaleria,teatr,https://e-teatr.pl/bowie-w-warszawie-s26129,eteatr-warszawa
 2027-01-30,19:00,warszawa,Warszawa,Bujdagranda,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/bujdagranda-s31214,eteatr-warszawa
 2027-01-30,19:00,krakow,Kraków,Café Luna,Teatr KTO,teatr,https://e-teatr.pl/cafe-luna-s30640,eteatr-krakow
 2027-01-30,19:00,poznan,Poznań,CARAVAGGIO – Mauro Bigonzetti,"Teatr Wielki w Poznaniu, Scena Duża",balet,https://opera.poznan.pl/caravaggio,opera-poznan
 2027-01-30,19:00,krakow,Kraków,Dom weselny,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/dom-weselny-s30114,eteatr-krakow
 2027-01-30,19:00,warszawa,Warszawa,Głowa w piasek,Teatr Polonia,teatr,https://e-teatr.pl/glowa-w-piasek-s27910,eteatr-warszawa
+2027-01-30,19:00,warszawa,Warszawa,Hamlet,Teatr Narodowy,teatr,https://e-teatr.pl/hamlet-s29807,eteatr-warszawa
 2027-01-30,19:00,warszawa,Warszawa,Historia świata - w skróconej wersji,Teatr Scena Współczesna,teatr,https://e-teatr.pl/historia-swiata-w-skroconej-wersji-s12702,eteatr-warszawa
 2027-01-30,19:00,warszawa,Warszawa,Ich czworo,Teatr Komedia,teatr,https://e-teatr.pl/ich-czworo-s31178,eteatr-warszawa
 2027-01-30,19:00,warszawa,Warszawa,Kalina,Teatr Rampa,teatr,https://e-teatr.pl/kalina-s31710,eteatr-warszawa
 2027-01-30,19:00,warszawa,Warszawa,Katia Kabanowa,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-30_19-00/,tw-on
+2027-01-30,19:00,warszawa,Warszawa,Każdy twój telefon,Teatr Kwadrat,teatr,https://e-teatr.pl/kazdy-twoj-telefon-s31030,eteatr-warszawa
 2027-01-30,19:00,katowice,Katowice,Kolega Mela Gibsona,Teatr Korez,teatr,https://e-teatr.pl/kolega-mela-gibsona-s636,eteatr-katowice
 2027-01-30,19:00,warszawa,Warszawa,Lalka,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/lalka-s30931,eteatr-warszawa
 2027-01-30,19:00,warszawa,Warszawa,next to normal,Teatr Syrena,musical,https://e-teatr.pl/next-to-normal-s22906,eteatr-warszawa
@@ -1703,6 +1877,7 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,19:00,krakow,Kraków,Twin Peaks: do drzwi czerwonych zapukam,Teatr Barakah,teatr,https://e-teatr.pl/twin-peaks-do-drzwi-czerwonych-zapukam-s27490,eteatr-krakow
 2027-01-30,19:00,katowice,Katowice,Udręka życia,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/udreka-zycia-s31172,eteatr-katowice
 2027-01-30,19:00,szczecin,Szczecin,Wesoła wdówka,Opera na Zamku w Szczecinie,musical,https://e-teatr.pl/wesola-wdowka-s31837,eteatr-szczecin
+2027-01-30,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-30,19:00,wroclaw,Wrocław,Wieczne rodeo,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/wieczne-rodeo-s31283,eteatr-wroclaw
 2027-01-30,19:00,warszawa,Warszawa,Wstyd,Teatr Współczesny,teatr,https://e-teatr.pl/wstyd-s22346,eteatr-warszawa
 2027-01-30,19:00,trojmiasto,Gdynia,Zakonnica w przebraniu,Teatr Muzyczny im. Danuty Baduszkowej,musical,https://e-teatr.pl/zakonnica-w-przebraniu-s31395,eteatr-trojmiasto
@@ -1715,11 +1890,15 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-30,19:15,wroclaw,Wrocław,Przemiana,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/przemiana-s29161,eteatr-wroclaw
 2027-01-30,19:15,krakow,Kraków,Umrzeć ze śmiechu,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/umrzec-ze-smiechu-s30354,eteatr-krakow
 2027-01-30,19:15,krakow,Kraków,Święty Rysiek ze Śląska,Teatr Nowy Proxima,teatr,https://e-teatr.pl/Swiety-rysiek-ze-Slaska-s29781,eteatr-krakow
+2027-01-30,19:30,warszawa,Warszawa,Akropolis nasze,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/akropolis-nasze-s31853,eteatr-warszawa
 2027-01-30,19:30,warszawa,Warszawa,Gra o dom,Teatr Kamienica,teatr,https://e-teatr.pl/gra-o-dom-s30711,eteatr-warszawa
 2027-01-30,19:30,warszawa,Warszawa,Kobieta pracująca. Powraca,Teatr Komedia,teatr,https://e-teatr.pl/kobieta-pracujaca-powraca-s30038,eteatr-warszawa
+2027-01-30,19:30,warszawa,Warszawa,Once,Teatr Muzyczny Roma,musical,https://e-teatr.pl/once-s21381,eteatr-warszawa
 2027-01-30,19:30,warszawa,Warszawa,Pół żartem,Teatr Capitol,teatr,https://e-teatr.pl/pol-zartem-s30448,eteatr-warszawa
 2027-01-30,19:30,warszawa,Warszawa,Wczoraj byłaś zła na zielono,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/wczoraj-bylas-zla-na-zielono-s29721,eteatr-warszawa
+2027-01-30,19:30,warszawa,Warszawa,Wzrusz moje serce,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/wzrusz-moje-serce-s27241,eteatr-warszawa
 2027-01-30,20:00,warszawa,Warszawa,Jak uszczęśliwić faceta,Teatr Capitol,teatr,https://e-teatr.pl/jak-uszczesliwic-faceta-s31570,eteatr-warszawa
+2027-01-31,00:00,warszawa,Warszawa,Szewc Kopytko i kaczor Kwak,Teatr Klasyki Polskiej,teatr,https://e-teatr.pl/szewc-kopytko-i-kaczor-kwak-s31854,eteatr-warszawa
 2027-01-31,10:00,lodz,Łódź,Z Tobą rosnę,Teatr Pinokio w Łodzi,teatr,https://e-teatr.pl/z-toba-rosne-s30052,eteatr-lodz
 2027-01-31,10:00,trojmiasto,Gdańsk,Zmień się !,Teatr Miniatura,teatr,https://e-teatr.pl/zmien-sie-s27477,eteatr-trojmiasto
 2027-01-31,11:00,wroclaw,Wrocław,Afrykańska przygoda,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/afrykanska-przygoda-s12526,eteatr-wroclaw
@@ -1730,6 +1909,8 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-31,12:00,lodz,Łódź,Jaśniej. Nie taki las straszny,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/jasniej-nie-taki-las-straszny-s29803,eteatr-lodz
 2027-01-31,12:00,krakow,Kraków,Krakowski Salon Poezji,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/krakowski-salon-poezji-s23981,eteatr-krakow
 2027-01-31,12:00,lodz,Łódź,Królewna Śnieżka i siedmiu krasnoludków,Teatr Wielki,opera,https://e-teatr.pl/krolewna-Sniezka-i-siedmiu-krasnoludkow-s10957,eteatr-lodz
+2027-01-31,12:00,warszawa,Warszawa,Ostry Dyżur Poetycki,Teatr Narodowy,teatr,https://e-teatr.pl/ostry-dyzur-poetycki-s4550,eteatr-warszawa
+2027-01-31,12:00,warszawa,Warszawa,Pchła Szachrajka,Teatr Narodowy,teatr,https://e-teatr.pl/pchla-szachrajka-s14060,eteatr-warszawa
 2027-01-31,12:00,lodz,Łódź,Z Tobą rosnę,Teatr Pinokio w Łodzi,teatr,https://e-teatr.pl/z-toba-rosne-s30052,eteatr-lodz
 2027-01-31,12:00,warszawa,Warszawa,Śpiąca królewna,Teatr Lalka,teatr,https://e-teatr.pl/Spiaca-krolewna-s23127,eteatr-warszawa
 2027-01-31,13:00,wroclaw,Wrocław,Wąż,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/waz-s12718,eteatr-wroclaw
@@ -1739,10 +1920,12 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-31,15:00,katowice,Gliwice,Dzieci z Bullerbyn,Teatr im. Tadeusza Różewicza,teatr,https://e-teatr.pl/dzieci-z-bullerbyn-s20236,eteatr-katowice
 2027-01-31,15:00,warszawa,Warszawa,Gra o dom,Teatr Kamienica,teatr,https://e-teatr.pl/gra-o-dom-s30711,eteatr-warszawa
 2027-01-31,15:00,wroclaw,Wrocław,Sprzedawcy bajek,Wrocławski Teatr Lalek,teatr,https://e-teatr.pl/sprzedawcy-bajek-s29040,eteatr-wroclaw
+2027-01-31,16:00,warszawa,Warszawa,Bowie w Warszawie,STUDIO teatrgaleria,teatr,https://e-teatr.pl/bowie-w-warszawie-s26129,eteatr-warszawa
 2027-01-31,16:00,krakow,Kraków,E:/migranci,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/e-migranci-s31646,eteatr-krakow
 2027-01-31,16:00,warszawa,Warszawa,Głowa w piasek,Teatr Polonia,teatr,https://e-teatr.pl/glowa-w-piasek-s27910,eteatr-warszawa
 2027-01-31,16:00,trojmiasto,Gdańsk,Jej słowo. Jego słowo,Teatr Wybrzeże,teatr,https://e-teatr.pl/jej-slowo-jego-slowo-s30011,eteatr-trojmiasto
 2027-01-31,16:00,krakow,Kraków,Nonfiction,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/nonfiction-s31447,eteatr-krakow
+2027-01-31,16:00,warszawa,Warszawa,Once,Teatr Muzyczny Roma,musical,https://e-teatr.pl/once-s21381,eteatr-warszawa
 2027-01-31,16:00,warszawa,Warszawa,Oskarżony,Och-Teatr,teatr,https://e-teatr.pl/oskarzony-s31826,eteatr-warszawa
 2027-01-31,16:00,warszawa,Warszawa,Seks dla opornych,Teatr Polonia,teatr,https://e-teatr.pl/seks-dla-opornych-s12306,eteatr-warszawa
 2027-01-31,16:00,warszawa,Warszawa,TRZASK PRASK,TR Warszawa,teatr,https://e-teatr.pl/trzask-prask-s30127,eteatr-warszawa
@@ -1752,11 +1935,16 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-31,17:00,trojmiasto,Gdańsk,Aida,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/aida-s26808,eteatr-trojmiasto
 2027-01-31,17:00,lodz,Łódź,Arkadius is dead,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/arkadius-is-dead-s30848,eteatr-lodz
 2027-01-31,17:00,warszawa,Warszawa,Bujdagranda,Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/bujdagranda-s31214,eteatr-warszawa
+2027-01-31,17:00,warszawa,Warszawa,Hamlet,Teatr Narodowy,teatr,https://e-teatr.pl/hamlet-s29807,eteatr-warszawa
+2027-01-31,17:00,warszawa,Warszawa,Każdy twój telefon,Teatr Kwadrat,teatr,https://e-teatr.pl/kazdy-twoj-telefon-s31030,eteatr-warszawa
 2027-01-31,17:00,warszawa,Warszawa,Lalka,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/lalka-s30931,eteatr-warszawa
 2027-01-31,17:00,krakow,Kraków,Matka odchodzi,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/matka-odchodzi-s31549,eteatr-krakow
 2027-01-31,17:00,krakow,Kraków,Pani Bovary,Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/pani-bovary-s26461,eteatr-krakow
+2027-01-31,17:00,warszawa,Warszawa,Piekło - Niebo,Teatr Narodowy,teatr,https://e-teatr.pl/pieklo-niebo-s29727,eteatr-warszawa
 2027-01-31,17:00,trojmiasto,Gdynia,Sen nocy letniej,Teatr Miejski im. Witolda Gombrowicza,teatr,https://e-teatr.pl/sen-nocy-letniej-s26180,eteatr-trojmiasto
 2027-01-31,17:00,krakow,Kraków,Umrzeć ze śmiechu,Teatr Bagatela im. Tadeusza Boya-Żeleńskiego,teatr,https://e-teatr.pl/umrzec-ze-smiechu-s30354,eteatr-krakow
+2027-01-31,17:00,warszawa,Warszawa,W progu,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/w-progu-s13869,eteatr-warszawa
+2027-01-31,17:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
 2027-01-31,17:00,wroclaw,Wrocław,Wieczne rodeo,Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego,balet,https://e-teatr.pl/wieczne-rodeo-s31283,eteatr-wroclaw
 2027-01-31,17:00,warszawa,Warszawa,Wstyd,Teatr Współczesny,teatr,https://e-teatr.pl/wstyd-s22346,eteatr-warszawa
 2027-01-31,17:00,krakow,Kraków,Zahipnotyzuj mnie - piosenki Zygmunta Koniecznego,Teatr Ludowy,teatr,https://e-teatr.pl/zahipnotyzuj-mnie-piosenki-zygmunta-koniecznego-s19997,eteatr-krakow
@@ -1764,11 +1952,13 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-31,17:30,krakow,Kraków,SIX,Krakowski Teatr Variete,musical,https://e-teatr.pl/six-s29907,eteatr-krakow
 2027-01-31,17:30,warszawa,Warszawa,Wczoraj byłaś zła na zielono,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/wczoraj-bylas-zla-na-zielono-s29721,eteatr-warszawa
 2027-01-31,18:00,wroclaw,Wrocław,Alzheimer,Teatr Muzyczny Capitol,musical,https://e-teatr.pl/alzheimer-s31808,eteatr-wroclaw
+2027-01-31,18:00,warszawa,Warszawa,Bal w operze,Warszawska Opera Kameralna,opera,https://e-teatr.pl/bal-w-operze-s31004,eteatr-warszawa
 2027-01-31,18:00,poznan,Poznań,CARAVAGGIO – Mauro Bigonzetti,"Teatr Wielki w Poznaniu, Scena Duża",balet,https://opera.poznan.pl/caravaggio,opera-poznan
 2027-01-31,18:00,krakow,Kraków,Co gryzie Gilberta Grape'a,Teatr Ludowy,teatr,https://e-teatr.pl/co-gryzie-gilberta-grape-a-s30570,eteatr-krakow
 2027-01-31,18:00,krakow,Kraków,Dom weselny,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/dom-weselny-s30114,eteatr-krakow
 2027-01-31,18:00,warszawa,Warszawa,Kalina,Teatr Rampa,teatr,https://e-teatr.pl/kalina-s31710,eteatr-warszawa
 2027-01-31,18:00,katowice,Zabrze,Kolacja dla głupca,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/kolacja-dla-glupca-s20387,eteatr-katowice
+2027-01-31,18:00,warszawa,Warszawa,Lisa,Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/lisa-s30784,eteatr-warszawa
 2027-01-31,18:00,warszawa,Warszawa,next to normal,Teatr Syrena,musical,https://e-teatr.pl/next-to-normal-s22906,eteatr-warszawa
 2027-01-31,18:00,katowice,Sosnowiec,"Odyseja. Tato wróć, muszę cię zabić",Teatr Zagłębia,teatr,https://e-teatr.pl/odyseja-tato-wroc-musze-cie-zabic-s31695,eteatr-katowice
 2027-01-31,18:00,wroclaw,Wrocław,Opowieści Hoffmanna - Jacques Offenbach,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/opowiesci-hoffmanna-2?date=2027-01-31T18:00,opera-wroclawska
@@ -1793,6 +1983,9 @@ date,time,city_id,city,title,venue,type,url,source
 2027-01-31,19:00,krakow,Kraków,Sąsiedzi,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/sasiedzi-s31794,eteatr-krakow
 2027-01-31,19:00,katowice,Katowice,Udręka życia,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/udreka-zycia-s31172,eteatr-katowice
 2027-01-31,19:07,lodz,Łódź,Medea,Teatr Studyjny,teatr,https://e-teatr.pl/medea-s31831,eteatr-lodz
+2027-01-31,19:30,warszawa,Warszawa,Akropolis nasze,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/akropolis-nasze-s31853,eteatr-warszawa
+2027-01-31,19:30,warszawa,Warszawa,Bowie w Warszawie,STUDIO teatrgaleria,teatr,https://e-teatr.pl/bowie-w-warszawie-s26129,eteatr-warszawa
+2027-01-31,19:30,warszawa,Warszawa,Wzrusz moje serce,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/wzrusz-moje-serce-s27241,eteatr-warszawa
 2027-01-31,20:00,krakow,Kraków,"Śpiewaj mi, bo chcę",Teatr Ludowy,teatr,https://e-teatr.pl/Spiewaj-mi-bo-chce-s29600,eteatr-krakow
 2027-02-04,18:00,katowice,Bytom,Zemsta nietoperza,"Opera Śląska, Duża Scena Opery Śląskiej",musical,https://opera-slaska.pl/spektakle/event/35/zemsta-nietoperza,opera-slaska
 2027-02-04,19:00,warszawa,Warszawa,Don Kichot,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/don-kichot/termin/2027-02-04_19-00/,tw-on

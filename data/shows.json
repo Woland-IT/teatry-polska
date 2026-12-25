@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T14:26:27+01:00",
- "date_from": "2026-12-22",
+ "updated_at": "2026-12-25T14:00:04+01:00",
+ "date_from": "2026-12-25",
  "date_to": "2027-02-28",
- "count": 1854,
+ "count": 2047,
  "types": [
   {
    "id": "teatr",
@@ -28,12 +28,12 @@
    "localities": [
     "Warszawa"
    ],
-   "count": 761,
+   "count": 983,
    "counts_by_type": {
-    "teatr": 677,
-    "opera": 29,
-    "balet": 24,
-    "musical": 31
+    "teatr": 850,
+    "opera": 36,
+    "balet": 21,
+    "musical": 76
    },
    "stale": false
   },
@@ -43,10 +43,10 @@
    "localities": [
     "Kraków"
    ],
-   "count": 366,
+   "count": 355,
    "counts_by_type": {
-    "teatr": 342,
-    "opera": 8,
+    "teatr": 332,
+    "opera": 7,
     "balet": 0,
     "musical": 16
    },
@@ -58,11 +58,11 @@
    "localities": [
     "Wrocław"
    ],
-   "count": 160,
+   "count": 152,
    "counts_by_type": {
-    "teatr": 105,
+    "teatr": 100,
     "opera": 16,
-    "balet": 23,
+    "balet": 20,
     "musical": 16
    },
    "stale": false
@@ -73,11 +73,11 @@
    "localities": [
     "Łódź"
    ],
-   "count": 166,
+   "count": 163,
    "counts_by_type": {
-    "teatr": 144,
+    "teatr": 142,
     "opera": 9,
-    "balet": 4,
+    "balet": 3,
     "musical": 9
    },
    "stale": false
@@ -88,11 +88,11 @@
    "localities": [
     "Poznań"
    ],
-   "count": 49,
+   "count": 44,
    "counts_by_type": {
-    "teatr": 15,
+    "teatr": 12,
     "opera": 11,
-    "balet": 16,
+    "balet": 14,
     "musical": 7
    },
    "stale": false
@@ -134,9 +134,9 @@
     "Tychy",
     "Czeladź"
    ],
-   "count": 203,
+   "count": 201,
    "counts_by_type": {
-    "teatr": 172,
+    "teatr": 170,
     "opera": 10,
     "balet": 6,
     "musical": 15
@@ -165,571 +165,87 @@
    "name": "e-teatr.pl – repertuar (mazowieckie)",
    "city_id": "warszawa",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-krakow",
    "name": "e-teatr.pl – repertuar (małopolskie)",
    "city_id": "krakow",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-wroclaw",
    "name": "e-teatr.pl – repertuar (dolnośląskie)",
    "city_id": "wroclaw",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-lodz",
    "name": "e-teatr.pl – repertuar (łódzkie)",
    "city_id": "lodz",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-poznan",
    "name": "e-teatr.pl – repertuar (wielkopolskie)",
    "city_id": "poznan",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-trojmiasto",
    "name": "e-teatr.pl – repertuar (pomorskie)",
    "city_id": "trojmiasto",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-katowice",
    "name": "e-teatr.pl – repertuar (śląskie)",
    "city_id": "katowice",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "eteatr-szczecin",
    "name": "e-teatr.pl – repertuar (zachodniopomorskie)",
    "city_id": "szczecin",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "tw-on",
    "name": "Teatr Wielki – Opera Narodowa (teatrwielki.pl)",
    "city_id": "warszawa",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "opera-wroclawska",
    "name": "Opera Wrocławska (opera.wroclaw.pl)",
    "city_id": "wroclaw",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "opera-poznan",
    "name": "Teatr Wielki w Poznaniu (opera.poznan.pl)",
    "city_id": "poznan",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   },
   {
    "id": "opera-slaska",
    "name": "Opera Śląska w Bytomiu (opera-slaska.pl)",
    "city_id": "katowice",
    "ok": true,
-   "updated_at": "2026-12-22T14:26:27+01:00"
+   "updated_at": "2026-12-25T14:00:04+01:00"
   }
  ],
  "events": [
-  {
-   "date": "2026-12-22",
-   "time": "09:00",
-   "title": "Dzika banda",
-   "venue": "Teatr Groteska",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/dzika-banda-s31449",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:30",
-   "title": "Bombka z gwiazdką",
-   "venue": "Teatr Animacji",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/bombka-z-gwiazdka-s20243",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:30",
-   "title": "Brzydkie kaczątko",
-   "venue": "Śląski Teatr Lalki i Aktora Ateneum",
-   "city": "Katowice",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/brzydkie-kaczatko-s29809",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "09:30",
-   "title": "jaśniej! gwiazda, która nie chciała być pierwsza",
-   "venue": "Teatr Lalek Guliwer",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza-s30714",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "title": "Choinka",
-   "venue": "Teatr Lalek Guliwer",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/choinka-s21627",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "title": "Karlsson z Dachu",
-   "venue": "Teatr Baj",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/karlsson-z-dachu-s31767",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "10:00",
-   "title": "Słoń mi na ucho nadepnął",
-   "venue": "Wrocławski Teatr Lalek",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/slon-mi-na-ucho-nadepnal-s31759",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:00",
-   "title": "DZIADEK DO ORZECHÓW – Piotr Czajkowski",
-   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
-   "city": "Poznań",
-   "type": "balet",
-   "url": "https://opera.poznan.pl/dziadek-do-orzechow",
-   "source": "opera-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:30",
-   "title": "Bombka z gwiazdką",
-   "venue": "Teatr Animacji",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/bombka-z-gwiazdka-s20243",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:30",
-   "title": "Dzika banda",
-   "venue": "Teatr Groteska",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/dzika-banda-s31449",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:30",
-   "title": "jaśniej! gwiazda, która nie chciała być pierwsza",
-   "venue": "Teatr Lalek Guliwer",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/jasniej-gwiazda-ktora-nie-chciala-byc-pierwsza-s30714",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "11:45",
-   "title": "Choinka",
-   "venue": "Teatr Lalek Guliwer",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/choinka-s21627",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "12:00",
-   "title": "Coppélia",
-   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
-   "city": "Warszawa",
-   "type": "balet",
-   "url": "https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_12-00/",
-   "source": "tw-on",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "16:00",
-   "title": "Szalone nożyczki",
-   "venue": "Teatr Bagatela im. Tadeusza Boya-Żeleńskiego",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szalone-nozyczki-s2729",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "17:30",
-   "title": "Wąż",
-   "venue": "Wrocławski Teatr Lalek",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/waz-s12718",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:00",
-   "title": "Choinka z panem Andersenem",
-   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/choinka-z-panem-andersenem-s31761",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:00",
-   "title": "Czarodziejska góra. Wykasływanie",
-   "venue": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie, Wydział Teatru Tańca w Bytomiu",
-   "city": "Bytom",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/czarodziejska-gora-wykaslywanie-s31097",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:00",
-   "title": "DZIADEK DO ORZECHÓW – Piotr Czajkowski",
-   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
-   "city": "Poznań",
-   "type": "balet",
-   "url": "https://opera.poznan.pl/dziadek-do-orzechow",
-   "source": "opera-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:00",
-   "title": "Nonfiction",
-   "venue": "Narodowy Stary Teatr im. Heleny Modrzejewskiej",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/nonfiction-s31447",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "18:30",
-   "title": "Ariadna na Naxos",
-   "venue": "Opera Krakowska w Krakowie",
-   "city": "Kraków",
-   "type": "opera",
-   "url": "https://e-teatr.pl/ariadna-na-naxos-s30426",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "451° Fahrenheita",
-   "venue": "Teatr Narodowy",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/451-fahrenheita-s31752",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Coppélia",
-   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
-   "city": "Warszawa",
-   "type": "balet",
-   "url": "https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-22_19-00/",
-   "source": "tw-on",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos",
-   "venue": "Opera Wrocławska",
-   "city": "Wrocław",
-   "type": "balet",
-   "url": "https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2026-12-22T19:00",
-   "source": "opera-wroclawska",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Kasta la vista",
-   "venue": "Teatr im. Stefana Jaracza",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/kasta-la-vista-s28663",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Między nami dobrze jest",
-   "venue": "TR Warszawa",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/miedzy-nami-dobrze-jest-s8666",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Proszę państwa, Wyspiański umiera",
-   "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/prosze-panstwa-wyspianski-umiera-s28608",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Przedstawienie świąteczne w szpitalu św. Andrzeja",
-   "venue": "Och-Teatr",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/przedstawienie-swiateczne-w-szpitalu-sw-andrzeja-s15112",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Szczeliny istnienia",
-   "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szczeliny-istnienia-s28368",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Usuń ze znajomych",
-   "venue": "Teatr Kwadrat",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/usun-ze-znajomych-s28466",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:00",
-   "title": "Wszystko o kobietach",
-   "venue": "Teatr Ludowy",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/wszystko-o-kobietach-s2989",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:15",
-   "title": "Szalone nożyczki",
-   "venue": "Teatr Bagatela im. Tadeusza Boya-Żeleńskiego",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szalone-nozyczki-s2729",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "19:30",
-   "title": "Baśń dla wkur...onych",
-   "venue": "Teatr Nowy im. Izabelli Cywińskiej",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/basn-dla-wkur-onych-s29446",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "11:00",
-   "title": "Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos",
-   "venue": "Opera Wrocławska",
-   "city": "Wrocław",
-   "type": "balet",
-   "url": "https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2026-12-23T11:00",
-   "source": "opera-wroclawska",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:00",
-   "title": "Czarownice z Salem",
-   "venue": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/czarownice-z-salem-s31756",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "18:30",
-   "title": "Dziadek do orzechów. Opowieść wigilijna",
-   "venue": "Teatr Wielki",
-   "city": "Łódź",
-   "type": "balet",
-   "url": "https://e-teatr.pl/dziadek-do-orzechow-opowiesc-wigilijna-s30653",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:00",
-   "title": "Coppélia",
-   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
-   "city": "Warszawa",
-   "type": "balet",
-   "url": "https://teatrwielki.pl/kalendarium/2026-2027/coppelia/termin/2026-12-23_19-00/",
-   "source": "tw-on",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:00",
-   "title": "Dziadek do orzechów. Opowieść Wigilijna – Piotr Czajkowski/ Youri Vámos",
-   "venue": "Opera Wrocławska",
-   "city": "Wrocław",
-   "type": "balet",
-   "url": "https://www.opera.wroclaw.pl/dziadek-do-orzechow-opowiesc-wigilijna-the-nutcracker-a-christmas-carol?date=2026-12-23T19:00",
-   "source": "opera-wroclawska",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:00",
-   "title": "Kasta la vista",
-   "venue": "Teatr im. Stefana Jaracza",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/kasta-la-vista-s28663",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "19:15",
-   "title": "Szalone nożyczki",
-   "venue": "Teatr Bagatela im. Tadeusza Boya-Żeleńskiego",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szalone-nozyczki-s2729",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "13:00",
-   "title": "Wąż",
-   "venue": "Wrocławski Teatr Lalek",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/waz-s12718",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "14:30",
-   "title": "Pół żartem",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/pol-zartem-s30448",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "16:30",
-   "title": "Umrzeć ze śmiechu",
-   "venue": "Teatr Bagatela im. Tadeusza Boya-Żeleńskiego",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/umrzec-ze-smiechu-s30354",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "18:00",
-   "title": "Czarownice z Salem",
-   "venue": "Akademia Sztuk Teatralnych im. Stanisława Wyspiańskiego w Krakowie - Filia we Wrocławiu",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/czarownice-z-salem-s31756",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-24",
-   "time": "19:00",
-   "title": "Il ritorno d’Ulisse in patria",
-   "venue": "Polska Opera Królewska",
-   "city": "Warszawa",
-   "type": "opera",
-   "url": "https://e-teatr.pl/il-ritorno-d-ulisse-in-patria-s31657",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
   {
    "date": "2026-12-25",
    "time": "18:00",
@@ -3284,12 +2800,34 @@
   },
   {
    "date": "2027-01-02",
+   "time": "16:00",
+   "title": "Świętogranie",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/Swietogranie-s30778",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
    "time": "16:30",
    "title": "Muszenie",
    "venue": "Teatr Dramatyczny im. Gustawa Holoubka",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/muszenie-s31166",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "16:30",
+   "title": "Roma i Julian",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/roma-i-julian-s22337",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -3417,6 +2955,28 @@
   {
    "date": "2027-01-02",
    "time": "19:00",
+   "title": "Dom otwarty",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/dom-otwarty-s28289",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00",
+   "title": "EKS",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/eks-s31271",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00",
    "title": "Genialny pomysł",
    "venue": "Teatr Capitol",
    "city": "Warszawa",
@@ -3439,11 +2999,33 @@
   {
    "date": "2027-01-02",
    "time": "19:00",
+   "title": "Komediant",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/komediant-s27631",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00",
    "title": "Lily",
    "venue": "Och-Teatr",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/lily-s24166",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00",
+   "title": "Magiczna rana",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/magiczna-rana-s30686",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -3457,6 +3039,28 @@
    "url": "https://e-teatr.pl/mayday-s1041",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00",
+   "title": "Moviestar",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moviestar-s31164",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:00",
+   "title": "Napis",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/napis-s28515",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-02",
@@ -3620,6 +3224,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/bozyszcze-kobiet-s10178",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-02",
+   "time": "19:30",
+   "title": "Zaćmienie w dwóch aktach",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/zacmienie-w-dwoch-aktach-s30157",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -3835,11 +3450,33 @@
   {
    "date": "2027-01-03",
    "time": "16:00",
+   "title": "Świętogranie",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/Swietogranie-s30778",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:00",
    "title": "Żar",
    "venue": "Teatr Polonia",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/Zar-s30362",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "16:30",
+   "title": "Mała empiria",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mala-empiria-s30970",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -3857,6 +3494,17 @@
   {
    "date": "2027-01-03",
    "time": "17:00",
+   "title": "Dom otwarty",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/dom-otwarty-s28289",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:00",
    "title": "Kochanie, wróciłem!",
    "venue": "Teatr Miejski im. Witolda Gombrowicza",
    "city": "Gdynia",
@@ -3864,6 +3512,17 @@
    "url": "https://e-teatr.pl/kochanie-wrocilem-s29275",
    "source": "eteatr-trojmiasto",
    "city_id": "trojmiasto"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:00",
+   "title": "Komediant",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/komediant-s27631",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-03",
@@ -3886,6 +3545,17 @@
    "url": "https://e-teatr.pl/mayday-s1041",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "17:00",
+   "title": "Moviestar",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moviestar-s31164",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-03",
@@ -3988,6 +3658,17 @@
   },
   {
    "date": "2027-01-03",
+   "time": "17:30",
+   "title": "Zaćmienie w dwóch aktach",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/zacmienie-w-dwoch-aktach-s30157",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-03",
    "time": "18:00",
    "title": "Bożyszcze kobiet",
    "venue": "Teatr Capitol",
@@ -4007,6 +3688,17 @@
    "url": "https://e-teatr.pl/cabaret-s22148",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "18:00",
+   "title": "Kochany, najukochańszy...",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/kochany-najukochanszy-s29147",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-03",
@@ -4073,6 +3765,39 @@
    "url": "https://e-teatr.pl/1989-s27436",
    "source": "eteatr-trojmiasto",
    "city_id": "trojmiasto"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "19:00",
+   "title": "EKS",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/eks-s31271",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "19:00",
+   "title": "Magiczna rana",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/magiczna-rana-s30686",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-03",
+   "time": "19:00",
+   "title": "Napis",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/napis-s28515",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-03",
@@ -4231,6 +3956,17 @@
   {
    "date": "2027-01-05",
    "time": "19:00",
+   "title": "EKS",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/eks-s31271",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "19:00",
    "title": "Genialna przyjaciółka",
    "venue": "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich",
    "city": "Wrocław",
@@ -4330,6 +4066,17 @@
   {
    "date": "2027-01-05",
    "time": "19:00",
+   "title": "Szalone nożyczki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/szalone-nozyczki-s594",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "19:00",
    "title": "Szalone nożyczki. Morderstwo u fryzjera",
    "venue": "Teatr Powszechny w Łodzi",
    "city": "Łódź",
@@ -4337,6 +4084,17 @@
    "url": "https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906",
    "source": "eteatr-lodz",
    "city_id": "lodz"
+  },
+  {
+   "date": "2027-01-05",
+   "time": "19:30",
+   "title": "Kochany, najukochańszy...",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/kochany-najukochanszy-s29147",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-05",
@@ -4370,6 +4128,17 @@
    "url": "https://e-teatr.pl/opowiesc-wigilijna-s26460",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "16:00",
+   "title": "Szalone nożyczki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/szalone-nozyczki-s594",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-06",
@@ -4506,11 +4275,33 @@
   {
    "date": "2027-01-06",
    "time": "19:00",
+   "title": "Szalone nożyczki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/szalone-nozyczki-s594",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:00",
    "title": "Trucizna",
    "venue": "Teatr Współczesny",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/trucizna-s31714",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -4535,6 +4326,17 @@
    "url": "https://e-teatr.pl/tozsamosc-davida-s31693",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-06",
+   "time": "19:30",
+   "title": "4000 dni",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/4000-dni-s26089",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-06",
@@ -4682,6 +4484,17 @@
   {
    "date": "2027-01-07",
    "time": "18:00",
+   "title": "Damy i huzary",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/damy-i-huzary-s31272",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "18:00",
    "title": "Triumf woli",
    "venue": "Narodowy Stary Teatr im. Heleny Modrzejewskiej",
    "city": "Kraków",
@@ -4803,6 +4616,17 @@
   {
    "date": "2027-01-07",
    "time": "19:00",
+   "title": "Moralność pani Dulskiej",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moralnosc-pani-dulskiej-s30828",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "19:00",
    "title": "Noc Walpurgi",
    "venue": "Teatr Żydowski im. Estery Racheli i Idy Kamińskich",
    "city": "Warszawa",
@@ -4858,6 +4682,17 @@
   {
    "date": "2027-01-07",
    "time": "19:00",
+   "title": "Szalone nożyczki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/szalone-nozyczki-s594",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "19:00",
    "title": "Testament psa",
    "venue": "Teatr Wybrzeże",
    "city": "Gdańsk",
@@ -4885,6 +4720,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -4931,6 +4777,28 @@
    "url": "https://e-teatr.pl/tozsamosc-davida-s31693",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "19:30",
+   "title": "4000 dni",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/4000-dni-s26089",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-07",
+   "time": "19:30",
+   "title": "Kochany, najukochańszy...",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/kochany-najukochanszy-s29147",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-08",
@@ -5006,6 +4874,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/dzieci-z-bullerbyn-s26968",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "10:00",
+   "title": "Dzielny Głębinek",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/dzielny-glebinek-s28031",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -5099,6 +4978,17 @@
   },
   {
    "date": "2027-01-08",
+   "time": "12:30",
+   "title": "Dzielny Głębinek",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/dzielny-glebinek-s28031",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
    "time": "17:30",
    "title": "Kulka",
    "venue": "Wrocławski Teatr Lalek",
@@ -5129,6 +5019,17 @@
    "url": "https://e-teatr.pl/czas-na-wielki-numer-s30530",
    "source": "eteatr-lodz",
    "city_id": "lodz"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "18:00",
+   "title": "Osiecka",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/osiecka-s31491",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-08",
@@ -5206,6 +5107,17 @@
    "url": "https://e-teatr.pl/cale-zycie-s26312",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
+   "title": "Chamowo",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/chamowo-s30903",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-08",
@@ -5309,6 +5221,17 @@
   {
    "date": "2027-01-08",
    "time": "19:00",
+   "title": "Horacjusz",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/horacjusz-s31078",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
    "title": "Il trionfo del Tempo e del Disinganno",
    "venue": "Polska Opera Królewska",
    "city": "Warszawa",
@@ -5353,6 +5276,17 @@
   {
    "date": "2027-01-08",
    "time": "19:00",
+   "title": "Kłamstewka",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/klamstewka-s18006",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
    "title": "La Bohème",
    "venue": "Opera Bałtycka w Gdańsku",
    "city": "Gdańsk",
@@ -5382,6 +5316,17 @@
    "url": "https://e-teatr.pl/memling-czyli-historia-konca-swiata-s29959",
    "source": "eteatr-trojmiasto",
    "city_id": "trojmiasto"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
+   "title": "Moralność pani Dulskiej",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moralnosc-pani-dulskiej-s30828",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-08",
@@ -5452,6 +5397,17 @@
   {
    "date": "2027-01-08",
    "time": "19:00",
+   "title": "Sukcesja",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/sukcesja-s31670",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
    "title": "Tosca",
    "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
    "city": "Warszawa",
@@ -5479,6 +5435,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/trzy-epizody-z-zycia-rodziny-s26382",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -5562,11 +5529,33 @@
   {
    "date": "2027-01-08",
    "time": "19:30",
+   "title": "Mężczyźni objaśniają mi świat",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:30",
    "title": "Prezent urodzinowy",
    "venue": "Teatr Capitol",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/prezent-urodzinowy-s27389",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-08",
+   "time": "19:30",
+   "title": "Pół na pół",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pol-na-pol-s31690",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -5644,6 +5633,17 @@
    "city": "Warszawa",
    "type": "musical",
    "url": "https://e-teatr.pl/dzieci-z-bullerbyn-s14491",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "11:00",
+   "title": "Dzielny Głębinek",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/dzielny-glebinek-s28031",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -5760,6 +5760,17 @@
   {
    "date": "2027-01-09",
    "time": "13:30",
+   "title": "Dzielny Głębinek",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/dzielny-glebinek-s28031",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "13:30",
    "title": "Miś Tymoteusz",
    "venue": "Teatr Groteska",
    "city": "Kraków",
@@ -5836,6 +5847,17 @@
   },
   {
    "date": "2027-01-09",
+   "time": "15:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
    "time": "15:30",
    "title": "Pozytywka",
    "venue": "Teatr Baj",
@@ -5866,6 +5888,17 @@
    "url": "https://e-teatr.pl/kolysanka-dla-myszy-s30944",
    "source": "eteatr-lodz",
    "city_id": "lodz"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:00",
+   "title": "Kłamstewka",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/klamstewka-s18006",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-09",
@@ -5932,6 +5965,17 @@
    "url": "https://e-teatr.pl/ryzykowna-forsa-s22334",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "16:30",
+   "title": "Byk",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/byk-s26612",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-09",
@@ -6012,6 +6056,17 @@
   },
   {
    "date": "2027-01-09",
+   "time": "17:30",
+   "title": "Osiecka",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/osiecka-s31491",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
    "time": "18:00",
    "title": "Baron cygański",
    "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
@@ -6079,6 +6134,17 @@
   {
    "date": "2027-01-09",
    "time": "19:00",
+   "title": "1984",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/1984-s21214",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
    "title": "Aktorzy prowincjonalni czyli pociąg do Hollywood",
    "venue": "Teatr Ludowy",
    "city": "Kraków",
@@ -6130,6 +6196,17 @@
    "url": "https://e-teatr.pl/cale-zycie-s26312",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
+   "title": "Chamowo",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/chamowo-s30903",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-09",
@@ -6189,6 +6266,17 @@
   {
    "date": "2027-01-09",
    "time": "19:00",
+   "title": "Horacjusz",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/horacjusz-s31078",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
    "title": "Il trionfo del Tempo e del Disinganno",
    "venue": "Polska Opera Królewska",
    "city": "Warszawa",
@@ -6244,11 +6332,33 @@
   {
    "date": "2027-01-09",
    "time": "19:00",
+   "title": "Kłamstewka",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/klamstewka-s18006",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
    "title": "Lalka ’89. Kapitalistyczna komedia romantyczna",
    "venue": "Teatr Rampa",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/lalka-89-kapitalistyczna-komedia-romantyczna-s31087",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
+   "title": "Moralność pani Dulskiej",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moralnosc-pani-dulskiej-s30828",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -6299,6 +6409,28 @@
   {
    "date": "2027-01-09",
    "time": "19:00",
+   "title": "Ojciec",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ojciec-s19387",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
+   "title": "Sukcesja",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/sukcesja-s31670",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
    "title": "Trucizna",
    "venue": "Teatr Współczesny",
    "city": "Warszawa",
@@ -6326,6 +6458,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/wady-postawy-s29903",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -6420,11 +6563,33 @@
   {
    "date": "2027-01-09",
    "time": "19:30",
+   "title": "Mężczyźni objaśniają mi świat",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:30",
    "title": "Petarda",
    "venue": "Teatr Kamienica",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/petarda-s28208",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-09",
+   "time": "19:30",
+   "title": "Pół na pół",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pol-na-pol-s31690",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -6579,6 +6744,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/krolowa-Sniegu-s27731",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "11:00",
+   "title": "Dzielny Głębinek",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/dzielny-glebinek-s28031",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -6782,6 +6958,17 @@
   },
   {
    "date": "2027-01-10",
+   "time": "13:30",
+   "title": "Dzielny Głębinek",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/dzielny-glebinek-s28031",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
    "time": "14:30",
    "title": "Kiedy kota nie ma w domu",
    "venue": "Teatr Kwadrat",
@@ -6904,6 +7091,17 @@
   {
    "date": "2027-01-10",
    "time": "16:00",
+   "title": "Sukcesja",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/sukcesja-s31670",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "16:00",
    "title": "Zorza. Opowieści ze światła",
    "venue": "Teatr Lalek Guliwer",
    "city": "Warszawa",
@@ -6922,6 +7120,17 @@
    "url": "https://e-teatr.pl/klatwa-s31640",
    "source": "eteatr-lodz",
    "city_id": "lodz"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:00",
+   "title": "1984",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/1984-s21214",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-10",
@@ -6981,6 +7190,17 @@
   {
    "date": "2027-01-10",
    "time": "17:00",
+   "title": "Horacjusz",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/horacjusz-s31078",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:00",
    "title": "Krwawe gody",
    "venue": "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego",
    "city": "Wrocław",
@@ -7025,11 +7245,33 @@
   {
    "date": "2027-01-10",
    "time": "17:00",
+   "title": "Moralność pani Dulskiej",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moralnosc-pani-dulskiej-s30828",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:00",
    "title": "Noc Walpurgi",
    "venue": "Teatr Żydowski im. Estery Racheli i Idy Kamińskich",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/noc-walpurgi-s25397",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:00",
+   "title": "Prowadź swój pług przez kości umarłych",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s31064",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -7085,6 +7327,39 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/tresowany-mezczyzna-s20850",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:30",
+   "title": "Mężczyźni objaśniają mi świat",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "17:30",
+   "title": "Osiecka",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/osiecka-s31491",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -7146,6 +7421,17 @@
   {
    "date": "2027-01-10",
    "time": "18:00",
+   "title": "Romantyczność. Zgliszcza",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/romantycznosc-zgliszcza-s31540",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "18:00",
    "title": "Tosca",
    "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
    "city": "Warszawa",
@@ -7201,6 +7487,17 @@
   {
    "date": "2027-01-10",
    "time": "19:00",
+   "title": "Byk",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/byk-s26612",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "19:00",
    "title": "Całe życie",
    "venue": "Teatr Miejski w Gliwicach",
    "city": "Gliwice",
@@ -7208,6 +7505,17 @@
    "url": "https://e-teatr.pl/cale-zycie-s26312",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "19:00",
+   "title": "Chamowo",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/chamowo-s30903",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-10",
@@ -7230,6 +7538,17 @@
    "url": "https://e-teatr.pl/nikaj-s26076",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-10",
+   "time": "19:00",
+   "title": "Ojciec",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ojciec-s19387",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-10",
@@ -7652,6 +7971,17 @@
   {
    "date": "2027-01-12",
    "time": "11:00",
+   "title": "1984",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/1984-s21214",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "11:00",
    "title": "Miś Tymoteusz",
    "venue": "Teatr Groteska",
    "city": "Kraków",
@@ -7701,6 +8031,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/zorza-opowiesci-ze-swiatla-s29335",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "12:00",
+   "title": "Horacjusz",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/horacjusz-s31078",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -7839,6 +8180,17 @@
   {
    "date": "2027-01-12",
    "time": "19:00",
+   "title": "Godzinka spokoju",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/godzinka-spokoju-s17465",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:00",
    "title": "Jak zawsze",
    "venue": "Teatr Komedia",
    "city": "Warszawa",
@@ -7883,6 +8235,17 @@
   {
    "date": "2027-01-12",
    "time": "19:00",
+   "title": "Prowadź swój pług przez kości umarłych",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/prowadz-swoj-plug-przez-kosci-umarlych-s31064",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:00",
    "title": "Teraz, zaraz, naraz",
    "venue": "Teatr im. Stefana Jaracza",
    "city": "Łódź",
@@ -7901,6 +8264,17 @@
    "url": "https://e-teatr.pl/kura-na-plecach-s23588",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-12",
+   "time": "19:30",
+   "title": "Mężczyźni objaśniają mi świat",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mezczyzni-objasniaja-mi-swiat-s31016",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-12",
@@ -8202,6 +8576,17 @@
   {
    "date": "2027-01-13",
    "time": "11:00",
+   "title": "1984",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/1984-s21214",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "11:00",
    "title": "Pippi",
    "venue": "Teatr im. Tadeusza Różewicza",
    "city": "Gliwice",
@@ -8411,6 +8796,17 @@
   {
    "date": "2027-01-13",
    "time": "19:00",
+   "title": "Godzinka spokoju",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/godzinka-spokoju-s17465",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "19:00",
    "title": "Internat",
    "venue": "Teatr im. Stefana Jaracza",
    "city": "Łódź",
@@ -8473,6 +8869,17 @@
    "url": "https://e-teatr.pl/sztuka-s19804",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-13",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-13",
@@ -8741,6 +9148,17 @@
   {
    "date": "2027-01-14",
    "time": "11:00",
+   "title": "1984",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/1984-s21214",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "11:00",
    "title": "Lalka",
    "venue": "Opera na Zamku w Szczecinie",
    "city": "Szczecin",
@@ -8928,6 +9346,17 @@
   {
    "date": "2027-01-14",
    "time": "19:00",
+   "title": "Godzinka spokoju",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/godzinka-spokoju-s17465",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "19:00",
    "title": "Internat",
    "venue": "Teatr im. Stefana Jaracza",
    "city": "Łódź",
@@ -8966,6 +9395,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/komedia-odlotowa-czyli-lumbago-s28417",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "19:00",
+   "title": "Mary Jane",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mary-jane-s31630",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -9032,6 +9472,28 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/stowarzyszenie-umarlych-poetow-s22600",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "19:00",
+   "title": "Słodki ptak młodości",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/slodki-ptak-mlodosci-s30825",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-14",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -9257,6 +9719,17 @@
   },
   {
    "date": "2027-01-15",
+   "time": "11:00",
+   "title": "Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/rekopis-znaleziony-w-saragossie-dziedzictwo-gomelezow-s30025",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
    "time": "11:45",
    "title": "Tarabumba! Ale Cyrk...",
    "venue": "Teatr Groteska",
@@ -9276,6 +9749,17 @@
    "url": "https://e-teatr.pl/mayday-odnowa-s26056",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "17:00",
+   "title": "Ostatnia lekcja",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ostatnia-lekcja-s29901",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-15",
@@ -9390,6 +9874,28 @@
   {
    "date": "2027-01-15",
    "time": "19:00",
+   "title": "AlphaGo_Lee. Teoria Poświęcenia",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "Ambasador",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ambasador-s28437",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
    "title": "Australia",
    "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
    "city": "Kraków",
@@ -9489,6 +9995,17 @@
   {
    "date": "2027-01-15",
    "time": "19:00",
+   "title": "Gra w randki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/gra-w-randki-s29181",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
    "title": "Internat",
    "venue": "Teatr im. Stefana Jaracza",
    "city": "Łódź",
@@ -9518,6 +10035,17 @@
    "url": "https://e-teatr.pl/kartoteka-s1627",
    "source": "eteatr-wroclaw",
    "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "Mary Jane",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mary-jane-s31630",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-15",
@@ -9573,6 +10101,17 @@
    "url": "https://e-teatr.pl/od-jednego-lucypera-s31376",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "Oresteja",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/oresteja-s31547",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-15",
@@ -9676,6 +10215,39 @@
   {
    "date": "2027-01-15",
    "time": "19:00",
+   "title": "Słodki ptak młodości",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/slodki-ptak-mlodosci-s30825",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "To wiem na pewno",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/to-wiem-na-pewno-s26616",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:00",
    "title": "Wiera Gran",
    "venue": "Teatr Kamienica",
    "city": "Warszawa",
@@ -9758,6 +10330,28 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/komedia-odlotowa-czyli-lumbago-s28417",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:30",
+   "title": "Końcówka",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/koncowka-s31851",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-15",
+   "time": "19:30",
+   "title": "tik, tik… BUM!",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/tik-tik-bum-s28390",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -9983,6 +10577,17 @@
   },
   {
    "date": "2027-01-16",
+   "time": "15:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
    "time": "15:30",
    "title": "Boeing Boeing",
    "venue": "Teatr Capitol",
@@ -10137,6 +10742,28 @@
   },
   {
    "date": "2027-01-16",
+   "time": "16:00",
+   "title": "tik, tik… BUM!",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/tik-tik-bum-s28390",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "16:30",
+   "title": "Nieśmiała Dżokejka",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/niesmiala-dzokejka-s30558",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
    "time": "17:00",
    "title": "Alicja w Krainie Cyberczarów",
    "venue": "Teatr Baj",
@@ -10165,6 +10792,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/kocia-szajka-i-duchy-w-teatrze-s31384",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "17:00",
+   "title": "Ostatnia lekcja",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ostatnia-lekcja-s29901",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -10336,6 +10974,17 @@
   {
    "date": "2027-01-16",
    "time": "19:00",
+   "title": "AlphaGo_Lee. Teoria Poświęcenia",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
    "title": "Australia",
    "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
    "city": "Kraków",
@@ -10413,6 +11062,28 @@
   {
    "date": "2027-01-16",
    "time": "19:00",
+   "title": "Gra w randki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/gra-w-randki-s29181",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "title": "Il matrimonio segreto / Potajemne małżeństwo",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/il-matrimonio-segreto-potajemne-malzenstwo-s31852",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
    "title": "Kartoteka",
    "venue": "Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich",
    "city": "Wrocław",
@@ -10462,6 +11133,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/lepiej-juz-bylo-s18613",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "title": "Mary Jane",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mary-jane-s31630",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -10519,6 +11201,17 @@
    "url": "https://e-teatr.pl/od-jednego-lucypera-s31376",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "title": "Oresteja",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/oresteja-s31547",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-16",
@@ -10589,6 +11282,17 @@
   {
    "date": "2027-01-16",
    "time": "19:00",
+   "title": "Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/rekopis-znaleziony-w-saragossie-dziedzictwo-gomelezow-s30025",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
    "title": "Seks dla opornych",
    "venue": "Teatr Polonia",
    "city": "Warszawa",
@@ -10607,6 +11311,28 @@
    "url": "https://e-teatr.pl/szalone-nozyczki-s27479",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "title": "Słodki ptak młodości",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/slodki-ptak-mlodosci-s30825",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "title": "To wiem na pewno",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/to-wiem-na-pewno-s26616",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-16",
@@ -10640,6 +11366,17 @@
    "url": "https://e-teatr.pl/wegetarianka-s30712",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-16",
@@ -10743,6 +11480,17 @@
   {
    "date": "2027-01-16",
    "time": "19:30",
+   "title": "Końcówka",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/koncowka-s31851",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:30",
    "title": "Kruk z Tower",
    "venue": "Teatr Dramatyczny im. Gustawa Holoubka",
    "city": "Warszawa",
@@ -10770,6 +11518,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/niespodzianka-s22630",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-16",
+   "time": "19:30",
+   "title": "tik, tik… BUM!",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/tik-tik-bum-s28390",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -11084,6 +11843,17 @@
   {
    "date": "2027-01-17",
    "time": "16:00",
+   "title": "AlphaGo_Lee. Teoria Poświęcenia",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/alphago-lee-teoria-poswiecenia-s30336",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "16:00",
    "title": "Arianie",
    "venue": "Narodowy Stary Teatr im. Heleny Modrzejewskiej",
    "city": "Kraków",
@@ -11124,6 +11894,17 @@
    "url": "https://e-teatr.pl/kopciuszek-s25553",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "16:00",
+   "title": "tik, tik… BUM!",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/tik-tik-bum-s28390",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-17",
@@ -11227,6 +12008,17 @@
   {
    "date": "2027-01-17",
    "time": "17:00",
+   "title": "Gra w randki",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/gra-w-randki-s29181",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "17:00",
    "title": "Halka",
    "venue": "Narodowy Stary Teatr im. Heleny Modrzejewskiej",
    "city": "Kraków",
@@ -11276,6 +12068,61 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/najdrozszy-s31571",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "17:00",
+   "title": "Oresteja",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/oresteja-s31547",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "17:00",
+   "title": "Ostatnia lekcja",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ostatnia-lekcja-s29901",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "17:00",
+   "title": "Rękopis znaleziony w Saragossie. Dziedzictwo Gomelezów",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/rekopis-znaleziony-w-saragossie-dziedzictwo-gomelezow-s30025",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "17:00",
+   "title": "Słodki ptak młodości",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/slodki-ptak-mlodosci-s30825",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "17:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -11343,6 +12190,17 @@
    "type": "opera",
    "url": "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-17_18-00/",
    "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "18:00",
+   "title": "Końcówka",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/koncowka-s31851",
+   "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
   {
@@ -11491,6 +12349,17 @@
   {
    "date": "2027-01-17",
    "time": "19:00",
+   "title": "Mary Jane",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mary-jane-s31630",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "19:00",
    "title": "Meczycho",
    "venue": "Teatr Powszechny w Łodzi",
    "city": "Łódź",
@@ -11509,6 +12378,17 @@
    "url": "https://e-teatr.pl/nerwica-natrectw-s24036",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "19:00",
+   "title": "Nieśmiała Dżokejka",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/niesmiala-dzokejka-s30558",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-17",
@@ -11568,6 +12448,17 @@
   {
    "date": "2027-01-17",
    "time": "19:00",
+   "title": "To wiem na pewno",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/to-wiem-na-pewno-s26616",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-17",
+   "time": "19:00",
    "title": "VHS",
    "venue": "Teatr Powszechny w Łodzi",
    "city": "Łódź",
@@ -11621,6 +12512,17 @@
    "city_id": "warszawa"
   },
   {
+   "date": "2027-01-17",
+   "time": "19:30",
+   "title": "tik, tik… BUM!",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/tik-tik-bum-s28390",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
    "date": "2027-01-18",
    "time": "10:00",
    "title": "Calineczka",
@@ -11655,12 +12557,45 @@
   },
   {
    "date": "2027-01-18",
+   "time": "12:00",
+   "title": "Damy i huzary",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/damy-i-huzary-s31272",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-18",
    "time": "17:00",
    "title": "Lewe interesy",
    "venue": "Teatr Capitol",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/lewe-interesy-s31350",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "19:00",
+   "title": "Damy i huzary",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/damy-i-huzary-s31272",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-18",
+   "time": "19:00",
+   "title": "Il matrimonio segreto / Potajemne małżeństwo",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/il-matrimonio-segreto-potajemne-malzenstwo-s31852",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -12074,6 +13009,28 @@
   {
    "date": "2027-01-19",
    "time": "19:00",
+   "title": "Siostrunie",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/siostrunie-s28644",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "19:00",
+   "title": "Sonata jesienna",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/sonata-jesienna-s25018",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "19:00",
    "title": "Sprzedawcy gumek",
    "venue": "Krakowski Teatr Scena STU",
    "city": "Kraków",
@@ -12123,6 +13080,28 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/zdziczenie-obyczajow-s31750",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "19:30",
+   "title": "Aniołki Mussoliniego",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/aniolki-mussoliniego-s30440",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-19",
+   "time": "19:30",
+   "title": "Końcówka",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/koncowka-s31851",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -12370,6 +13349,17 @@
   },
   {
    "date": "2027-01-20",
+   "time": "12:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-20",
    "time": "18:00",
    "title": "AIDA - Giuseppe Verdi",
    "venue": "Teatr Wielki w Poznaniu, Scena Duża",
@@ -12547,6 +13537,28 @@
   {
    "date": "2027-01-20",
    "time": "19:00",
+   "title": "Siostrunie",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/siostrunie-s28644",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "19:00",
+   "title": "Sonata jesienna",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/sonata-jesienna-s25018",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "19:00",
    "title": "Sprzedawcy gumek",
    "venue": "Krakowski Teatr Scena STU",
    "city": "Kraków",
@@ -12624,11 +13636,33 @@
   {
    "date": "2027-01-20",
    "time": "19:30",
+   "title": "Aniołki Mussoliniego",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/aniolki-mussoliniego-s30440",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "19:30",
    "title": "Krótki spektakl o matce i córce",
    "venue": "Teatr Dramatyczny im. Gustawa Holoubka",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/krotki-spektakl-o-matce-i-corce-s31382",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-20",
+   "time": "19:30",
+   "title": "Matka Joanna od Aniołów",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/matka-joanna-od-aniolow-s24592",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -12943,6 +13977,17 @@
   {
    "date": "2027-01-21",
    "time": "19:00",
+   "title": "451° Fahrenheita",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/451-fahrenheita-s31752",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:00",
    "title": "Atrament dla leworęcznych",
    "venue": "Teatr KTO",
    "city": "Kraków",
@@ -13064,6 +14109,17 @@
   {
    "date": "2027-01-21",
    "time": "19:00",
+   "title": "Promethidion",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/promethidion-s31107",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:00",
    "title": "Rigoletto",
    "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
    "city": "Warszawa",
@@ -13082,6 +14138,17 @@
    "url": "https://e-teatr.pl/ryszard-iii-s31608",
    "source": "eteatr-wroclaw",
    "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:00",
+   "title": "Siostrunie",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/siostrunie-s28644",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-21",
@@ -13113,6 +14180,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/skora-po-dziadku-s31705",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:00",
+   "title": "Sonata jesienna",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/sonata-jesienna-s25018",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -13159,6 +14237,17 @@
    "url": "https://e-teatr.pl/wesele-s28726",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-21",
@@ -13251,6 +14340,17 @@
   {
    "date": "2027-01-21",
    "time": "19:30",
+   "title": "Aniołki Mussoliniego",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/aniolki-mussoliniego-s30440",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:30",
    "title": "Co na to Maria?",
    "venue": "Teatr Komedia",
    "city": "Warszawa",
@@ -13267,6 +14367,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/krotki-spektakl-o-matce-i-corce-s31382",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-21",
+   "time": "19:30",
+   "title": "Matka Joanna od Aniołów",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/matka-joanna-od-aniolow-s24592",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -13471,6 +14582,28 @@
   {
    "date": "2027-01-22",
    "time": "17:00",
+   "title": "Uciekinierki",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/uciekinierki-s25771",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "17:00",
+   "title": "Wariacje enigmatyczne",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wariacje-enigmatyczne-s27244",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "17:00",
    "title": "Wszechmocni w sieci",
    "venue": "Teatr Kamienica",
    "city": "Warszawa",
@@ -13489,6 +14622,17 @@
    "url": "https://opera.poznan.pl/aida-giuseppe-verdi",
    "source": "opera-poznan",
    "city_id": "poznan"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "18:00",
+   "title": "Capri - Wyspa uciekinierów",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/capri-wyspa-uciekinierow-s23276",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-22",
@@ -13592,6 +14736,17 @@
   {
    "date": "2027-01-22",
    "time": "19:00",
+   "title": "451° Fahrenheita",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/451-fahrenheita-s31752",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:00",
    "title": "Aleja Zasłużonych",
    "venue": "Teatr Polonia",
    "city": "Warszawa",
@@ -13621,6 +14776,17 @@
    "url": "https://e-teatr.pl/boska-s25196",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:00",
+   "title": "Cygan w Polskim. Życie jest piosenką",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/cygan-w-polskim-Zycie-jest-piosenka-s15803",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-22",
@@ -13680,6 +14846,17 @@
   {
    "date": "2027-01-22",
    "time": "19:00",
+   "title": "Koniec z Eddym",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/koniec-z-eddym-s24052",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:00",
    "title": "Korepetycje z miłości",
    "venue": "Teatr Powszechny w Łodzi",
    "city": "Łódź",
@@ -13707,6 +14884,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/lewe-interesy-s31350",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:00",
+   "title": "Moja kochana Judith",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moja-kochana-judith-s29730",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -13867,6 +15055,17 @@
   {
    "date": "2027-01-22",
    "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:00",
    "title": "Wielki Gatsby",
    "venue": "Małopolski Ogród Sztuki",
    "city": "Kraków",
@@ -13988,11 +15187,33 @@
   {
    "date": "2027-01-22",
    "time": "19:30",
+   "title": "Iwona, księżniczka Burgunda",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/iwona-ksiezniczka-burgunda-s31155",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:30",
    "title": "Kochane pieniążki",
    "venue": "Teatr Capitol",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/kochane-pieniazki-s25272",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-22",
+   "time": "19:30",
+   "title": "Matka Joanna od Aniołów",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/matka-joanna-od-aniolow-s24592",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -14070,6 +15291,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/kopciuszek-s24056",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "11:00",
+   "title": "Aniołki Mussoliniego",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/aniolki-mussoliniego-s30440",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -14207,6 +15439,17 @@
   },
   {
    "date": "2027-01-23",
+   "time": "15:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
    "time": "15:30",
    "title": "Lewe interesy",
    "venue": "Teatr Capitol",
@@ -14226,6 +15469,17 @@
    "url": "https://e-teatr.pl/boeing-boeing-odlotowe-narzeczone-s25073",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "16:00",
+   "title": "Capri - Wyspa uciekinierów",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/capri-wyspa-uciekinierow-s23276",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-23",
@@ -14406,6 +15660,28 @@
   {
    "date": "2027-01-23",
    "time": "17:00",
+   "title": "Uciekinierki",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/uciekinierki-s25771",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "17:00",
+   "title": "Wariacje enigmatyczne",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wariacje-enigmatyczne-s27244",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "17:00",
    "title": "Zielony wędrowiec",
    "venue": "Teatr Bajka",
    "city": "Warszawa",
@@ -14549,6 +15825,17 @@
   {
    "date": "2027-01-23",
    "time": "19:00",
+   "title": "451° Fahrenheita",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/451-fahrenheita-s31752",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:00",
    "title": "Aleja Zasłużonych",
    "venue": "Teatr Polonia",
    "city": "Warszawa",
@@ -14589,6 +15876,17 @@
    "url": "https://e-teatr.pl/cholonek-s31834",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:00",
+   "title": "Cygan w Polskim. Życie jest piosenką",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/cygan-w-polskim-Zycie-jest-piosenka-s15803",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-23",
@@ -14675,6 +15973,28 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/metro-afganistan-s31659",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:00",
+   "title": "Mizantrop",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mizantrop-s27527",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:00",
+   "title": "Moja kochana Judith",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moja-kochana-judith-s29730",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -14846,6 +16166,17 @@
   {
    "date": "2027-01-23",
    "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:00",
    "title": "Wielki Gatsby",
    "venue": "Małopolski Ogród Sztuki",
    "city": "Kraków",
@@ -14875,6 +16206,17 @@
    "url": "https://e-teatr.pl/wzgorze-psow-s31689",
    "source": "eteatr-trojmiasto",
    "city_id": "trojmiasto"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:00",
+   "title": "Zemsta",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/zemsta-s28352",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-23",
@@ -14941,6 +16283,17 @@
    "url": "https://e-teatr.pl/po-latach-o-tej-samej-porze-s22453",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "19:30",
+   "title": "Iwona, księżniczka Burgunda",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/iwona-ksiezniczka-burgunda-s31155",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-23",
@@ -15040,6 +16393,17 @@
    "url": "https://e-teatr.pl/kwadrat-s27451",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "10:00",
+   "title": "Aniołki Mussoliniego",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/aniolki-mussoliniego-s30440",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-24",
@@ -15198,6 +16562,17 @@
   {
    "date": "2027-01-24",
    "time": "13:30",
+   "title": "Aniołki Mussoliniego",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/aniolki-mussoliniego-s30440",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "13:30",
    "title": "Kury z grubej rury",
    "venue": "Teatr Groteska",
    "city": "Kraków",
@@ -15308,6 +16683,17 @@
   {
    "date": "2027-01-24",
    "time": "16:00",
+   "title": "Capri - Wyspa uciekinierów",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/capri-wyspa-uciekinierow-s23276",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "16:00",
    "title": "Cholonek",
    "venue": "Teatr Korez",
    "city": "Katowice",
@@ -15401,6 +16787,28 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/Zycie-pani-pomsel-s27175",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "16:30",
+   "title": "U mnie wszystko w porządku",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/u-mnie-wszystko-w-porzadku-s30334",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
+   "title": "451° Fahrenheita",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/451-fahrenheita-s31752",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -15539,6 +16947,28 @@
   {
    "date": "2027-01-24",
    "time": "17:00",
+   "title": "Mizantrop",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mizantrop-s27527",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
+   "title": "Moja kochana Judith",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/moja-kochana-judith-s29730",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
    "title": "Po latach o tej samej porze",
    "venue": "Teatr Bagatela im. Tadeusza Boya-Żeleńskiego",
    "city": "Kraków",
@@ -15627,6 +17057,28 @@
   {
    "date": "2027-01-24",
    "time": "17:00",
+   "title": "Uciekinierki",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/uciekinierki-s25771",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
+   "title": "Wariacje enigmatyczne",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wariacje-enigmatyczne-s27244",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
    "title": "Wesele",
    "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
    "city": "Kraków",
@@ -15634,6 +17086,17 @@
    "url": "https://e-teatr.pl/wesele-s28726",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "17:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-24",
@@ -15836,6 +17299,17 @@
   {
    "date": "2027-01-24",
    "time": "19:00",
+   "title": "Cygan w Polskim. Życie jest piosenką",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/cygan-w-polskim-Zycie-jest-piosenka-s15803",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "19:00",
    "title": "Inteligenci",
    "venue": "Teatr Śląski im. Stanisława Wyspiańskiego",
    "city": "Katowice",
@@ -15843,6 +17317,17 @@
    "url": "https://e-teatr.pl/inteligenci-s22291",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "19:00",
+   "title": "Koniec z Eddym",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/koniec-z-eddym-s24052",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-24",
@@ -15907,6 +17392,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/cos-poszlo-nie-tak-s31603",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-24",
+   "time": "19:30",
+   "title": "Iwona, księżniczka Burgunda",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/iwona-ksiezniczka-burgunda-s31155",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -16364,6 +17860,17 @@
   {
    "date": "2027-01-26",
    "time": "19:00",
+   "title": "Mizantrop",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/mizantrop-s27527",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:00",
    "title": "Niezidentyfikowane szczątki ludzkie i prawdziwa natura miłości",
    "venue": "Teatr Collegium Nobilium",
    "city": "Warszawa",
@@ -16415,6 +17922,17 @@
    "url": "https://e-teatr.pl/trzy-siostry-s25459",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-26",
+   "time": "19:00",
+   "title": "Wrócę przed północą",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wroce-przed-polnoca-s22682",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-26",
@@ -16638,6 +18156,17 @@
   },
   {
    "date": "2027-01-27",
+   "time": "12:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-27",
    "time": "13:00",
    "title": "Tajemniczy ogród",
    "venue": "Teatr Rampa",
@@ -16688,6 +18217,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/ewelina-placze-s16781",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "19:00",
+   "title": "Inne rozkosze",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/inne-rozkosze-s29432",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -16804,6 +18344,17 @@
   {
    "date": "2027-01-27",
    "time": "19:00",
+   "title": "Wrócę przed północą",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wroce-przed-polnoca-s22682",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "19:00",
    "title": "Wstyd",
    "venue": "Teatr Ludowy",
    "city": "Kraków",
@@ -16844,6 +18395,17 @@
    "url": "https://e-teatr.pl/pomoc-domowa-s18047",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-27",
+   "time": "19:30",
+   "title": "Lisa",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/lisa-s30784",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-27",
@@ -17056,6 +18618,17 @@
   },
   {
    "date": "2027-01-28",
+   "time": "12:00",
+   "title": "Pchła Szachrajka",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pchla-szachrajka-s14060",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-28",
    "time": "13:00",
    "title": "Tajemniczy ogród",
    "venue": "Teatr Rampa",
@@ -17122,6 +18695,17 @@
   },
   {
    "date": "2027-01-28",
+   "time": "18:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-28",
    "time": "19:00",
    "title": "Alzheimer",
    "venue": "Teatr Muzyczny Capitol",
@@ -17130,6 +18714,17 @@
    "url": "https://e-teatr.pl/alzheimer-s31808",
    "source": "eteatr-wroclaw",
    "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:00",
+   "title": "Bal w operze",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/bal-w-operze-s31004",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-28",
@@ -17156,6 +18751,28 @@
   {
    "date": "2027-01-28",
    "time": "19:00",
+   "title": "Hamlet",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/hamlet-s29807",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:00",
+   "title": "Inne rozkosze",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/inne-rozkosze-s29432",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:00",
    "title": "Jeszcze dziś będziesz ze mną w...",
    "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
    "city": "Kraków",
@@ -17163,6 +18780,17 @@
    "url": "https://e-teatr.pl/jeszcze-dzis-bedziesz-ze-mna-w-s31671",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:00",
+   "title": "L'Orfeo",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/l-orfeo-s12347",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-28",
@@ -17321,6 +18949,17 @@
   {
    "date": "2027-01-28",
    "time": "19:00",
+   "title": "Wrócę przed północą",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wroce-przed-polnoca-s22682",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:00",
    "title": "Zimny prysznic",
    "venue": "Teatr im. Tadeusza Różewicza",
    "city": "Gliwice",
@@ -17372,6 +19011,17 @@
    "url": "https://e-teatr.pl/pomoc-domowa-s18047",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-28",
+   "time": "19:30",
+   "title": "Lisa",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/lisa-s30784",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-28",
@@ -17551,6 +19201,17 @@
   },
   {
    "date": "2027-01-29",
+   "time": "12:00",
+   "title": "Pchła Szachrajka",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pchla-szachrajka-s14060",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
    "time": "13:00",
    "title": "Tajemniczy ogród",
    "venue": "Teatr Rampa",
@@ -17651,6 +19312,28 @@
   {
    "date": "2027-01-29",
    "time": "19:00",
+   "title": "Bal w operze",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/bal-w-operze-s31004",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
+   "title": "Belfer!",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/belfer-s29550",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
    "title": "Boeing Boeing",
    "venue": "Teatr Capitol",
    "city": "Warszawa",
@@ -17706,6 +19389,17 @@
   {
    "date": "2027-01-29",
    "time": "19:00",
+   "title": "Hamlet",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/hamlet-s29807",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
    "title": "Ich czworo",
    "venue": "Teatr Komedia",
    "city": "Warszawa",
@@ -17735,6 +19429,28 @@
    "url": "https://e-teatr.pl/jeszcze-dzis-bedziesz-ze-mna-w-s31671",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
+   "title": "Każdy twój telefon",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/kazdy-twoj-telefon-s31030",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
+   "title": "L'Orfeo",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/l-orfeo-s12347",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-29",
@@ -17882,6 +19598,17 @@
   {
    "date": "2027-01-29",
    "time": "19:00",
+   "title": "Stara kobieta wysiaduje",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/stara-kobieta-wysiaduje-s28826",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
    "title": "Strach zżera duszę",
    "venue": "Teatr Śląski im. Stanisława Wyspiańskiego",
    "city": "Katowice",
@@ -17970,6 +19697,17 @@
   {
    "date": "2027-01-29",
    "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
    "title": "Wstyd",
    "venue": "Teatr Współczesny",
    "city": "Warszawa",
@@ -17999,6 +19737,17 @@
    "url": "https://e-teatr.pl/zimny-prysznic-s30554",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:00",
+   "title": "Zły",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/zly-s31575",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-29",
@@ -18080,6 +19829,17 @@
   {
    "date": "2027-01-29",
    "time": "19:30",
+   "title": "Akropolis nasze",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/akropolis-nasze-s31853",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:30",
    "title": "Kobieta pracująca. Powraca",
    "venue": "Teatr Komedia",
    "city": "Warszawa",
@@ -18113,6 +19873,17 @@
   {
    "date": "2027-01-29",
    "time": "19:30",
+   "title": "Once",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/once-s21381",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:30",
    "title": "Reniferek",
    "venue": "Teatr Muzyczny Capitol",
    "city": "Wrocław",
@@ -18120,6 +19891,17 @@
    "url": "https://e-teatr.pl/reniferek-s31119",
    "source": "eteatr-wroclaw",
    "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-01-29",
+   "time": "19:30",
+   "title": "Wzrusz moje serce",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wzrusz-moje-serce-s27241",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-29",
@@ -18233,6 +20015,17 @@
   },
   {
    "date": "2027-01-30",
+   "time": "12:00",
+   "title": "Pchła Szachrajka",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pchla-szachrajka-s14060",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
    "time": "13:00",
    "title": "Wąż",
    "venue": "Wrocławski Teatr Lalek",
@@ -18311,6 +20104,17 @@
   {
    "date": "2027-01-30",
    "time": "15:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "15:00",
    "title": "Zmień się !",
    "venue": "Teatr Miniatura",
    "city": "Gdańsk",
@@ -18382,6 +20186,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/ogrodnik-s28775",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "16:00",
+   "title": "Once",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/once-s21381",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -18509,6 +20324,39 @@
   {
    "date": "2027-01-30",
    "time": "17:00",
+   "title": "Stara kobieta wysiaduje",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/stara-kobieta-wysiaduje-s28826",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "17:00",
+   "title": "W progu",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/w-progu-s13869",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "17:00",
+   "title": "Zły",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/zly-s31575",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "17:00",
    "title": "Śpiąca królewna",
    "venue": "Teatr Lalka",
    "city": "Warszawa",
@@ -18582,6 +20430,17 @@
    "url": "https://e-teatr.pl/odyseja-tato-wroc-musze-cie-zabic-s31695",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "18:00",
+   "title": "Piekło - Niebo",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pieklo-niebo-s29727",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-30",
@@ -18663,6 +20522,28 @@
   {
    "date": "2027-01-30",
    "time": "19:00",
+   "title": "Bal w operze",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/bal-w-operze-s31004",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:00",
+   "title": "Belfer!",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/belfer-s29550",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:00",
    "title": "Boeing, Boeing",
    "venue": "Teatr Powszechny w Łodzi",
    "city": "Łódź",
@@ -18670,6 +20551,17 @@
    "url": "https://e-teatr.pl/boeing-boeing-s29327",
    "source": "eteatr-lodz",
    "city_id": "lodz"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:00",
+   "title": "Bowie w Warszawie",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/bowie-w-warszawie-s26129",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-30",
@@ -18729,6 +20621,17 @@
   {
    "date": "2027-01-30",
    "time": "19:00",
+   "title": "Hamlet",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/hamlet-s29807",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:00",
    "title": "Historia świata - w skróconej wersji",
    "venue": "Teatr Scena Współczesna",
    "city": "Warszawa",
@@ -18768,6 +20671,17 @@
    "type": "opera",
    "url": "https://teatrwielki.pl/kalendarium/2026-2027/katia-kabanowa/termin/2027-01-30_19-00/",
    "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:00",
+   "title": "Każdy twój telefon",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/kazdy-twoj-telefon-s31030",
+   "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
   {
@@ -18993,6 +20907,17 @@
   {
    "date": "2027-01-30",
    "time": "19:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:00",
    "title": "Wieczne rodeo",
    "venue": "Wrocławski Teatr Pantomimy im. Henryka Tomaszewskiego",
    "city": "Wrocław",
@@ -19125,6 +21050,17 @@
   {
    "date": "2027-01-30",
    "time": "19:30",
+   "title": "Akropolis nasze",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/akropolis-nasze-s31853",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:30",
    "title": "Gra o dom",
    "venue": "Teatr Kamienica",
    "city": "Warszawa",
@@ -19141,6 +21077,17 @@
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/kobieta-pracujaca-powraca-s30038",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "19:30",
+   "title": "Once",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/once-s21381",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -19168,12 +21115,34 @@
   },
   {
    "date": "2027-01-30",
+   "time": "19:30",
+   "title": "Wzrusz moje serce",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wzrusz-moje-serce-s27241",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-30",
    "time": "20:00",
    "title": "Jak uszczęśliwić faceta",
    "venue": "Teatr Capitol",
    "city": "Warszawa",
    "type": "teatr",
    "url": "https://e-teatr.pl/jak-uszczesliwic-faceta-s31570",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "00:00",
+   "title": "Szewc Kopytko i kaczor Kwak",
+   "venue": "Teatr Klasyki Polskiej",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/szewc-kopytko-i-kaczor-kwak-s31854",
    "source": "eteatr-warszawa",
    "city_id": "warszawa"
   },
@@ -19290,6 +21259,28 @@
   {
    "date": "2027-01-31",
    "time": "12:00",
+   "title": "Ostry Dyżur Poetycki",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/ostry-dyzur-poetycki-s4550",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "12:00",
+   "title": "Pchła Szachrajka",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pchla-szachrajka-s14060",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "12:00",
    "title": "Z Tobą rosnę",
    "venue": "Teatr Pinokio w Łodzi",
    "city": "Łódź",
@@ -19389,6 +21380,17 @@
   {
    "date": "2027-01-31",
    "time": "16:00",
+   "title": "Bowie w Warszawie",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/bowie-w-warszawie-s26129",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "16:00",
    "title": "E:/migranci",
    "venue": "Narodowy Stary Teatr im. Heleny Modrzejewskiej",
    "city": "Kraków",
@@ -19429,6 +21431,17 @@
    "url": "https://e-teatr.pl/nonfiction-s31447",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "16:00",
+   "title": "Once",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/once-s21381",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-31",
@@ -19532,6 +21545,28 @@
   {
    "date": "2027-01-31",
    "time": "17:00",
+   "title": "Hamlet",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/hamlet-s29807",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "17:00",
+   "title": "Każdy twój telefon",
+   "venue": "Teatr Kwadrat",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/kazdy-twoj-telefon-s31030",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "17:00",
    "title": "Lalka",
    "venue": "Teatr Dramatyczny im. Gustawa Holoubka",
    "city": "Warszawa",
@@ -19565,6 +21600,17 @@
   {
    "date": "2027-01-31",
    "time": "17:00",
+   "title": "Piekło - Niebo",
+   "venue": "Teatr Narodowy",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/pieklo-niebo-s29727",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "17:00",
    "title": "Sen nocy letniej",
    "venue": "Teatr Miejski im. Witolda Gombrowicza",
    "city": "Gdynia",
@@ -19583,6 +21629,28 @@
    "url": "https://e-teatr.pl/umrzec-ze-smiechu-s30354",
    "source": "eteatr-krakow",
    "city_id": "krakow"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "17:00",
+   "title": "W progu",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/w-progu-s13869",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "17:00",
+   "title": "Wicked",
+   "venue": "Teatr Muzyczny Roma",
+   "city": "Warszawa",
+   "type": "musical",
+   "url": "https://e-teatr.pl/wicked-s29436",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-31",
@@ -19664,6 +21732,17 @@
   {
    "date": "2027-01-31",
    "time": "18:00",
+   "title": "Bal w operze",
+   "venue": "Warszawska Opera Kameralna",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://e-teatr.pl/bal-w-operze-s31004",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "18:00",
    "title": "CARAVAGGIO – Mauro Bigonzetti",
    "venue": "Teatr Wielki w Poznaniu, Scena Duża",
    "city": "Poznań",
@@ -19715,6 +21794,17 @@
    "url": "https://e-teatr.pl/kolacja-dla-glupca-s20387",
    "source": "eteatr-katowice",
    "city_id": "katowice"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "18:00",
+   "title": "Lisa",
+   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/lisa-s30784",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-31",
@@ -19979,6 +22069,39 @@
    "url": "https://e-teatr.pl/medea-s31831",
    "source": "eteatr-lodz",
    "city_id": "lodz"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "19:30",
+   "title": "Akropolis nasze",
+   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/akropolis-nasze-s31853",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "19:30",
+   "title": "Bowie w Warszawie",
+   "venue": "STUDIO teatrgaleria",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/bowie-w-warszawie-s26129",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-01-31",
+   "time": "19:30",
+   "title": "Wzrusz moje serce",
+   "venue": "Teatr Ateneum im. Stefana Jaracza",
+   "city": "Warszawa",
+   "type": "teatr",
+   "url": "https://e-teatr.pl/wzrusz-moje-serce-s27241",
+   "source": "eteatr-warszawa",
+   "city_id": "warszawa"
   },
   {
    "date": "2027-01-31",
