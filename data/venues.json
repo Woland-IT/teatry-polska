@@ -154,6 +154,11 @@
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/nasza-mama-sinead-s31114"
  },
+ "13|Teatr Praska 52": {
+  "city": "Kraków",
+  "checked": "2026-12-31",
+  "sample": "https://e-teatr.pl/napis-s23960"
+ },
  "13|Teatr im. Juliusza Słowackiego w Krakowie": {
   "city": "Kraków",
   "checked": "2026-12-01",
@@ -538,6 +543,11 @@
   "city": "Warszawa",
   "checked": "2026-12-01",
   "sample": "https://e-teatr.pl/la-serenata-de-delitti-s31765"
+ },
+ "7|Pawilon": {
+  "city": "Poznań",
+  "checked": "2026-12-31",
+  "sample": "https://e-teatr.pl/80-decybeli-s31579"
  },
  "7|Polski Teatr Tańca": {
   "city": "Poznań",
