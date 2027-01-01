@@ -1,76 +1,4 @@
 date,time,city_id,city,title,venue,type,url,source
-2026-12-31,11:00,warszawa,Warszawa,Pozytywka,Teatr Baj,teatr,https://e-teatr.pl/pozytywka-s30873,eteatr-warszawa
-2026-12-31,12:00,szczecin,Szczecin,Choinka z bajkami,Teatr Lalek Pleciuga,teatr,https://e-teatr.pl/choinka-z-bajkami-s26445,eteatr-szczecin
-2026-12-31,12:00,warszawa,Warszawa,Krawiec Niteczka,Teatr Lalka,teatr,https://e-teatr.pl/krawiec-niteczka-s20346,eteatr-warszawa
-2026-12-31,13:00,warszawa,Warszawa,Pozytywka,Teatr Baj,teatr,https://e-teatr.pl/pozytywka-s30873,eteatr-warszawa
-2026-12-31,15:00,poznan,Poznań,Pani Doubtfire,Teatr Muzyczny,musical,https://e-teatr.pl/pani-doubtfire-s31431,eteatr-poznan
-2026-12-31,15:00,warszawa,Warszawa,Teściowe wiecznie żywe,Teatr Kamienica,teatr,https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938,eteatr-warszawa
-2026-12-31,16:00,lodz,Łódź,Bim-Bom-Boom! Pracoholiczna komedia romantyczna,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/bim-bom-boom-pracoholiczna-komedia-romantyczna-s28569,eteatr-lodz
-2026-12-31,16:00,trojmiasto,Gdańsk,Testament psa,Teatr Wybrzeże,teatr,https://e-teatr.pl/testament-psa-s31627,eteatr-trojmiasto
-2026-12-31,17:00,warszawa,Warszawa,Co po Grace?,Teatr Polonia,teatr,https://e-teatr.pl/co-po-grace-s30996,eteatr-warszawa
-2026-12-31,17:00,warszawa,Warszawa,Degustacja,Teatr Kwadrat,teatr,https://e-teatr.pl/degustacja-s30751,eteatr-warszawa
-2026-12-31,17:00,warszawa,Warszawa,Klub kawalerów,Och-Teatr,teatr,https://e-teatr.pl/klub-kawalerow-s30878,eteatr-warszawa
-2026-12-31,17:00,warszawa,Warszawa,Najdroższy,Teatr Capitol,teatr,https://e-teatr.pl/najdrozszy-s31571,eteatr-warszawa
-2026-12-31,17:00,lodz,Łódź,Opowieść wigilijna,Teatr Lalek Arlekin im. Henryka Ryla,teatr,https://e-teatr.pl/opowiesc-wigilijna-s29422,eteatr-lodz
-2026-12-31,17:00,warszawa,Warszawa,Prezent,Teatr Komedia,teatr,https://e-teatr.pl/prezent-s30408,eteatr-warszawa
-2026-12-31,17:00,poznan,Poznań,Umrzeć ze śmiechu,Teatr Nowy im. Izabelli Cywińskiej,teatr,https://e-teatr.pl/umrzec-ze-smiechu-s31069,eteatr-poznan
-2026-12-31,17:00,warszawa,Warszawa,"Śmiech to zdrowie, lekarze każą się śmiać",Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/Smiech-to-zdrowie-lekarze-kaza-sie-smiac-s18485,eteatr-warszawa
-2026-12-31,17:00,warszawa,Warszawa,Świętogranie,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/Swietogranie-s30778,eteatr-warszawa
-2026-12-31,17:30,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
-2026-12-31,17:30,warszawa,Warszawa,Pacyfiści,Teatr Współczesny,teatr,https://e-teatr.pl/pacyfisci-s31134,eteatr-warszawa
-2026-12-31,18:00,poznan,Poznań,Arabela,Teatr Animacji,teatr,https://e-teatr.pl/arabela-s31273,eteatr-poznan
-2026-12-31,18:00,warszawa,Warszawa,Casanova,Teatr Capitol,teatr,https://e-teatr.pl/casanova-s31572,eteatr-warszawa
-2026-12-31,18:00,poznan,Poznań,Diabeł i dziewczyna,Teatr Nowy im. Izabelli Cywińskiej,teatr,https://e-teatr.pl/diabel-i-dziewczyna-s30955,eteatr-poznan
-2026-12-31,18:00,katowice,Katowice,Mayday,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/mayday-s1041,eteatr-katowice
-2026-12-31,18:00,krakow,Kraków,Sceny z życia małżeńskiego,Narodowy Stary Teatr im. Heleny Modrzejewskiej,teatr,https://e-teatr.pl/sceny-z-zycia-malzenskiego-s29932,eteatr-krakow
-2026-12-31,18:00,katowice,Zabrze,Szczęściarz,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/szczesciarz-s31242,eteatr-katowice
-2026-12-31,18:00,warszawa,Warszawa,Teściowe wiecznie żywe,Teatr Kamienica,teatr,https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938,eteatr-warszawa
-2026-12-31,18:00,krakow,Kraków,Tramwaj zwany pożądaniem,Teatr Ludowy,teatr,https://e-teatr.pl/tramwaj-zwany-pozadaniem-s30161,eteatr-krakow
-2026-12-31,18:00,warszawa,Warszawa,"Very, very happy end",Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/very-very-happy-end-s30663,eteatr-warszawa
-2026-12-31,18:00,katowice,Katowice,Weltmajstry,Teatr Korez,teatr,https://e-teatr.pl/weltmajstry-s27206,eteatr-katowice
-2026-12-31,18:00,wroclaw,Wrocław,Wodecki. Dobry wieczór Państwu,Teatr Polski,teatr,https://e-teatr.pl/wodecki-dobry-wieczor-panstwu-s31329,eteatr-wroclaw
-2026-12-31,19:00,trojmiasto,Gdańsk,1989,Gdański Teatr Szekspirowski,teatr,https://e-teatr.pl/1989-s27436,eteatr-trojmiasto
-2026-12-31,19:00,warszawa,Warszawa,Bracia Lehman,Teatr Współczesny,teatr,https://e-teatr.pl/bracia-lehman-s31135,eteatr-warszawa
-2026-12-31,19:00,warszawa,Warszawa,Dom otwarty,Teatr Polski im. Arnolda Szyfmana w Warszawie,teatr,https://e-teatr.pl/dom-otwarty-s28289,eteatr-warszawa
-2026-12-31,19:00,szczecin,Szczecin,Godzina spokoju,Teatr Współczesny,teatr,https://e-teatr.pl/godzina-spokoju-s14186,eteatr-szczecin
-2026-12-31,19:00,trojmiasto,Gdańsk,La Bohème,Opera Bałtycka w Gdańsku,opera,https://e-teatr.pl/la-boheme-s29390,eteatr-trojmiasto
-2026-12-31,19:00,warszawa,Warszawa,Magiczna rana,STUDIO teatrgaleria,teatr,https://e-teatr.pl/magiczna-rana-s30686,eteatr-warszawa
-2026-12-31,19:00,warszawa,Warszawa,Osiecka. Dzikość serca,Teatr Rampa,teatr,https://e-teatr.pl/osiecka-dzikosc-serca-s31332,eteatr-warszawa
-2026-12-31,19:00,krakow,Kraków,Pan Wołodyjowski,Teatr Ludowy,teatr,https://e-teatr.pl/pan-wolodyjowski-s30838,eteatr-krakow
-2026-12-31,19:00,poznan,Poznań,Pani Doubtfire,Teatr Muzyczny,musical,https://e-teatr.pl/pani-doubtfire-s31431,eteatr-poznan
-2026-12-31,19:00,krakow,Kraków,"Proszę państwa, Wyspiański umiera",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/prosze-panstwa-wyspianski-umiera-s28608,eteatr-krakow
-2026-12-31,19:00,poznan,Poznań,RAUT 6/7 SIX/SEVEN!,Teatr Polski w Poznaniu,teatr,https://e-teatr.pl/raut-6-7-six-seven-s31779,eteatr-poznan
-2026-12-31,19:00,lodz,Łódź,Seks dla opornych,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/seks-dla-opornych-s21765,eteatr-lodz
-2026-12-31,19:00,warszawa,Warszawa,Strach przed lataniem,TR Warszawa,teatr,https://e-teatr.pl/strach-przed-lataniem-s30832,eteatr-warszawa
-2026-12-31,19:00,krakow,Kraków,"Szymborska. Kropki, przecinki, papierosy",Teatr im. Juliusza Słowackiego w Krakowie,teatr,https://e-teatr.pl/szymborska-kropki-przecinki-papierosy-s28073,eteatr-krakow
-2026-12-31,19:00,warszawa,Warszawa,Wicked,Teatr Muzyczny Roma,musical,https://e-teatr.pl/wicked-s29436,eteatr-warszawa
-2026-12-31,19:15,lodz,Łódź,Emigracja,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/emigracja-s31285,eteatr-lodz
-2026-12-31,20:00,lodz,Łódź,Bardzo krótkie wakacje,Teatr im. Stefana Jaracza,teatr,https://e-teatr.pl/bardzo-krotkie-wakacje-s31724,eteatr-lodz
-2026-12-31,20:00,warszawa,Warszawa,Co po Grace?,Teatr Polonia,teatr,https://e-teatr.pl/co-po-grace-s30996,eteatr-warszawa
-2026-12-31,20:00,warszawa,Warszawa,Kinky Boots,Teatr Dramatyczny im. Gustawa Holoubka,teatr,https://e-teatr.pl/kinky-boots-s19627,eteatr-warszawa
-2026-12-31,20:00,trojmiasto,Gdańsk,Potop,Teatr Wybrzeże,teatr,https://e-teatr.pl/potop-s29694,eteatr-trojmiasto
-2026-12-31,20:00,lodz,Łódź,Szalone nożyczki. Morderstwo u fryzjera,Teatr Powszechny w Łodzi,teatr,https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906,eteatr-lodz
-2026-12-31,20:00,wroclaw,Wrocław,Tartuffe albo Szalbierz,Teatr Polski,teatr,https://e-teatr.pl/tartuffe-albo-szalbierz-s31625,eteatr-wroclaw
-2026-12-31,20:00,krakow,Kraków,Umarli ze Spoon River,Teatr KTO,teatr,https://e-teatr.pl/umarli-ze-spoon-river-s31737,eteatr-krakow
-2026-12-31,20:00,warszawa,Warszawa,"Śmiech to zdrowie, lekarze każą się śmiać",Teatr Żydowski im. Estery Racheli i Idy Kamińskich,teatr,https://e-teatr.pl/Smiech-to-zdrowie-lekarze-kaza-sie-smiac-s18485,eteatr-warszawa
-2026-12-31,20:00,warszawa,Warszawa,Świętogranie,Teatr Ateneum im. Stefana Jaracza,teatr,https://e-teatr.pl/Swietogranie-s30778,eteatr-warszawa
-2026-12-31,20:30,warszawa,Warszawa,Degustacja,Teatr Kwadrat,teatr,https://e-teatr.pl/degustacja-s30751,eteatr-warszawa
-2026-12-31,20:30,poznan,Poznań,"Houston, masz jakiś problem?",Teatr Nowy im. Izabelli Cywińskiej,teatr,https://e-teatr.pl/houston-masz-jakis-problem-s31787,eteatr-poznan
-2026-12-31,20:30,warszawa,Warszawa,Klub kawalerów,Och-Teatr,teatr,https://e-teatr.pl/klub-kawalerow-s30878,eteatr-warszawa
-2026-12-31,20:30,warszawa,Warszawa,Pacyfiści,Teatr Współczesny,teatr,https://e-teatr.pl/pacyfisci-s31134,eteatr-warszawa
-2026-12-31,20:30,warszawa,Warszawa,Prezent,Teatr Komedia,teatr,https://e-teatr.pl/prezent-s30408,eteatr-warszawa
-2026-12-31,20:30,warszawa,Warszawa,"Very, very happy end",Teatr Powszechny im. Zygmunta Hübnera,teatr,https://e-teatr.pl/very-very-happy-end-s30663,eteatr-warszawa
-2026-12-31,21:00,krakow,Kraków,Cabaret,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/cabaret-s22148,eteatr-krakow
-2026-12-31,21:00,warszawa,Warszawa,Lewe interesy,Teatr Capitol,teatr,https://e-teatr.pl/lewe-interesy-s31350,eteatr-warszawa
-2026-12-31,21:00,warszawa,Warszawa,Najdroższy,Teatr Capitol,teatr,https://e-teatr.pl/najdrozszy-s31571,eteatr-warszawa
-2026-12-31,21:00,krakow,Kraków,Tramwaj zwany pożądaniem,Teatr Ludowy,teatr,https://e-teatr.pl/tramwaj-zwany-pozadaniem-s30161,eteatr-krakow
-2026-12-31,21:30,warszawa,Warszawa,Casanova,Teatr Capitol,teatr,https://e-teatr.pl/casanova-s31572,eteatr-warszawa
-2026-12-31,21:30,katowice,Katowice,Mayday,Teatr Śląski im. Stanisława Wyspiańskiego,teatr,https://e-teatr.pl/mayday-s1041,eteatr-katowice
-2026-12-31,21:30,katowice,Zabrze,Szczęściarz,Teatr Nowy w Zabrzu,teatr,https://e-teatr.pl/szczesciarz-s31242,eteatr-katowice
-2026-12-31,21:30,warszawa,Warszawa,Teściowe wiecznie żywe,Teatr Kamienica,teatr,https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938,eteatr-warszawa
-2026-12-31,21:45,lodz,Łódź,Emigracja,Teatr Nowy im. Kazimierza Dejmka,teatr,https://e-teatr.pl/emigracja-s31285,eteatr-lodz
-2026-12-31,22:00,katowice,Katowice,Weltmajstry,Teatr Korez,teatr,https://e-teatr.pl/weltmajstry-s27206,eteatr-katowice
-2026-12-31,22:00,wroclaw,Wrocław,Wodecki. Dobry wieczór Państwu,Teatr Polski,teatr,https://e-teatr.pl/wodecki-dobry-wieczor-panstwu-s31329,eteatr-wroclaw
 2027-01-01,18:00,warszawa,Warszawa,Teściowe wiecznie żywe,Teatr Kamienica,teatr,https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938,eteatr-warszawa
 2027-01-01,19:00,krakow,Kraków,Cabaret,Krakowski Teatr Scena STU,teatr,https://e-teatr.pl/cabaret-s22148,eteatr-krakow
 2027-01-01,19:00,warszawa,Warszawa,Coppélia ONLINE,"Teatr Wielki – Opera Narodowa, operavision.eu",balet,https://teatrwielki.pl/kalendarium/2026-2027/coppelia-online/termin/2027-01-01_19-00/,tw-on
@@ -2171,3 +2099,58 @@ date,time,city_id,city,title,venue,type,url,source
 2027-02-28,18:00,wroclaw,Wrocław,Kolejność fal,Wrocławski Teatr Współczesny im. Marii i Edmunda Wiercińskich,teatr,https://e-teatr.pl/kolejnosc-fal-s28863,eteatr-wroclaw
 2027-02-28,18:00,wroclaw,Wrocław,Rigoletto - Giuseppe Verdi,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-02-28T18:00,opera-wroclawska
 2027-02-28,18:00,poznan,Poznań,RUSAŁKA – Antonín Dvořák,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/rusalka-antonn-dvok,opera-poznan
+2027-03-02,18:00,poznan,Poznań,RUSAŁKA – Antonín Dvořák,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/rusalka-antonn-dvok,opera-poznan
+2027-03-02,19:00,warszawa,Warszawa,Dracula,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-02_19-00/,tw-on
+2027-03-03,19:00,warszawa,Warszawa,Dracula,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-03_19-00/,tw-on
+2027-03-04,19:00,warszawa,Warszawa,Najlepsze miasto świata. Opera o Warszawie,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-04_19-00/,tw-on
+2027-03-04,19:00,wroclaw,Wrocław,Rigoletto - Giuseppe Verdi,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-04T19:00,opera-wroclawska
+2027-03-04,19:00,warszawa,Warszawa,"Ślōnskie gołymbie. Śląska opowieść o miłości, pracy i cudzie","Teatr Wielki – Opera Narodowa, Muzeum Historii Polski",opera,https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-04_19-00/,tw-on
+2027-03-05,18:00,katowice,Bytom,Romeo i Julia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/40/romeo-i-julia,opera-slaska
+2027-03-05,19:00,warszawa,Warszawa,Najlepsze miasto świata. Opera o Warszawie,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-05_19-00/,tw-on
+2027-03-05,19:00,wroclaw,Wrocław,Rigoletto - Giuseppe Verdi,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-05T19:00,opera-wroclawska
+2027-03-05,19:00,warszawa,Warszawa,"Ślōnskie gołymbie. Śląska opowieść o miłości, pracy i cudzie","Teatr Wielki – Opera Narodowa, Muzeum Historii Polski",opera,https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-05_19-00/,tw-on
+2027-03-06,18:00,katowice,Bytom,Romeo i Julia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/40/romeo-i-julia,opera-slaska
+2027-03-06,19:00,warszawa,Warszawa,Dracula,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-06_19-00/,tw-on
+2027-03-06,19:00,wroclaw,Wrocław,Rigoletto - Giuseppe Verdi,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-06T19:00,opera-wroclawska
+2027-03-07,18:00,warszawa,Warszawa,Najlepsze miasto świata. Opera o Warszawie,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-07_18-00/,tw-on
+2027-03-07,18:00,wroclaw,Wrocław,Rigoletto - Giuseppe Verdi,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-07T18:00,opera-wroclawska
+2027-03-07,18:00,katowice,Bytom,Romeo i Julia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/40/romeo-i-julia,opera-slaska
+2027-03-07,18:00,warszawa,Warszawa,"Ślōnskie gołymbie. Śląska opowieść o miłości, pracy i cudzie","Teatr Wielki – Opera Narodowa, Muzeum Historii Polski",opera,https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-07_18-00/,tw-on
+2027-03-08,18:00,katowice,Bytom,Romeo i Julia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/40/romeo-i-julia,opera-slaska
+2027-03-09,19:00,warszawa,Warszawa,Dracula,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-09_19-00/,tw-on
+2027-03-10,19:00,warszawa,Warszawa,Dracula,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",balet,https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-10_19-00/,tw-on
+2027-03-11,10:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-11T10:30,opera-wroclawska
+2027-03-11,12:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-11T12:30,opera-wroclawska
+2027-03-11,19:00,warszawa,Warszawa,Król Roger,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/krol-roger/termin/2027-03-11_19-00/,tw-on
+2027-03-11,19:00,poznan,Poznań,TRAVIATA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/traviata-giuseppe-verdi,opera-poznan
+2027-03-12,10:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-12T10:30,opera-wroclawska
+2027-03-12,12:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-12T12:30,opera-wroclawska
+2027-03-12,19:00,warszawa,Warszawa,Simon Boccanegra,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-12_19-00/,tw-on
+2027-03-12,19:00,poznan,Poznań,TRAVIATA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/traviata-giuseppe-verdi,opera-poznan
+2027-03-13,10:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-13T10:30,opera-wroclawska
+2027-03-13,12:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-13T12:30,opera-wroclawska
+2027-03-13,19:00,poznan,Poznań,TRAVIATA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/traviata-giuseppe-verdi,opera-poznan
+2027-03-14,10:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-14T10:30,opera-wroclawska
+2027-03-14,12:30,wroclaw,Wrocław,iGRANIE Z POTWORAMI,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-14T12:30,opera-wroclawska
+2027-03-14,18:00,warszawa,Warszawa,Simon Boccanegra,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-14_18-00/,tw-on
+2027-03-14,18:00,katowice,Bytom,Szeherezada/Głód,"Opera Śląska, Duża Scena Opery Śląskiej",balet,https://opera-slaska.pl/spektakle/event/206/szeherezadaglod,opera-slaska
+2027-03-14,18:00,poznan,Poznań,TRAVIATA - Giuseppe Verdi,"Teatr Wielki w Poznaniu, Scena Duża",opera,https://opera.poznan.pl/traviata-giuseppe-verdi,opera-poznan
+2027-03-18,18:00,katowice,Bytom,Moc przeznaczenia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia,opera-slaska
+2027-03-18,19:00,wroclaw,Wrocław,Poławiacze pereł - Georges Bizet,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-18T19:00,opera-wroclawska
+2027-03-18,19:00,warszawa,Warszawa,Urojenia,"Teatr Wielki – Opera Narodowa, Sala Młynarskiego",balet,https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-18_19-00/,tw-on
+2027-03-19,18:00,katowice,Bytom,Moc przeznaczenia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia,opera-slaska
+2027-03-19,19:00,warszawa,Warszawa,Czarodziejska góra,"Teatr Wielki – Opera Narodowa, Nowy Teatr",opera,https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-19_19-00/,tw-on
+2027-03-19,19:00,wroclaw,Wrocław,Poławiacze pereł - Georges Bizet,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-19T19:00,opera-wroclawska
+2027-03-19,19:00,warszawa,Warszawa,Urojenia,"Teatr Wielki – Opera Narodowa, Sala Młynarskiego",balet,https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-19_19-00/,tw-on
+2027-03-20,18:00,katowice,Bytom,Moc przeznaczenia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia,opera-slaska
+2027-03-20,19:00,warszawa,Warszawa,Czarodziejska góra,"Teatr Wielki – Opera Narodowa, Nowy Teatr",opera,https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-20_19-00/,tw-on
+2027-03-20,19:00,wroclaw,Wrocław,Poławiacze pereł - Georges Bizet,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-20T19:00,opera-wroclawska
+2027-03-20,19:00,warszawa,Warszawa,Urojenia,"Teatr Wielki – Opera Narodowa, Sala Młynarskiego",balet,https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-20_19-00/,tw-on
+2027-03-21,18:00,katowice,Bytom,Moc przeznaczenia,"Opera Śląska, Duża Scena Opery Śląskiej",opera,https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia,opera-slaska
+2027-03-21,18:00,wroclaw,Wrocław,Poławiacze pereł - Georges Bizet,Opera Wrocławska,opera,https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-21T18:00,opera-wroclawska
+2027-03-21,18:00,warszawa,Warszawa,Simon Boccanegra,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-21_18-00/,tw-on
+2027-03-21,19:00,warszawa,Warszawa,Czarodziejska góra,"Teatr Wielki – Opera Narodowa, Nowy Teatr",opera,https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-21_19-00/,tw-on
+2027-03-21,19:00,warszawa,Warszawa,Urojenia,"Teatr Wielki – Opera Narodowa, Sala Młynarskiego",balet,https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-21_19-00/,tw-on
+2027-03-25,19:00,warszawa,Warszawa,Głos ludzki Another Silence Oczekiwanie,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-25_19-00/,tw-on
+2027-03-30,19:00,warszawa,Warszawa,Simon Boccanegra,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-30_19-00/,tw-on
+2027-03-31,19:00,warszawa,Warszawa,Głos ludzki Another Silence Oczekiwanie,"Teatr Wielki – Opera Narodowa, Sala Moniuszki",opera,https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-31_19-00/,tw-on

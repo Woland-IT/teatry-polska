@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-31T14:51:31+01:00",
- "date_from": "2026-12-31",
- "date_to": "2027-02-28",
- "count": 2172,
+ "updated_at": "2027-01-01T15:27:42+01:00",
+ "date_from": "2027-01-01",
+ "date_to": "2027-03-31",
+ "count": 2155,
  "types": [
   {
    "id": "teatr",
@@ -28,12 +28,12 @@
    "localities": [
     "Warszawa"
    ],
-   "count": 900,
+   "count": 890,
    "counts_by_type": {
-    "teatr": 772,
-    "opera": 34,
-    "balet": 21,
-    "musical": 73
+    "teatr": 738,
+    "opera": 50,
+    "balet": 30,
+    "musical": 72
    },
    "stale": false
   },
@@ -43,9 +43,9 @@
    "localities": [
     "Kraków"
    ],
-   "count": 357,
+   "count": 349,
    "counts_by_type": {
-    "teatr": 334,
+    "teatr": 326,
     "opera": 7,
     "balet": 0,
     "musical": 16
@@ -58,10 +58,10 @@
    "localities": [
     "Wrocław"
    ],
-   "count": 172,
+   "count": 185,
    "counts_by_type": {
-    "teatr": 120,
-    "opera": 16,
+    "teatr": 117,
+    "opera": 32,
     "balet": 20,
     "musical": 16
    },
@@ -73,9 +73,9 @@
    "localities": [
     "Łódź"
    ],
-   "count": 159,
+   "count": 152,
    "counts_by_type": {
-    "teatr": 139,
+    "teatr": 132,
     "opera": 9,
     "balet": 2,
     "musical": 9
@@ -88,12 +88,12 @@
    "localities": [
     "Poznań"
    ],
-   "count": 179,
+   "count": 177,
    "counts_by_type": {
-    "teatr": 137,
-    "opera": 11,
+    "teatr": 132,
+    "opera": 16,
     "balet": 12,
-    "musical": 19
+    "musical": 17
    },
    "stale": false
   },
@@ -105,10 +105,10 @@
     "Gdynia",
     "Sopot"
    ],
-   "count": 130,
+   "count": 126,
    "counts_by_type": {
-    "teatr": 105,
-    "opera": 14,
+    "teatr": 102,
+    "opera": 13,
     "balet": 0,
     "musical": 11
    },
@@ -134,11 +134,11 @@
     "Tychy",
     "Czeladź"
    ],
-   "count": 191,
+   "count": 194,
    "counts_by_type": {
-    "teatr": 160,
-    "opera": 10,
-    "balet": 6,
+    "teatr": 154,
+    "opera": 18,
+    "balet": 7,
     "musical": 15
    },
    "stale": false
@@ -149,9 +149,9 @@
    "localities": [
     "Szczecin"
    ],
-   "count": 84,
+   "count": 82,
    "counts_by_type": {
-    "teatr": 76,
+    "teatr": 74,
     "opera": 5,
     "balet": 0,
     "musical": 3
@@ -165,879 +165,87 @@
    "name": "e-teatr.pl – repertuar (mazowieckie)",
    "city_id": "warszawa",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-krakow",
    "name": "e-teatr.pl – repertuar (małopolskie)",
    "city_id": "krakow",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-wroclaw",
    "name": "e-teatr.pl – repertuar (dolnośląskie)",
    "city_id": "wroclaw",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-lodz",
    "name": "e-teatr.pl – repertuar (łódzkie)",
    "city_id": "lodz",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-poznan",
    "name": "e-teatr.pl – repertuar (wielkopolskie)",
    "city_id": "poznan",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-trojmiasto",
    "name": "e-teatr.pl – repertuar (pomorskie)",
    "city_id": "trojmiasto",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-katowice",
    "name": "e-teatr.pl – repertuar (śląskie)",
    "city_id": "katowice",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "eteatr-szczecin",
    "name": "e-teatr.pl – repertuar (zachodniopomorskie)",
    "city_id": "szczecin",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "tw-on",
    "name": "Teatr Wielki – Opera Narodowa (teatrwielki.pl)",
    "city_id": "warszawa",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "opera-wroclawska",
    "name": "Opera Wrocławska (opera.wroclaw.pl)",
    "city_id": "wroclaw",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "opera-poznan",
    "name": "Teatr Wielki w Poznaniu (opera.poznan.pl)",
    "city_id": "poznan",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   },
   {
    "id": "opera-slaska",
    "name": "Opera Śląska w Bytomiu (opera-slaska.pl)",
    "city_id": "katowice",
    "ok": true,
-   "updated_at": "2026-12-31T14:51:31+01:00"
+   "updated_at": "2027-01-01T15:27:42+01:00"
   }
  ],
  "events": [
-  {
-   "date": "2026-12-31",
-   "time": "11:00",
-   "title": "Pozytywka",
-   "venue": "Teatr Baj",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/pozytywka-s30873",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "12:00",
-   "title": "Choinka z bajkami",
-   "venue": "Teatr Lalek Pleciuga",
-   "city": "Szczecin",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/choinka-z-bajkami-s26445",
-   "source": "eteatr-szczecin",
-   "city_id": "szczecin"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "12:00",
-   "title": "Krawiec Niteczka",
-   "venue": "Teatr Lalka",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/krawiec-niteczka-s20346",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "13:00",
-   "title": "Pozytywka",
-   "venue": "Teatr Baj",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/pozytywka-s30873",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "15:00",
-   "title": "Pani Doubtfire",
-   "venue": "Teatr Muzyczny",
-   "city": "Poznań",
-   "type": "musical",
-   "url": "https://e-teatr.pl/pani-doubtfire-s31431",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "15:00",
-   "title": "Teściowe wiecznie żywe",
-   "venue": "Teatr Kamienica",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "16:00",
-   "title": "Bim-Bom-Boom! Pracoholiczna komedia romantyczna",
-   "venue": "Teatr Powszechny w Łodzi",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/bim-bom-boom-pracoholiczna-komedia-romantyczna-s28569",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "16:00",
-   "title": "Testament psa",
-   "venue": "Teatr Wybrzeże",
-   "city": "Gdańsk",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/testament-psa-s31627",
-   "source": "eteatr-trojmiasto",
-   "city_id": "trojmiasto"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Co po Grace?",
-   "venue": "Teatr Polonia",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/co-po-grace-s30996",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Degustacja",
-   "venue": "Teatr Kwadrat",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/degustacja-s30751",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Klub kawalerów",
-   "venue": "Och-Teatr",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/klub-kawalerow-s30878",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Najdroższy",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/najdrozszy-s31571",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Opowieść wigilijna",
-   "venue": "Teatr Lalek Arlekin im. Henryka Ryla",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/opowiesc-wigilijna-s29422",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Prezent",
-   "venue": "Teatr Komedia",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/prezent-s30408",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Umrzeć ze śmiechu",
-   "venue": "Teatr Nowy im. Izabelli Cywińskiej",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/umrzec-ze-smiechu-s31069",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Śmiech to zdrowie, lekarze każą się śmiać",
-   "venue": "Teatr Żydowski im. Estery Racheli i Idy Kamińskich",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/Smiech-to-zdrowie-lekarze-kaza-sie-smiac-s18485",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:00",
-   "title": "Świętogranie",
-   "venue": "Teatr Ateneum im. Stefana Jaracza",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/Swietogranie-s30778",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:30",
-   "title": "Lewe interesy",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/lewe-interesy-s31350",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "17:30",
-   "title": "Pacyfiści",
-   "venue": "Teatr Współczesny",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/pacyfisci-s31134",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Arabela",
-   "venue": "Teatr Animacji",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/arabela-s31273",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Casanova",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/casanova-s31572",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Diabeł i dziewczyna",
-   "venue": "Teatr Nowy im. Izabelli Cywińskiej",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/diabel-i-dziewczyna-s30955",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Mayday",
-   "venue": "Teatr Śląski im. Stanisława Wyspiańskiego",
-   "city": "Katowice",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/mayday-s1041",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Sceny z życia małżeńskiego",
-   "venue": "Narodowy Stary Teatr im. Heleny Modrzejewskiej",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/sceny-z-zycia-malzenskiego-s29932",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Szczęściarz",
-   "venue": "Teatr Nowy w Zabrzu",
-   "city": "Zabrze",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szczesciarz-s31242",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Teściowe wiecznie żywe",
-   "venue": "Teatr Kamienica",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Tramwaj zwany pożądaniem",
-   "venue": "Teatr Ludowy",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/tramwaj-zwany-pozadaniem-s30161",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Very, very happy end",
-   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/very-very-happy-end-s30663",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Weltmajstry",
-   "venue": "Teatr Korez",
-   "city": "Katowice",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/weltmajstry-s27206",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "18:00",
-   "title": "Wodecki. Dobry wieczór Państwu",
-   "venue": "Teatr Polski",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/wodecki-dobry-wieczor-panstwu-s31329",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "1989",
-   "venue": "Gdański Teatr Szekspirowski",
-   "city": "Gdańsk",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/1989-s27436",
-   "source": "eteatr-trojmiasto",
-   "city_id": "trojmiasto"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Bracia Lehman",
-   "venue": "Teatr Współczesny",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/bracia-lehman-s31135",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Dom otwarty",
-   "venue": "Teatr Polski im. Arnolda Szyfmana w Warszawie",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/dom-otwarty-s28289",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Godzina spokoju",
-   "venue": "Teatr Współczesny",
-   "city": "Szczecin",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/godzina-spokoju-s14186",
-   "source": "eteatr-szczecin",
-   "city_id": "szczecin"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "La Bohème",
-   "venue": "Opera Bałtycka w Gdańsku",
-   "city": "Gdańsk",
-   "type": "opera",
-   "url": "https://e-teatr.pl/la-boheme-s29390",
-   "source": "eteatr-trojmiasto",
-   "city_id": "trojmiasto"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Magiczna rana",
-   "venue": "STUDIO teatrgaleria",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/magiczna-rana-s30686",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Osiecka. Dzikość serca",
-   "venue": "Teatr Rampa",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/osiecka-dzikosc-serca-s31332",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Pan Wołodyjowski",
-   "venue": "Teatr Ludowy",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/pan-wolodyjowski-s30838",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Pani Doubtfire",
-   "venue": "Teatr Muzyczny",
-   "city": "Poznań",
-   "type": "musical",
-   "url": "https://e-teatr.pl/pani-doubtfire-s31431",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Proszę państwa, Wyspiański umiera",
-   "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/prosze-panstwa-wyspianski-umiera-s28608",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "RAUT 6/7 SIX/SEVEN!",
-   "venue": "Teatr Polski w Poznaniu",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/raut-6-7-six-seven-s31779",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Seks dla opornych",
-   "venue": "Teatr Nowy im. Kazimierza Dejmka",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/seks-dla-opornych-s21765",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Strach przed lataniem",
-   "venue": "TR Warszawa",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/strach-przed-lataniem-s30832",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Szymborska. Kropki, przecinki, papierosy",
-   "venue": "Teatr im. Juliusza Słowackiego w Krakowie",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szymborska-kropki-przecinki-papierosy-s28073",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:00",
-   "title": "Wicked",
-   "venue": "Teatr Muzyczny Roma",
-   "city": "Warszawa",
-   "type": "musical",
-   "url": "https://e-teatr.pl/wicked-s29436",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "19:15",
-   "title": "Emigracja",
-   "venue": "Teatr Nowy im. Kazimierza Dejmka",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/emigracja-s31285",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Bardzo krótkie wakacje",
-   "venue": "Teatr im. Stefana Jaracza",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/bardzo-krotkie-wakacje-s31724",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Co po Grace?",
-   "venue": "Teatr Polonia",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/co-po-grace-s30996",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Kinky Boots",
-   "venue": "Teatr Dramatyczny im. Gustawa Holoubka",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/kinky-boots-s19627",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Potop",
-   "venue": "Teatr Wybrzeże",
-   "city": "Gdańsk",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/potop-s29694",
-   "source": "eteatr-trojmiasto",
-   "city_id": "trojmiasto"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Szalone nożyczki. Morderstwo u fryzjera",
-   "venue": "Teatr Powszechny w Łodzi",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szalone-nozyczki-morderstwo-u-fryzjera-s30906",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Tartuffe albo Szalbierz",
-   "venue": "Teatr Polski",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/tartuffe-albo-szalbierz-s31625",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Umarli ze Spoon River",
-   "venue": "Teatr KTO",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/umarli-ze-spoon-river-s31737",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Śmiech to zdrowie, lekarze każą się śmiać",
-   "venue": "Teatr Żydowski im. Estery Racheli i Idy Kamińskich",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/Smiech-to-zdrowie-lekarze-kaza-sie-smiac-s18485",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:00",
-   "title": "Świętogranie",
-   "venue": "Teatr Ateneum im. Stefana Jaracza",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/Swietogranie-s30778",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "title": "Degustacja",
-   "venue": "Teatr Kwadrat",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/degustacja-s30751",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "title": "Houston, masz jakiś problem?",
-   "venue": "Teatr Nowy im. Izabelli Cywińskiej",
-   "city": "Poznań",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/houston-masz-jakis-problem-s31787",
-   "source": "eteatr-poznan",
-   "city_id": "poznan"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "title": "Klub kawalerów",
-   "venue": "Och-Teatr",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/klub-kawalerow-s30878",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "title": "Pacyfiści",
-   "venue": "Teatr Współczesny",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/pacyfisci-s31134",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "title": "Prezent",
-   "venue": "Teatr Komedia",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/prezent-s30408",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "20:30",
-   "title": "Very, very happy end",
-   "venue": "Teatr Powszechny im. Zygmunta Hübnera",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/very-very-happy-end-s30663",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:00",
-   "title": "Cabaret",
-   "venue": "Krakowski Teatr Scena STU",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/cabaret-s22148",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:00",
-   "title": "Lewe interesy",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/lewe-interesy-s31350",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:00",
-   "title": "Najdroższy",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/najdrozszy-s31571",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:00",
-   "title": "Tramwaj zwany pożądaniem",
-   "venue": "Teatr Ludowy",
-   "city": "Kraków",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/tramwaj-zwany-pozadaniem-s30161",
-   "source": "eteatr-krakow",
-   "city_id": "krakow"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:30",
-   "title": "Casanova",
-   "venue": "Teatr Capitol",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/casanova-s31572",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:30",
-   "title": "Mayday",
-   "venue": "Teatr Śląski im. Stanisława Wyspiańskiego",
-   "city": "Katowice",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/mayday-s1041",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:30",
-   "title": "Szczęściarz",
-   "venue": "Teatr Nowy w Zabrzu",
-   "city": "Zabrze",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/szczesciarz-s31242",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:30",
-   "title": "Teściowe wiecznie żywe",
-   "venue": "Teatr Kamienica",
-   "city": "Warszawa",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/tesciowe-wiecznie-zywe-s28938",
-   "source": "eteatr-warszawa",
-   "city_id": "warszawa"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "21:45",
-   "title": "Emigracja",
-   "venue": "Teatr Nowy im. Kazimierza Dejmka",
-   "city": "Łódź",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/emigracja-s31285",
-   "source": "eteatr-lodz",
-   "city_id": "lodz"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "22:00",
-   "title": "Weltmajstry",
-   "venue": "Teatr Korez",
-   "city": "Katowice",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/weltmajstry-s27206",
-   "source": "eteatr-katowice",
-   "city_id": "katowice"
-  },
-  {
-   "date": "2026-12-31",
-   "time": "22:00",
-   "title": "Wodecki. Dobry wieczór Państwu",
-   "venue": "Teatr Polski",
-   "city": "Wrocław",
-   "type": "teatr",
-   "url": "https://e-teatr.pl/wodecki-dobry-wieczor-panstwu-s31329",
-   "source": "eteatr-wroclaw",
-   "city_id": "wroclaw"
-  },
   {
    "date": "2027-01-01",
    "time": "18:00",
@@ -24137,6 +23345,611 @@
    "url": "https://opera.poznan.pl/rusalka-antonn-dvok",
    "source": "opera-poznan",
    "city_id": "poznan"
+  },
+  {
+   "date": "2027-03-02",
+   "time": "18:00",
+   "title": "RUSAŁKA – Antonín Dvořák",
+   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
+   "city": "Poznań",
+   "type": "opera",
+   "url": "https://opera.poznan.pl/rusalka-antonn-dvok",
+   "source": "opera-poznan",
+   "city_id": "poznan"
+  },
+  {
+   "date": "2027-03-02",
+   "time": "19:00",
+   "title": "Dracula",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-02_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-03",
+   "time": "19:00",
+   "title": "Dracula",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-03_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-04",
+   "time": "19:00",
+   "title": "Najlepsze miasto świata. Opera o Warszawie",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-04_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-04",
+   "time": "19:00",
+   "title": "Rigoletto - Giuseppe Verdi",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-04T19:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-04",
+   "time": "19:00",
+   "title": "Ślōnskie gołymbie. Śląska opowieść o miłości, pracy i cudzie",
+   "venue": "Teatr Wielki – Opera Narodowa, Muzeum Historii Polski",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-04_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "18:00",
+   "title": "Romeo i Julia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/40/romeo-i-julia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "19:00",
+   "title": "Najlepsze miasto świata. Opera o Warszawie",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-05_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "19:00",
+   "title": "Rigoletto - Giuseppe Verdi",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-05T19:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-05",
+   "time": "19:00",
+   "title": "Ślōnskie gołymbie. Śląska opowieść o miłości, pracy i cudzie",
+   "venue": "Teatr Wielki – Opera Narodowa, Muzeum Historii Polski",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-05_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "18:00",
+   "title": "Romeo i Julia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/40/romeo-i-julia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "19:00",
+   "title": "Dracula",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-06_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-06",
+   "time": "19:00",
+   "title": "Rigoletto - Giuseppe Verdi",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-06T19:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "18:00",
+   "title": "Najlepsze miasto świata. Opera o Warszawie",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/najlepsze-miasto-swiata-opera-o-warszawie/termin/2027-03-07_18-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "18:00",
+   "title": "Rigoletto - Giuseppe Verdi",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/rigoletto-giuseppe-verdi?date=2027-03-07T18:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "18:00",
+   "title": "Romeo i Julia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/40/romeo-i-julia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-07",
+   "time": "18:00",
+   "title": "Ślōnskie gołymbie. Śląska opowieść o miłości, pracy i cudzie",
+   "venue": "Teatr Wielki – Opera Narodowa, Muzeum Historii Polski",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/sloonskie-golymbie/termin/2027-03-07_18-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-08",
+   "time": "18:00",
+   "title": "Romeo i Julia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/40/romeo-i-julia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-09",
+   "time": "19:00",
+   "title": "Dracula",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-09_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-10",
+   "time": "19:00",
+   "title": "Dracula",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/dracula/termin/2027-03-10_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-11",
+   "time": "10:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-11T10:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-11",
+   "time": "12:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-11T12:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-11",
+   "time": "19:00",
+   "title": "Król Roger",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/krol-roger/termin/2027-03-11_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-11",
+   "time": "19:00",
+   "title": "TRAVIATA - Giuseppe Verdi",
+   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
+   "city": "Poznań",
+   "type": "opera",
+   "url": "https://opera.poznan.pl/traviata-giuseppe-verdi",
+   "source": "opera-poznan",
+   "city_id": "poznan"
+  },
+  {
+   "date": "2027-03-12",
+   "time": "10:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-12T10:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-12",
+   "time": "12:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-12T12:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-12",
+   "time": "19:00",
+   "title": "Simon Boccanegra",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-12_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-12",
+   "time": "19:00",
+   "title": "TRAVIATA - Giuseppe Verdi",
+   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
+   "city": "Poznań",
+   "type": "opera",
+   "url": "https://opera.poznan.pl/traviata-giuseppe-verdi",
+   "source": "opera-poznan",
+   "city_id": "poznan"
+  },
+  {
+   "date": "2027-03-13",
+   "time": "10:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-13T10:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-13",
+   "time": "12:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-13T12:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-13",
+   "time": "19:00",
+   "title": "TRAVIATA - Giuseppe Verdi",
+   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
+   "city": "Poznań",
+   "type": "opera",
+   "url": "https://opera.poznan.pl/traviata-giuseppe-verdi",
+   "source": "opera-poznan",
+   "city_id": "poznan"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "10:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-14T10:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "12:30",
+   "title": "iGRANIE Z POTWORAMI",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/igranie-z-potworami?date=2027-03-14T12:30",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "18:00",
+   "title": "Simon Boccanegra",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-14_18-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "18:00",
+   "title": "Szeherezada/Głód",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "balet",
+   "url": "https://opera-slaska.pl/spektakle/event/206/szeherezadaglod",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-14",
+   "time": "18:00",
+   "title": "TRAVIATA - Giuseppe Verdi",
+   "venue": "Teatr Wielki w Poznaniu, Scena Duża",
+   "city": "Poznań",
+   "type": "opera",
+   "url": "https://opera.poznan.pl/traviata-giuseppe-verdi",
+   "source": "opera-poznan",
+   "city_id": "poznan"
+  },
+  {
+   "date": "2027-03-18",
+   "time": "18:00",
+   "title": "Moc przeznaczenia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-18",
+   "time": "19:00",
+   "title": "Poławiacze pereł - Georges Bizet",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-18T19:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-18",
+   "time": "19:00",
+   "title": "Urojenia",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Młynarskiego",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-18_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-19",
+   "time": "18:00",
+   "title": "Moc przeznaczenia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-19",
+   "time": "19:00",
+   "title": "Czarodziejska góra",
+   "venue": "Teatr Wielki – Opera Narodowa, Nowy Teatr",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-19_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-19",
+   "time": "19:00",
+   "title": "Poławiacze pereł - Georges Bizet",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-19T19:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-19",
+   "time": "19:00",
+   "title": "Urojenia",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Młynarskiego",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-19_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "18:00",
+   "title": "Moc przeznaczenia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "19:00",
+   "title": "Czarodziejska góra",
+   "venue": "Teatr Wielki – Opera Narodowa, Nowy Teatr",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-20_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "19:00",
+   "title": "Poławiacze pereł - Georges Bizet",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-20T19:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-20",
+   "time": "19:00",
+   "title": "Urojenia",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Młynarskiego",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-20_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "18:00",
+   "title": "Moc przeznaczenia",
+   "venue": "Opera Śląska, Duża Scena Opery Śląskiej",
+   "city": "Bytom",
+   "type": "opera",
+   "url": "https://opera-slaska.pl/spektakle/event/3/moc-przeznaczenia",
+   "source": "opera-slaska",
+   "city_id": "katowice"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "18:00",
+   "title": "Poławiacze pereł - Georges Bizet",
+   "venue": "Opera Wrocławska",
+   "city": "Wrocław",
+   "type": "opera",
+   "url": "https://www.opera.wroclaw.pl/polawiacze-perel-georges-bizet?date=2027-03-21T18:00",
+   "source": "opera-wroclawska",
+   "city_id": "wroclaw"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "18:00",
+   "title": "Simon Boccanegra",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-21_18-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "19:00",
+   "title": "Czarodziejska góra",
+   "venue": "Teatr Wielki – Opera Narodowa, Nowy Teatr",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/czarodziejska-gora/termin/2027-03-21_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-21",
+   "time": "19:00",
+   "title": "Urojenia",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Młynarskiego",
+   "city": "Warszawa",
+   "type": "balet",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/urojenia/termin/2027-03-21_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-25",
+   "time": "19:00",
+   "title": "Głos ludzki Another Silence Oczekiwanie",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-25_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-30",
+   "time": "19:00",
+   "title": "Simon Boccanegra",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/simon-boccanegra/termin/2027-03-30_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
+  },
+  {
+   "date": "2027-03-31",
+   "time": "19:00",
+   "title": "Głos ludzki Another Silence Oczekiwanie",
+   "venue": "Teatr Wielki – Opera Narodowa, Sala Moniuszki",
+   "city": "Warszawa",
+   "type": "opera",
+   "url": "https://teatrwielki.pl/kalendarium/2026-2027/glos-ludzki-another-silence-oczekiwanie/termin/2027-03-31_19-00/",
+   "source": "tw-on",
+   "city_id": "warszawa"
   }
  ]
 }
